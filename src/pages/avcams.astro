@@ -1,6 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import AffiliateButton from '../components/AffiliateButton.astro';
+import PaidAffiliateButton from '../components/PaidAffiliateButton.astro';
 import LiveModelsGrid from '../components/LiveModelsGrid.astro';
 
 const title = 'AVCams: Explore Live Cam Rooms';
@@ -21,7 +21,7 @@ const quickSearches = [
       <h1>Explore live rooms on AVCams</h1>
       <p class="lead">Browse live rooms, discover models and decide how you want to interact. Public-room browsing comes first, with optional token-based features when you want more.</p>
       <div class="hero-actions">
-        <AffiliateButton source="avcams_hero" label="Explore AVCams →" />
+        <PaidAffiliateButton source="avcams_hero" label="Explore AVCams →" />
         <a class="button button-secondary" href="/best-live-cam-sites">Compare live-cam models first</a>
       </div>
     </div>
@@ -47,7 +47,7 @@ const quickSearches = [
           <article class="money-card">
             <h3>{item.label}</h3>
             <p>See live rooms matching this interest.</p>
-            <AffiliateButton
+            <PaidAffiliateButton
               source={item.source}
               label={`Explore ${item.label} →`}
               destinationPath={`/search/magic-search/${item.query}`}
@@ -71,7 +71,7 @@ const quickSearches = [
         <p>If you are 18+ and want to broadcast rather than watch, read the creator guide first. AVCams does not onboard creators itself: its model referral route leads to official Stripchat registration, with platform verification and eligibility requirements.</p>
         <div class="hero-actions">
           <a class="button button-secondary" href="/become-a-cam-model">Read the model signup guide →</a>
-          <div><AffiliateButton source="avcams_model_signup" label="Review Official Model Signup →" destinationPath="/signup/model" /><p><small>Paid referral · no job offer or income guarantee</small></p></div>
+          <div><PaidAffiliateButton source="avcams_model_signup" label="Review Official Model Signup →" destinationPath="/signup/model" /><p><small>Paid referral · no job offer or income guarantee</small></p></div>
         </div>
       </section>
     </section>
@@ -82,7 +82,7 @@ const quickSearches = [
         <h2>Ready to browse AVCams?</h2>
         <p>Continue to the current live-room experience on AVCams. Exact room availability and paid options can change in real time.</p>
       </div>
-      <AffiliateButton source="avcams_bottom" label="Explore AVCams →" />
+      <PaidAffiliateButton source="avcams_bottom" label="Explore AVCams →" />
     </section>
 
     <section class="related-guides">
