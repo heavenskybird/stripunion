@@ -5,7 +5,8 @@ const {
   source,
   label,
   className,
-  destinationPath
+  destinationPath,
+  program
 } = Astro.props;
 ---
 <span class="paid-affiliate-cta">
@@ -14,6 +15,7 @@ const {
     label={label}
     className={className}
     destinationPath={destinationPath}
+    program={program}
   />
   <small class="paid-link-label">Paid link</small>
 </span>
