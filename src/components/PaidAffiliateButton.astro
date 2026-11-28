@@ -1,0 +1,19 @@
+---
+import AffiliateButton from './AffiliateButton.astro';
+
+const {
+  source,
+  label,
+  className,
+  destinationPath
+} = Astro.props;
+---
+<span class="paid-affiliate-cta">
+  <AffiliateButton
+    source={source}
+    label={label}
+    className={className}
+    destinationPath={destinationPath}
+  />
+  <small class="paid-link-label">Paid link</small>
+</span>
