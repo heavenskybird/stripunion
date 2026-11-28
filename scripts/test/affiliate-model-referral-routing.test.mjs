@@ -82,4 +82,17 @@ test('model CTA components pass the explicit model-referral program and preserve
   assert.match(layout, /data-avcams-path/);
   assert.match(layout, /getAttribute\('data-stripcash-campaign-id'\)/);
   assert.match(layout, /getAttribute\('data-avcams-target-domain'\)/);
+  const offers = JSON.parse(await read('../../ops/growth/offers/direct-offers.json'));
+  const avcamsOffer = offers.offers.find((item) => item.id === 'avcams');
+  const stripchatOffer = offers.offers.find((item) => item.id === 'stripchat');
+  const approvedModelUrl = new URL(avcamsOffer.model_direct_tracking_url);
+  assert.equal(avcamsOffer.model_signup_path, '/become-a-model');
+  assert.equal(approvedModelUrl.origin, 'https://stripchat.com');
+  assert.equal(approvedModelUrl.pathname, '/become-a-model');
+  assert.equal(approvedModelUrl.searchParams.get('userId'), STRIPCASH_USER_ID);
+  assert.equal(approvedModelUrl.searchParams.get('sourceId'), STRIPCASH_SOURCE_ID);
+  assert.equal(avcamsOffer.model_whitelabel_navigation_url, undefined);
+  assert.equal(avcamsOffer.studio_referral_monetization, 'none_do_not_promote');
+  assert.equal(stripchatOffer.model_referral_route, '/become-a-model');
+  assert.equal(stripchatOffer.model_referral_status, 'main_site_route_required_credit_not_yet_verified');
 });
