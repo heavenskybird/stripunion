@@ -11,7 +11,11 @@ export function modelLinks(html) {
     .map(match => match[0])
     .filter(tag => /data-affiliate-mode=["']model-referral["']/.test(tag))
     .map(tag => {
-      const read = name => decode(tag.match(new RegExp(name + '=["\\']([^"\\']+)["\\']'))?.[1] || '');
+      const read = name => {
+        const doubleQuoted = tag.match(new RegExp(name + '="([^"]+)"'));
+        const singleQuoted = tag.match(new RegExp(name + "='([^']+)'"));
+        return decode(doubleQuoted?.[1] || singleQuoted?.[1] || '');
+      };
       return {
         href: read('href'),
         source: read('data-affiliate-source'),
