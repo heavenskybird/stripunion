@@ -1,5 +1,5 @@
 ---
-import AffiliateButton from './AffiliateButton.astro';
+import PaidAffiliateButton from './PaidAffiliateButton.astro';
 import {
   STRIPCASH_SOURCE_ID,
   STRIPCASH_TRACKING_URL,
@@ -44,7 +44,7 @@ const endpoint =
 
   <div class="live-models-fallback" data-live-fallback hidden>
     <p>Live previews are temporarily unavailable. You can still browse the current rooms directly on AVCams.</p>
-    <AffiliateButton source={`${source}_fallback`} label="Browse AVCams →" />
+    <PaidAffiliateButton source={`${source}_fallback`} label="Browse AVCams →" />
   </div>
 </section>
 
