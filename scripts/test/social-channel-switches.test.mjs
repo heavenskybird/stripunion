@@ -80,12 +80,16 @@ test('actual reconciler makes zero Buffer/GitHub requests when globally paused o
   } finally { await fs.rm(dir, { recursive: true, force: true }); }
 });
 
-test('Native workflow skips Buffer step in Telegram-only mode and preserves independent SEO failure collection', async () => {
+test('Native workflow hard-quarantines all outbound channels and preserves independent SEO collection', async () => {
   const text = await fs.readFile(new URL('../../.github/workflows/social-outbox.yml', import.meta.url), 'utf8');
   const step = text.split('      - name: Reconcile historical Buffer deliveries')[1].split('      - name: ')[0];
   assert.ok(step.includes("steps.operator.outputs.send_enabled == 'true' && steps.operator.outputs.x_send_enabled == 'true'"));
   assert.ok(text.includes('scripts/social-outbox-runtime-preflight.mjs'));
-  for (const name of ['SOCIAL_OUTBOX_X_SEND_ENABLED', 'SOCIAL_OUTBOX_TELEGRAM_SEND_ENABLED']) assert.ok(text.includes(`${name}: \${{ vars.${name} || 'false' }}`));
+  assert.match(text, /SOCIAL_OUTBOX_SEND_ENABLED: 'false'/);
+  assert.match(text, /SOCIAL_OUTBOX_X_SEND_ENABLED: 'false'/);
+  assert.match(text, /SOCIAL_OUTBOX_TELEGRAM_SEND_ENABLED: 'false'/);
+  assert.match(text, /TELEGRAM_AUTONOMY_ENABLED: 'false'/);
+  assert.doesNotMatch(text, /SOCIAL_OUTBOX_(SEND|X_SEND|TELEGRAM_SEND)_ENABLED: \\$\\{\\{ vars\\./);
   const seo = await fs.readFile(new URL('../../.github/workflows/seo-data-daily.yml', import.meta.url), 'utf8');
   const collect = seo.split('      - name: Collect Buffer performance')[1].split('      - name: ')[0];
   assert.ok(!collect.includes('SOCIAL_OUTBOX_X_SEND_ENABLED') && !collect.includes('SOCIAL_OUTBOX_SEND_ENABLED'));
