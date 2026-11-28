@@ -5,6 +5,7 @@ on:
     paths:
       - '.github/workflows/model-referral-readonly.yml'
       - 'scripts/model-referral-audit.mjs'
+      - 'scripts/quality-check.mjs'
       - 'scripts/test/model-referral.test.mjs'
       - 'src/pages/become-a-cam-model.astro'
       - 'src/pages/avcams.astro'
