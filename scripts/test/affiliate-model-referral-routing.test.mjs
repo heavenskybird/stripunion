@@ -59,7 +59,7 @@ test('viewer links retain the approved tracking host and AVCams white-label dest
   assert.equal(url.searchParams.get('userId'), STRIPCASH_USER_ID);
   assert.equal(url.searchParams.get('sourceId'), STRIPCASH_SOURCE_ID);
   assert.equal(url.searchParams.get('targetDomain'), AVCAMS.domain);
-  assert.equal(url.searchParams.get('path'), '/');
+  assert.equal(url.searchParams.get('path'), AVCAMS.defaultPath);
   assert.equal(tracking.program, 'viewer');
 });
 
