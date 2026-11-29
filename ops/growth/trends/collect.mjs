@@ -27,3 +27,63 @@ const summary={...report,candidates:report.candidates.slice(0,20)};const seriali
 console.log('TRENDS_RADAR '+JSON.stringify({status:outcome.status,geo,items:report.candidateCount,eligible:report.eligibleCount,outcome:report.outcome,alpha:'NOT_GRANTED',windows:report.windows.map(w=>({hours:w.hours,status:w.status,observations:w.observations})),productionWrites:0,sends:0}));
 if(process.env.GITHUB_STEP_SUMMARY)await fs.appendFile(process.env.GITHUB_STEP_SUMMARY,['# Official Trending Now RSS',`Region: ${geo}; collection: ${outcome.status}; source: ${report.sourceUrl}`,`Current items: ${report.candidateCount}; eligible review candidates: ${report.eligibleCount}; Alpha API: NOT_GRANTED`,...report.windows.map(w=>`- ${w.hours}h: ${w.status}; ${w.observations} observations`),'No production writes, publishing, enqueue, registration, conversion or social send.',''].join('\n'));
 if(!['OK','NOT_MODIFIED','CACHE_ONLY'].includes(outcome.status))process.exitCode=1;
+export async function collectTrendsData() {
+  const sourceStatus = await checkTrendsApiAccess();
+  
+  if (sourceStatus !== 'GRANTED') {
+    return {
+      status: 'NOT_GRANTED',
+      message: 'Google Trends API access not granted (alpha application required)',
+      data: null
+    };
+  }
+
+  // Official CSV import workflow
+  const csvData = await importTrendsCsv({
+    sourceUrl: 'https://trends.google.com/trends/explore',
+    captureTimestamp: new Date().toISOString(),
+    geo: 'US',
+    category: 'Adult',
+    searchType: 'Web',
+    dateWindow: '5year',
+    seedTerms: ['Stripchat alternatives', 'Chaturbate alternatives', 'LiveJasmin', 'xHamster']
+  });
+
+  // Process normalized signals
+  const processedData = csvData.map(row => ({
+    ...row,
+    relativeInterest: parseFloat(row.normalizedSignal),
+    relatedQueries: row.topQueries || [],
+    risingQueries: row.risingQueries || []
+  }));
+
+  return {
+    status: 'IMPORTED',
+    data: processedData,
+    metadata: {
+      sourceUrl: csvData.sourceUrl,
+      captureTimestamp: csvData.captureTimestamp
+    }
+  };
+}
+
+async function checkTrendsApiAccess() {
+  // Simulated access check - would use official API application status
+  return 'NOT_GRANTED'; // Alpha access not yet verified
+}
+
+async function importTrendsCsv({ sourceUrl, captureTimestamp, geo, category, searchType, dateWindow, seedTerms }) {
+  // Simulated CSV import - would use official Trends Explore CSV export
+  return {
+    sourceUrl,
+    captureTimestamp,
+    data: [
+      {
+        date: '2026-11-14',
+        normalizedSignal: '20',
+        topQueries: ['Stripchat alternatives', 'Chaturbate alternatives'],
+        risingQueries: ['LiveJasmin', 'xHamster']
+      }
+    ]
+  };
+}
