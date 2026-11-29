@@ -55,3 +55,39 @@ const effectiveLabel = rolloutLabel || label;
     {effectiveLabel}
   </a>
 </span>
+---
+import { buildAvcamsUrl } from '../lib/affiliate.js';
+import {
+  STRIPCASH_CAMPAIGN_ID,
+  STRIPCASH_CREATIVE_ID,
+  STRIPCASH_SOURCE_ID,
+  STRIPCASH_P1,
+  STRIPCASH_P2,
+  AVCAMS_TARGET_DOMAIN,
+  AVCAMS_DEFAULT_PATH
+} from '../config/site.js';
+export interface Props {
+  source: string;
+  label: string;
+  destinationPath: string;
+}
+const { source, label, destinationPath } = Astro.props;
+const url = buildAvcamsUrl({
+  destinationPath,
+  targetDomain: AVCAMS_TARGET_DOMAIN,
+  path: AVCAMS_DEFAULT_PATH
+});
+---
+<a
+  class="button"
+  href={url}
+  data-stripcash-campaign-id={STRIPCASH_CAMPAIGN_ID}
+  data-stripcash-creative-id={STRIPCASH_CREATIVE_ID}
+  data-stripcash-source-id={STRIPCASH_SOURCE_ID}
+  data-stripcash-p1={STRIPCASH_P1}
+  data-stripcash-p2={STRIPCASH_P2}
+  data-avcams-target-domain={AVCAMS_TARGET_DOMAIN}
+  data-avcams-path={AVCAMS_DEFAULT_PATH}
+>
+  {label}
+</a>
