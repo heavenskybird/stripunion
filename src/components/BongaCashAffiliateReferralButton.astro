@@ -1,0 +1,22 @@
+---
+import { AFFILIATE_REL, BONGACASH_AFFILIATE_REFERRAL_URL } from '../config/site.js';
+
+const {
+  source,
+  label = 'Join BongaCash as an Affiliate →',
+  className = ''
+} = Astro.props;
+---
+<span class="affiliate-cta">
+  <a
+    class:list={['button', 'button-secondary', className]}
+    href={BONGACASH_AFFILIATE_REFERRAL_URL}
+    target="_blank"
+    rel={AFFILIATE_REL}
+    data-affiliate-partner="bongacash"
+    data-affiliate-source={source}
+    data-affiliate-mode="affiliate-referral"
+  >
+    {label}
+  </a>
+</span>
