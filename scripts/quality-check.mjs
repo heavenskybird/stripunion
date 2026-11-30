@@ -155,8 +155,8 @@ const paidLinkDisclosurePages = [
 ];
 for (const [file, expectedCount] of paidLinkDisclosurePages) {
   const content = fs.readFileSync(file, 'utf8');
-  const buttonCount = (content.match(/<AffiliateButton\\b/g) || []).length;
-  const disclosureCount = (content.match(/<small class="paid-link-label">Paid link<\\/small>/g) || []).length;
+  const buttonCount = content.split('<AffiliateButton ').length - 1;
+  const disclosureCount = content.split('<small class="paid-link-label">Paid link</small>').length - 1;
   if (buttonCount !== expectedCount || disclosureCount !== expectedCount) {
     failed = true;
     console.error(`FAIL: ${file} must have one adjacent Paid link label for each existing AffiliateButton (${expectedCount}).`);
