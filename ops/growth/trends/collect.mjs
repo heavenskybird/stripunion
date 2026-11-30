@@ -29,7 +29,7 @@ if(process.env.GITHUB_STEP_SUMMARY)await fs.appendFile(process.env.GITHUB_STEP_S
 if(!['OK','NOT_MODIFIED','CACHE_ONLY'].includes(outcome.status))process.exitCode=1;
 export async function collectTrendsData() {
   const sourceStatus = await checkTrendsApiAccess();
-  
+
   if (sourceStatus !== 'GRANTED') {
     return {
       status: 'NOT_GRANTED',
@@ -39,7 +39,7 @@ export async function collectTrendsData() {
   }
 
   // Official CSV import workflow
-  const csvData = await importTrendsCsv({
+  const csvResult = await importTrendsCsv({
     sourceUrl: 'https://trends.google.com/trends/explore',
     captureTimestamp: new Date().toISOString(),
     geo: 'US',
@@ -50,7 +50,7 @@ export async function collectTrendsData() {
   });
 
   // Process normalized signals
-  const processedData = csvData.map(row => ({
+  const processedData = (csvResult.data || []).map(row => ({
     ...row,
     relativeInterest: parseFloat(row.normalizedSignal),
     relatedQueries: row.topQueries || [],
@@ -61,8 +61,8 @@ export async function collectTrendsData() {
     status: 'IMPORTED',
     data: processedData,
     metadata: {
-      sourceUrl: csvData.sourceUrl,
-      captureTimestamp: csvData.captureTimestamp
+      sourceUrl: csvResult.sourceUrl,
+      captureTimestamp: csvResult.captureTimestamp
     }
   };
 }
