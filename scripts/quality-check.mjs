@@ -23,6 +23,7 @@ const allowedExternalPrefixes = [
   'https://avcams.online',
   'https://go.whitetrafsa.com',
   'https://stripcash.com',
+  'https://bongacash.com/model-ref?c=843655',
   'https://stripunion-live-models.stripunion.workers.dev',
   'https://www.googletagmanager.com',
   'https://www.clarity.ms'
@@ -85,6 +86,7 @@ for (const [label, required] of [
   ['StripCash tracking host', "STRIPCASH_TRACKING_URL = 'https://go.whitetrafsa.com/'"],
   ['StripCash affiliate userId', approvedAffiliateUserId],
   ['StripCash source attribution ID', "STRIPCASH_SOURCE_ID = 'stripunion'"],
+  ['BongaCash model referral URL', "BONGACASH_MODEL_REFERRAL_URL = 'https://bongacash.com/model-ref?c=843655'"],
   ['AVCams target domain', "domain: 'avcams.online'"],
   ['AVCams default path', "defaultPath: '/girls'"]
 ]) {
@@ -235,7 +237,7 @@ for (const required of ['StripCash affiliate-referral guide', '5% lifetime share
 }
 
 const creatorPage = fs.readFileSync('src/pages/become-a-cam-model.astro', 'utf8');
-for (const required of ['Review official Stripchat model registration via AVCams', 'destinationPath="/signup/model"', 'Earnings are variable and never guaranteed', 'No studio signup promoted', 'Paid referral', 'AVCams does not register models itself']) {
+for (const required of ['Review official Stripchat model registration via AVCams', 'destinationPath="/signup/model"', 'Earnings are variable and never guaranteed', 'No studio signup promoted', 'Paid referral', 'AVCams does not register models itself', 'BONGACASH_MODEL_REFERRAL_URL', 'data-affiliate-partner="bongacams"', 'data-affiliate-source="become_model_bongacams"', 'data-affiliate-mode="model-referral"', 'Paid link', 'up to $100 per qualifying model', 'paid to StripUnion, not to the model', 'Studio recruitment is not promoted']) {
   if (!creatorPage.includes(required)) {
     failed = true;
     console.error(`FAIL: creator acquisition page is missing required content: ${required}`);
