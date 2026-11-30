@@ -155,7 +155,7 @@ for (const required of [
     console.error(`FAIL: webmaster affiliate page is missing BongaCash referral evidence: ${required}`);
   }
 }
-const webmasterPaidLinkCount = (webmasterAffiliatePage.match(/class="webmaster-paid-link-label">Paid link<\\/small>/g) || []).length;
+const webmasterPaidLinkCount = (webmasterAffiliatePage.match(/class="webmaster-paid-link-label">Paid link<\/small>/g) || []).length;
 if (webmasterPaidLinkCount !== 4) {
   failed = true;
   console.error(`FAIL: webmaster affiliate page must label all four referral CTAs; found ${webmasterPaidLinkCount}.`);
