@@ -149,6 +149,12 @@ for (const required of ['BongaCashViewerButton', 'BongaCams', 'chaturbate_altern
     console.error(`FAIL: Chaturbate alternatives page is missing BongaCams coverage: ${required}`);
   }
 }
+const avcamsCtaCount = (chaturbateAlternativesPage.match(/<AffiliateButton source=/g) || []).length;
+const paidLinkLabelCount = (chaturbateAlternativesPage.match(/<small class="paid-link-label">Paid link<\/small>/g) || []).length;
+if (avcamsCtaCount === 0 || avcamsCtaCount !== paidLinkLabelCount) {
+  failed = true;
+  console.error(`FAIL: Chaturbate alternatives page must disclose every AVCams CTA: ${paidLinkLabelCount} labels for ${avcamsCtaCount} CTAs.`);
+}
 
 const affiliateLib = fs.readFileSync('src/lib/affiliate.js', 'utf8');
 for (const required of ['userId', 'campaignId', 'creativeId', 'sourceId', "'p1'", "'p2'", 'targetDomain', "'path'"]) {
