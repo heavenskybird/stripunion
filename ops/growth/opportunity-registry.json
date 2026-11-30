@@ -1007,10 +1007,28 @@
           "url": "https://stripunion.com/stripchat-alternatives/",
           "asOf": "2026-11-30",
           "kind": "production_high_intent_comparison_page"
+        },
+        {
+          "url": "https://fetishaura.com/best/stripchat-alternatives",
+          "asOf": "2026-11-30",
+          "kind": "competitor_serp_content_observation",
+          "proof": "Public search result shows a five-platform ranked Stripchat-alternatives comparison with price/free-access details and a November 21, 2026 freshness marker. This is visible competitor content, not verified ranking position or traffic."
+        },
+        {
+          "url": "https://livecamwiki.com/en/guide/mobile",
+          "asOf": "2026-11-30",
+          "kind": "international_mobile_competitor_observation",
+          "proof": "Public search result shows a dedicated Stripchat mobile guide with iOS/Android browser steps and official-web-app framing; no traffic or ranking metrics verified."
+        },
+        {
+          "url": "https://flirtfunk.com/stripchat-alternative/",
+          "asOf": "2026-11-30",
+          "kind": "german_language_competitor_observation",
+          "proof": "Public search result shows a German-language Stripchat alternatives page and Germany-specific age-check context; no traffic or ranking metrics verified."
         }
       ],
-      "lastEvidenceAt": "2026-11-29T23:36:12Z",
-      "nextAction": "Measure matched 7/28-day GSC, GA4 and first-party click cohorts for the canonical comparison page; keep partner-confirmed USD separate and do not treat postbacks without currency/transaction proof as revenue.",
+      "lastEvidenceAt": "2026-11-30T00:24:42.265Z",
+      "nextAction": "Use the existing comparison and mobile pages only. Review the public competitor content gaps (dated five-platform pricing/free-access comparison and mobile browser steps) against official platform sources, then update existing pages without copying competitor claims. Country-level demand is unverified until GSC query/page/country access is restored; measure the existing two-page pilot over 7/28 days.",
       "ownerAction": null,
       "history": [
         {
@@ -1147,6 +1165,79 @@
         "status": "NOT_YET_MEASURED"
       },
       "historyInterpretation": "PR validation is implementation evidence only. Deployment, provider credit and confirmed USD payout are separate state transitions."
+    },
+    {
+      "id": "uk-age-assurance-privacy-guide-refresh",
+      "status": "EVALUATED",
+      "origin": {
+        "issue": 188,
+        "url": "https://github.com/heavenskybird/stripunion/issues/188",
+        "discoveredAt": "2026-11-30T00:24:42.265Z"
+      },
+      "hypothesis": "Updating the existing age-verification privacy checklist with Ofcom's 16 November 2026 distinction between Part 3 user-to-user services and Part 5 pornography publishers can improve UK legal accuracy and trust without creating another near-duplicate article.",
+      "priority": 4,
+      "owner": "StripUnion repository operator",
+      "cost": "existing-free-stack",
+      "dependencies": [
+        "GSC query/page/country data for the existing age-assurance guide cluster",
+        "Owner review of compliance wording; no legal advice or bypass instructions"
+      ],
+      "confidence": "official_regulatory_update_existing_page_demand_unverified",
+      "evidence": [
+        {
+          "url": "https://www.ofcom.org.uk/online-safety/protecting-children/age-assurance",
+          "asOf": "2026-11-30",
+          "kind": "official_uk_regulatory_update",
+          "proof": "Ofcom page last updated 2026-11-16: Part 3 user-to-user duties depend on children's access/risk and require access assessment; all Part 5 pornography publishers must implement HEAA before content access and keep records of methods and privacy/data-protection considerations."
+        },
+        {
+          "url": "https://github.com/heavenskybird/stripunion/blob/050997af26bb13c2a0f1fc6c16d3062d9a890bc5/src/data/guides/adult-platform-age-verification-privacy-checklist.js",
+          "asOf": "2026-11-30",
+          "kind": "existing_guide_freshness_gap",
+          "proof": "Existing guide published/updated 2026-10-07 covers generic privacy review but does not distinguish UK Part 3/Part 5 or the 16 November 2026 Ofcom update."
+        },
+        {
+          "url": "https://www.stripunion.com/guides/adult-platform-age-verification-privacy-checklist/",
+          "asOf": "2026-11-30",
+          "kind": "existing_indexed_url_observation",
+          "proof": "Public search result shows the existing URL crawled about two weeks ago; multiple similar StripUnion age-check/privacy guides also appear, so consolidation/cannibalization risk must be checked before editing."
+        },
+        {
+          "url": "https://github.com/heavenskybird/stripunion/issues/197#issuecomment-7265116734",
+          "asOf": "2026-11-30",
+          "kind": "gsc_access_limitation",
+          "proof": "Current production SEO report does not surface this URL/query in its top rows; GSC Wizard query-level access returned payment_required, so demand and country split are not verified."
+        }
+      ],
+      "lastEvidenceAt": "2026-11-30T00:24:42.265Z",
+      "nextAction": "Do not create a new guide. First obtain query/page/GB-country evidence for the existing age-check guide cluster and identify one canonical winner. If the page has meaningful demand, update only that existing guide with a dated Part 3 vs Part 5 explanation, HEAA and recordkeeping duties, privacy/data-protection considerations, and an explicit no-bypass/no-legal-advice boundary; otherwise defer.",
+      "ownerAction": "Restore or export GSC query/page/country data for the age-assurance guide cluster and review the proposed compliance wording. No partner application or new CTA is required.",
+      "history": [
+        {
+          "from": null,
+          "to": "DISCOVERED",
+          "at": "2026-11-30T00:24:42.265Z",
+          "evidenceUrl": "https://www.ofcom.org.uk/online-safety/protecting-children/age-assurance"
+        },
+        {
+          "from": "DISCOVERED",
+          "to": "EVALUATED",
+          "at": "2026-11-30T00:24:42.265Z",
+          "evidenceUrl": "https://github.com/heavenskybird/stripunion/blob/050997af26bb13c2a0f1fc6c16d3062d9a890bc5/src/data/guides/adult-platform-age-verification-privacy-checklist.js"
+        }
+      ],
+      "evaluation": {
+        "windowsDays": [
+          7,
+          28
+        ],
+        "metrics": [
+          "GSC_clicks_impressions_ctr_by_url_and_GEO",
+          "organic_sessions",
+          "engaged_sessions"
+        ],
+        "status": "NOT_YET_MEASURED"
+      }
     }
   ]
 }
