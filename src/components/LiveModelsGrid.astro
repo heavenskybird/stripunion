@@ -44,7 +44,7 @@ const endpoint =
 
   <div class="live-models-fallback" data-live-fallback hidden>
     <p>Live previews are temporarily unavailable. You can still browse the current rooms directly on AVCams.</p>
-    <AffiliateButton source={`${source}_fallback`} label="Browse AVCams →" />
+    <span class="affiliate-cta-disclosure"><AffiliateButton source={`${source}_fallback`} label="Browse AVCams →" /><small class="paid-link-label">Paid link</small></span>
   </div>
 </section>
 
@@ -124,7 +124,10 @@ const endpoint =
       image.decoding = 'async';
       image.width = 320;
       image.height = 240;
-      imageLink.append(image);
+      const imageDisclosure = document.createElement('span');
+      imageDisclosure.className = 'live-model-paid-label';
+      imageDisclosure.textContent = 'Paid link';
+      imageLink.append(imageDisclosure, image);
 
       const body = document.createElement('div');
       body.className = 'live-model-card-body';
@@ -150,6 +153,10 @@ const endpoint =
       if (model.broadcastVR) extras.push('VR');
       meta.textContent = extras.length ? extras.join(' · ') : 'Live now';
 
+      const ctaDisclosure = document.createElement('small');
+      ctaDisclosure.className = 'paid-link-label';
+      ctaDisclosure.textContent = 'Paid link';
+
       const cta = document.createElement('a');
       cta.className = 'text-link';
       cta.href = imageLink.href;
@@ -165,7 +172,7 @@ const endpoint =
       cta.dataset.avcamsPath = `/search/magic-search/${model.username}`;
       cta.textContent = 'View live on AVCams →';
 
-      body.append(titleRow, meta, cta);
+      body.append(titleRow, meta, ctaDisclosure, cta);
       card.append(imageLink, body);
       return card;
     };
