@@ -1,37 +1,37 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T03:00:25.133Z",
+  "generatedAt": "2026-11-30T08:13:36.974Z",
   "targetCount": 5,
   "count": 5,
   "carryoverCount": 0,
   "generatedCount": 5,
   "artifactFiles": [
-    "ops/editorial/content-artifacts/adult-dating-moderation-transparency-evidence-review.json",
-    "ops/editorial/content-artifacts/adult-platform-data-use-disclosure-decision-guide.json",
-    "ops/editorial/content-artifacts/premium-video-catalog-metadata-confidence-workflow.json",
-    "ops/editorial/content-artifacts/adult-anime-game-listing-interactivity-verification.json",
-    "ops/editorial/content-artifacts/free-video-search-pagination-consistency-audit.json"
+    "ops/editorial/content-artifacts/adult-games-separate-device-profile-privacy-workflow.json",
+    "ops/editorial/content-artifacts/adult-shops-currency-and-tax-price-comparison-workbook.json",
+    "ops/editorial/content-artifacts/vr-adult-platform-household-device-account-boundary-review.json",
+    "ops/editorial/content-artifacts/creator-platform-workforce-capacity-before-launch.json",
+    "ops/editorial/content-artifacts/premium-video-playback-session-handoff-planning.json"
   ],
   "guideFiles": [
-    "src/data/guides/adult-dating-moderation-transparency-evidence-review.js",
-    "src/data/guides/adult-platform-data-use-disclosure-decision-guide.js",
-    "src/data/guides/premium-video-catalog-metadata-confidence-workflow.js",
-    "src/data/guides/adult-anime-game-listing-interactivity-verification.js",
-    "src/data/guides/free-video-search-pagination-consistency-audit.js"
+    "src/data/guides/adult-games-separate-device-profile-privacy-workflow.js",
+    "src/data/guides/adult-shops-currency-and-tax-price-comparison-workbook.js",
+    "src/data/guides/vr-adult-platform-household-device-account-boundary-review.js",
+    "src/data/guides/creator-platform-workforce-capacity-before-launch.js",
+    "src/data/guides/premium-video-playback-session-handoff-planning.js"
   ],
   "categories": [
-    "dating-hookups",
-    "privacy-safety-payment",
-    "premium-videos",
-    "hentai-anime",
-    "free-videos"
+    "adult-games",
+    "adult-shops",
+    "vr-ar",
+    "creator-platforms",
+    "premium-videos"
   ],
   "backlogIds": [
-    "adult-dating-moderation-transparency-evidence-review",
-    "adult-platform-data-use-disclosure-decision-guide",
-    "premium-video-catalog-metadata-confidence-workflow",
-    "adult-anime-game-listing-interactivity-verification",
-    "free-video-search-pagination-consistency-audit"
+    "adult-games-separate-device-profile-privacy-workflow",
+    "adult-shops-currency-and-tax-price-comparison-workbook",
+    "vr-adult-platform-household-device-account-boundary-review",
+    "creator-platform-workforce-capacity-before-launch",
+    "premium-video-playback-session-handoff-planning"
   ],
   "skippedCarryover": [],
   "growthIntelligence": {
@@ -43,6 +43,5 @@
     "ctaSignalCount": 0,
     "behaviorSignalCount": 0
   },
-  "r1CycleId": "46344080362",
-  "phase": "closed"
+  "r1CycleId": "46379443956"
 }
