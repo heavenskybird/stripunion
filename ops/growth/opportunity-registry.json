@@ -570,10 +570,22 @@
           "asOf": "2026-11-30",
           "kind": "current_24h_trending_now_ui_check",
           "proof": "US 24h UI shows 559 trends; first 25 relevance-ranked entries are sports/entertainment/news. Searches in the rendered page find no adult/stripchat/cam/porn terms. Only the first rendered page was inspected; not proof all 559 entries lack adult topics. Fresh 4h/48h/168h UI requests failed; current RSS retrieval failed."
+        },
+        {
+          "url": "https://trends.google.com/trending?geo=GB&hours=24",
+          "asOf": "2026-11-30",
+          "kind": "uk_24h_trending_now_ui_check",
+          "proof": "United Kingdom, Past 24 hours; first 25 relevance-ranked results are sport/news/entertainment. Searches in the rendered first page find no adult, stripchat, cam or porn terms; not proof about all 350 trends."
+        },
+        {
+          "url": "https://trends.google.com/trending?geo=CA&hours=24",
+          "asOf": "2026-11-30",
+          "kind": "ca_24h_trending_now_ui_check",
+          "proof": "Canada, Past 24 hours; first 25 relevance-ranked results are sport/news/entertainment. Searches in the rendered first page find no adult, stripchat, cam or porn terms; not proof about all 317 trends."
         }
       ],
-      "lastEvidenceAt": "2026-11-30T00:26:04.686Z",
-      "nextAction": "The latest production RSS artifact is a 20:50Z snapshot, not current. Fresh direct retrieval currently exposes only the US 24h UI; first 25 of 559 relevance-ranked items contain no adult-related terms. 4h/48h/168h and current RSS fetch failed. Keep missing windows explicitly unavailable; do not infer that the whole trend set has no adult query. Resume only with fresh official timestamps, GEO and relevance checks.",
+      "lastEvidenceAt": "2026-11-30T00:28:06.577Z",
+      "nextAction": "Latest production RSS remains a 20:50Z snapshot and direct current RSS retrieval failed. Manual 24h UI checks are available for US (559 trends), GB (350) and CA (317); the first 25 relevance-ranked results in each contain no adult/stripchat/cam/porn terms. Germany 24h and current 4h/48h/168h UI requests were unavailable. Do not infer the entire trend sets contain no adult terms; keep missing windows explicit and require fresh RSS/Explore evidence before promoting a candidate.",
       "ownerAction": null,
       "history": [
         {
