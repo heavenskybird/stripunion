@@ -200,9 +200,15 @@
           "url": "https://github.com/heavenskybird/stripunion/actions/runs/46244567708",
           "asOf": "2026-11-30",
           "kind": "production_attribution_collector_run"
+        },
+        {
+          "url": "https://github.com/heavenskybird/stripunion/issues/174#issuecomment-7265115924",
+          "asOf": "2026-11-30",
+          "kind": "fresh_ga4_stripcash_and_postback_reconciliation",
+          "proof": "GA4 93 sessions / 19 main affiliate_click / Blog 3 sessions and 0 clicks; StripCash 1 signup, 0 verified, 0 purchases, $0; 94 first-party clicks, 16 postbacks, 4 matched, 12 unmatched, 224.25 UNKNOWN currency."
         }
       ],
-      "lastEvidenceAt": "2026-11-29T23:36:12Z",
+      "lastEvidenceAt": "2026-11-30T00:17:58.570Z",
       "nextAction": "Reconcile the 12 unmatched postbacks and UNKNOWN 224.25 amount against a same-period StripCash Statistics plus Payout History export; do not label it USD or infer historical causes.",
       "ownerAction": "Owner supplies one sanitized 7/28-day Statistics + Payout History export with date range, timezone, GEO, campaign/SubID, transaction IDs, currency, net USD and paid/approved status; no secrets or artificial conversions.",
       "history": [
@@ -302,10 +308,16 @@
           "url": "https://adultfriendfinder.com/p/partners/main.cgi?action=viewmorewebcams&lang=english&product=Cams",
           "asOf": "2026-11-30",
           "kind": "official_friendfinder_program_signup"
+        },
+        {
+          "url": "https://www.lovense.com/affiliate-program",
+          "asOf": "2026-11-30",
+          "kind": "official_affiliate_commission_and_traffic_terms",
+          "proof": "20%/15% for most toys, same-visit only, no subsequent-sale credit, $100 minimum payout; PPC, coupon/deal/cashback/loyalty/reward traffic and spam prohibited. No account-level acceptance or GEO/placement approval verified."
         }
       ],
-      "lastEvidenceAt": "2026-11-29T23:36:12Z",
-      "nextAction": "Prioritize a manual Lovense application for the existing discreet-shipping article and request exact GEO/placement approval; separately verify FFN's current agreement and account-level rate schedule. Keep all candidate links disabled until approval.",
+      "lastEvidenceAt": "2026-11-30T00:17:58.570Z",
+      "nextAction": "Keep Lovense and FFN disabled pending account acceptance and written approval for StripUnion's organic SEO/content placements, target GEOs, attribution, payout and content-use terms. Lovense same-visit-only attribution and $100 threshold make it a candidate, not an approved offer.",
       "ownerAction": "Owner applies to Lovense and, if still commercially relevant, FFN through their official portals; obtain written GEO, organic SEO placement, attribution, payout and content-use terms, then provide only a sanitized approved tracking link.",
       "history": [
         {
@@ -402,10 +414,22 @@
           "url": "https://www.i-camz.com/legal.php",
           "asOf": "2026-11-30",
           "kind": "official_adult_voluntary_participation_and_2257_notice"
+        },
+        {
+          "url": "https://www.i-camz.com/Agent-Agreement.php",
+          "asOf": "2026-11-30",
+          "kind": "official_agent_agreement_mismatch",
+          "proof": "The page linked as Agent Agreement is headed I-CAMZ / I M Management INC. Modeling Agreement and contains performer revenue/age/termination terms, not agent commission duration, GEO, calculation or payout terms."
+        },
+        {
+          "url": "https://www.lovense.com/affiliate-program",
+          "asOf": "2026-11-30",
+          "kind": "official_affiliate_terms_review",
+          "proof": "Most toys list 20% first-hand / 15% second-hand, but attribution is same-visit only with no subsequent sales, $100 payout minimum, and PPC/coupon/deal/cashback/reward/spam restrictions; owner link remains approval/terms pending."
         }
       ],
-      "lastEvidenceAt": "2026-11-29T23:36:12Z",
-      "nextAction": "Compare AWE's country-limited one-year Model Referral and manually approved PPL/PPLR against I-CAMZ's advertised 10% model-agent program; obtain written duration, GEO, attribution, payout, content-placement and traffic-source terms before any recruitment CTA or outreach.",
+      "lastEvidenceAt": "2026-11-30T00:17:58.570Z",
+      "nextAction": "Keep the deployed StripCash model-referral route separate from candidate programs. AWE requires reviewed application and written content/GEO permission; I-CAMZ is blocked until a genuine agent agreement is supplied; Lovense remains terms/account-approval pending. Track the BongaCash individual-model CTA separately; no Studio commission assumption.",
       "ownerAction": "Owner requests written terms and account eligibility from AWE/I-CAMZ; no bulk outreach, no Studio commission assumption, and no model-referral success claim until the platform confirms a legitimate credited referral.",
       "history": [
         {
@@ -504,9 +528,21 @@
           "url": "https://trends.google.com/trending/rss?geo=US",
           "asOf": "2026-11-30",
           "kind": "official_google_trends_rss_source"
+        },
+        {
+          "url": "https://support.google.com/trends/answer/3076011?hl=en",
+          "asOf": "2026-11-30",
+          "kind": "official_trending_now_window_and_export_spec",
+          "proof": "Google documents 4h, 24h, 48h and 7d Trending Now windows, GEO selection and RSS/CSV export; this does not make a current RSS snapshot a historical Explore series."
+        },
+        {
+          "url": "https://github.com/heavenskybird/stripunion/issues/196#issuecomment-7265116734",
+          "asOf": "2026-11-30",
+          "kind": "official_trends_short_window_access_audit",
+          "proof": "Latest US RSS artifact: 10 current items / 0 adult-commercial candidates; 4h and 24h UI views accessible, 48h and 7d UI views not independently retrievable; no trend volume fabricated."
         }
       ],
-      "lastEvidenceAt": "2026-11-29T23:36:12Z",
+      "lastEvidenceAt": "2026-11-30T00:17:58.570Z",
       "nextAction": "Keep RSS as a separately labelled US snapshot: latest run had 10 items and zero relevant adult-commercial candidates, with 4h/24h/48h/168h observation gaps; do not infer Explore volume or publish from unrelated trends.",
       "ownerAction": null,
       "history": [
@@ -659,9 +695,15 @@
           "url": "https://stripunion.com/stripchat-alternatives/",
           "asOf": "2026-11-30",
           "kind": "live_apex_host_observation"
+        },
+        {
+          "url": "https://github.com/heavenskybird/stripunion/issues/188#issuecomment-7265116336",
+          "asOf": "2026-11-30",
+          "kind": "live_host_and_gsc_variant_audit",
+          "proof": "GSC still reports www and apex/slash variants for Stripchat Alternatives and Stripchat App; live www alternatives URL remains reachable on www, while apex no-slash redirects to apex slash."
         }
       ],
-      "lastEvidenceAt": "2026-11-29T23:36:12Z",
+      "lastEvidenceAt": "2026-11-30T00:17:58.570Z",
       "nextAction": "Ask Hostinger for a host-only www-to-apex 301 preserving path and query; then verify one-hop redirect, canonical, sitemap and GSC URL Inspection. Do not change DNS or use generic root forwarding.",
       "ownerAction": "Owner requests a documented Hosting/Edge 301 from Hostinger; no DNS changes.",
       "history": [
@@ -733,10 +775,16 @@
           "url": "https://github.com/heavenskybird/stripunion/pull/222",
           "asOf": "2026-11-30",
           "kind": "wordpress_read_only_inventory_10_published_posts"
+        },
+        {
+          "url": "https://github.com/heavenskybird/stripunion/issues/163#issuecomment-7265114503",
+          "asOf": "2026-11-30",
+          "kind": "production_wordpress_10post_15cta_audit",
+          "proof": "15 published posts; 10 linked posts; 15 approved AVCams tracking CTA anchors; 15/15 rel sponsored nofollow and GA4 source attributes; 0/15 adjacent Paid link labels; 9/10 linked articles lack an in-article disclosure; Blog GA4 snapshot 3 sessions / 0 affiliate_click."
         }
       ],
-      "lastEvidenceAt": "2026-11-29T23:36:12Z",
-      "nextAction": "Prepare a one-post-at-a-time WordPress Draft for the ten existing AVCams-linked posts (IDs 108, 110, 112, 116, 118, 120, 122, 124, 126, 401); preserve approved tracking href, rel=sponsored nofollow noopener and affiliate_click event, add an adjacent Paid link disclosure, and wait for explicit approval before publishing.",
+      "lastEvidenceAt": "2026-11-30T00:17:58.570Z",
+      "nextAction": "Prepare one-post-at-a-time WordPress Drafts for the ten existing AVCams-linked posts (IDs 108, 110, 112, 116, 118, 120, 122, 124, 126, 401); add an adjacent Paid link label to all 15 CTA anchors, preserve exact approved href/rel/GA4 attributes and consent behavior, and wait for explicit owner approval before any publication.",
       "ownerAction": "Owner approves the exact first-post Draft and publication window; no blanket publishing or unreviewed content changes.",
       "history": [
         {
@@ -802,9 +850,15 @@
           "url": "https://github.com/heavenskybird/stripunion/actions/runs/46319756643",
           "asOf": "2026-11-30",
           "kind": "native_social_outbox_production_run"
+        },
+        {
+          "url": "https://github.com/heavenskybird/stripunion/issues/173#issuecomment-7265115477",
+          "asOf": "2026-11-30",
+          "kind": "scheduler_and_outbox_production_recheck",
+          "proof": "Three five-guide R1 batches observed across schedule/workflow_run cycles; scheduler file declares 10-minute cron but observed schedule wakeups are widely spaced; Telegram send switches remain true, X false, Buffer key absent, no sends."
         }
       ],
-      "lastEvidenceAt": "2026-11-29T23:36:12Z",
+      "lastEvidenceAt": "2026-11-30T00:17:58.570Z",
       "nextAction": "Preserve R1 single-writer behavior and observe actual business outcomes from the five latest live guides; keep Telegram disabled before any future outbox admission and leave Buffer X closed.",
       "ownerAction": null,
       "history": [
@@ -995,6 +1049,86 @@
         "status": "NOT_YET_MEASURED"
       },
       "historyInterpretation": "Backfill records review observation time, not invented original approval or deployment timestamps. Existing approved product and merged PR203 are authority; no new partner approval."
+    },
+    {
+      "id": "bongacash-model-referral-secondary-cta",
+      "status": "EVALUATED",
+      "origin": {
+        "issue": 199,
+        "url": "https://github.com/heavenskybird/stripunion/issues/199",
+        "discoveredAt": "2026-11-30T00:17:58.570Z"
+      },
+      "hypothesis": "A separate, disclosed BongaCams individual-model referral CTA on the existing 18+ creator page can capture eligible new-model referrals without replacing the existing Stripchat/AVCams onboarding route.",
+      "priority": 2,
+      "owner": "StripUnion repository operator",
+      "cost": "existing-free-stack",
+      "dependencies": [
+        "Owner review of focused Draft PR #223",
+        "BongaCash model-referral account approval remains active"
+      ],
+      "confidence": "source-backed-gap-not-measured-uplift",
+      "evidence": [
+        {
+          "url": "https://github.com/heavenskybird/stripunion/blob/main/ops/growth/offers/direct-offers.json",
+          "asOf": "2026-11-30",
+          "kind": "canonical_approved_model_referral_offer",
+          "proof": "BongaCash model referral is recorded approved_active with the exact owner-provided model-ref URL; no new tracking parameters are invented."
+        },
+        {
+          "url": "https://bongacash.com/faq",
+          "asOf": "2026-11-30",
+          "kind": "official_model_referral_terms",
+          "proof": "Up to $100 for a new eligible model with country-specific minimum earnings thresholds; previously registered models are excluded; bonus belongs to the affiliate, not the model."
+        },
+        {
+          "url": "https://stripunion.com/become-a-cam-model/",
+          "asOf": "2026-11-30",
+          "kind": "production_model_page_route_gap",
+          "proof": "Current production page contains the AVCams/StripCash route but no BongaCash model CTA."
+        },
+        {
+          "url": "https://github.com/heavenskybird/stripunion/pull/223",
+          "asOf": "2026-11-30",
+          "kind": "focused_draft_implementation",
+          "proof": "3 files / 17 additions / 1 deletion based on current main; Local Regression and Build pass; Production Regression skipped; not deployed."
+        },
+        {
+          "url": "https://github.com/heavenskybird/stripunion/actions/runs/46327575581",
+          "asOf": "2026-11-30",
+          "kind": "draft_build_validation",
+          "proof": "Build succeeded for the exact PR #223 head; no production or referral outcome."
+        }
+      ],
+      "lastEvidenceAt": "2026-11-30T00:17:58.570Z",
+      "nextAction": "Owner reviews the exact copy and PR #223; merge only after approval. After reviewed deployment, measure consented BongaCash model-referral clicks over 7/28 days and reconcile only against provider-confirmed eligible new models and payout. Keep this separate from StripCash memberId/postback attribution; no Studio route.",
+      "ownerAction": "Review and approve or reject PR #223; confirm the BongaCash account still lists the model-referral offer as active. No signup or external outreach is required for this existing approved link.",
+      "history": [
+        {
+          "from": null,
+          "to": "DISCOVERED",
+          "at": "2026-11-30T00:17:58.570Z",
+          "evidenceUrl": "https://github.com/heavenskybird/stripunion/issues/199"
+        },
+        {
+          "from": "DISCOVERED",
+          "to": "EVALUATED",
+          "at": "2026-11-30T00:17:58.570Z",
+          "evidenceUrl": "https://github.com/heavenskybird/stripunion/pull/223"
+        }
+      ],
+      "evaluation": {
+        "windowsDays": [
+          7,
+          28
+        ],
+        "metrics": [
+          "consented_model_referral_clicks",
+          "provider_confirmed_eligible_models",
+          "partner_confirmed_USD_earnings"
+        ],
+        "status": "NOT_YET_MEASURED"
+      },
+      "historyInterpretation": "PR validation is implementation evidence only. Deployment, provider credit and confirmed USD payout are separate state transitions."
     }
   ]
 }
