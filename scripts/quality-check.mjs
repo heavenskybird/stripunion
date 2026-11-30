@@ -23,6 +23,7 @@ const allowedExternalPrefixes = [
   'https://avcams.online',
   'https://go.whitetrafsa.com',
   'https://stripcash.com',
+  'https://bongacams4.com/track',
   'https://stripunion-live-models.stripunion.workers.dev',
   'https://www.googletagmanager.com',
   'https://www.clarity.ms'
@@ -84,6 +85,7 @@ const siteConfig = fs.readFileSync('src/config/site.js', 'utf8');
 for (const [label, required] of [
   ['StripCash tracking host', "STRIPCASH_TRACKING_URL = 'https://go.whitetrafsa.com/'"],
   ['StripCash affiliate userId', approvedAffiliateUserId],
+  ['BongaCash viewer RevShare URL', "BONGACASH_VIEWER_REFERRAL_URL = 'https://bongacams4.com/track?c=843651'"],
   ['StripCash source attribution ID', "STRIPCASH_SOURCE_ID = 'stripunion'"],
   ['AVCams target domain', "domain: 'avcams.online'"],
   ['AVCams default path', "defaultPath: '/girls'"]
@@ -122,6 +124,29 @@ for (const required of [
   if (!affiliateButton.includes(required)) {
     failed = true;
     console.error(`FAIL: AffiliateButton is missing required Stripcash attribution field: ${required}`);
+  }
+}
+
+const bongaCashViewerButton = fs.readFileSync('src/components/BongaCashViewerButton.astro', 'utf8');
+for (const required of [
+  'BONGACASH_VIEWER_REFERRAL_URL',
+  'data-affiliate-partner="bongacash"',
+  'data-affiliate-source={source}',
+  'data-affiliate-mode="viewer-revshare"',
+  'AFFILIATE_REL',
+  'Paid link'
+]) {
+  if (!bongaCashViewerButton.includes(required)) {
+    failed = true;
+    console.error(`FAIL: BongaCash viewer button is missing: ${required}`);
+  }
+}
+
+const chaturbateAlternativesPage = fs.readFileSync('src/pages/chaturbate-alternatives.astro', 'utf8');
+for (const required of ['BongaCashViewerButton', 'BongaCams', 'chaturbate_alternatives_bongacash_viewer']) {
+  if (!chaturbateAlternativesPage.includes(required)) {
+    failed = true;
+    console.error(`FAIL: Chaturbate alternatives page is missing BongaCams coverage: ${required}`);
   }
 }
 
