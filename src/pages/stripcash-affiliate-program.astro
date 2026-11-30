@@ -1,13 +1,15 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import StripCashReferralButton from '../components/StripCashReferralButton.astro';
+import BongaCashAffiliateReferralButton from '../components/BongaCashAffiliateReferralButton.astro';
 
 const title = 'StripCash Affiliate Program: Referral Guide for Adult Webmasters';
-const description = 'A practical guide to the StripCash affiliate-referral route for adult webmasters and affiliates, including who it fits, how the referral model works and what to verify before joining.';
+const description = 'A practical guide to direct StripCash and BongaCash affiliate-referral routes for adult webmasters, including referral terms, audience fit and what to verify before joining.';
 
 const faq = [
   ['Who is this route for?', 'It is for adult webmasters, traffic owners and affiliates who want to use StripCash affiliate tools. It is separate from viewer access and model registration.'],
   ['What is the referral share?', 'The referral route currently configured for StripUnion is 5% of referred affiliates’ earnings for life. Confirm the current terms shown by StripCash when you register because program terms can change.'],
+  ['What does BongaCash pay for a referred webmaster?', 'BongaCash’s official FAQ states 5% of a referred webmaster’s earnings for life while an active BongaCash Services Agreement remains in force. Confirm current account terms and eligibility before sending traffic.'],
   ['Does joining guarantee earnings?', 'No. Traffic quality, conversion, offer fit and other factors determine results. This page does not promise a specific income level.']
 ];
 
@@ -29,7 +31,7 @@ const faqSchema = {
       <h1>StripCash affiliate-referral guide</h1>
       <p class="lead">If you run adult traffic, content or affiliate campaigns, this is the webmaster route. It is separate from AVCams viewer traffic and the AVCams model-registration funnel.</p>
       <div class="hero-actions">
-        <StripCashReferralButton source="stripcash_referral_hero" />
+        <span class="webmaster-affiliate-cta"><StripCashReferralButton source="stripcash_referral_hero" /><small class="webmaster-paid-link-label">Paid link</small></span>
         <a class="button button-secondary" href="/avcams">Looking for viewer traffic instead?</a>
       </div>
     </div>
@@ -54,13 +56,20 @@ const faqSchema = {
       </section>
 
       <section>
+        <h2>Another approved webmaster referral route: BongaCash</h2>
+        <p>BongaCash’s official Affiliate Referral Program pays 5% of a referred webmaster’s earnings for life while an active BongaCash Services Agreement remains in force. This is separate from BongaCash viewer RevShare and individual model-referral programs. Use this route only when you intend to refer a new webmaster, not a viewer or model.</p>
+        <p><span class="webmaster-affiliate-cta"><BongaCashAffiliateReferralButton source="bongacash_webmaster_referral" /><small class="webmaster-paid-link-label">Paid link</small></span></p>
+        <p><small>Confirm current account eligibility, accepted traffic sources and the active service agreement before sending traffic. No income is guaranteed.</small></p>
+      </section>
+
+      <section>
         <h2>What to verify before joining</h2>
         <p>Review the current StripCash signup terms, payout rules, accepted traffic sources, compliance requirements and available promotion tools before committing traffic. Program rules can change, so the live registration flow is the final source of truth.</p>
       </section>
 
       <section>
         <h2>Keep the three monetization routes separate</h2>
-        <p>StripUnion now treats viewer traffic, creator/model referrals and affiliate/webmaster referrals as separate funnels. That makes attribution cleaner and prevents a visitor with one intent from being pushed into the wrong signup flow.</p>
+        <p>StripUnion treats viewer traffic, creator/model referrals and affiliate/webmaster referrals as separate funnels. The two webmaster options above are distinct partner programs with separate links and source IDs; never use a model or viewer link for a webmaster audience.</p>
       </section>
     </section>
 
@@ -70,7 +79,7 @@ const faqSchema = {
         <h2>Ready to review the current StripCash affiliate terms?</h2>
         <p>Open the official referral signup route and confirm the latest program details before you begin sending traffic.</p>
       </div>
-      <StripCashReferralButton source="stripcash_referral_mid" label="Open StripCash Affiliate Signup →" />
+      <span class="webmaster-affiliate-cta"><StripCashReferralButton source="stripcash_referral_mid" label="Open StripCash Affiliate Signup →" /><small class="webmaster-paid-link-label">Paid link</small></span>
     </section>
 
     <section class="faq">
@@ -95,7 +104,11 @@ const faqSchema = {
         <h2>Open the StripCash referral signup</h2>
         <p>Confirm the current terms and decide whether the program fits your traffic strategy.</p>
       </div>
-      <StripCashReferralButton source="stripcash_referral_bottom" />
+      <span class="webmaster-affiliate-cta"><StripCashReferralButton source="stripcash_referral_bottom" /><small class="webmaster-paid-link-label">Paid link</small></span>
     </section>
   </section>
+<style>
+  .webmaster-affiliate-cta{display:inline-flex;flex-direction:column;align-items:flex-start;gap:4px;vertical-align:top}
+  .webmaster-paid-link-label{display:block;color:var(--muted);font-size:.75rem;line-height:1.2}
+</style>
 </BaseLayout>

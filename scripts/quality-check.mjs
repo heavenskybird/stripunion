@@ -24,6 +24,7 @@ const allowedExternalPrefixes = [
   'https://go.whitetrafsa.com',
   'https://stripcash.com',
   'https://bongacash.com/model-ref?c=843655',
+  'https://bongacash.com/ref?c=843654',
   'https://stripunion-live-models.stripunion.workers.dev',
   'https://www.googletagmanager.com',
   'https://www.clarity.ms'
@@ -87,6 +88,7 @@ for (const [label, required] of [
   ['StripCash affiliate userId', approvedAffiliateUserId],
   ['StripCash source attribution ID', "STRIPCASH_SOURCE_ID = 'stripunion'"],
   ['BongaCash model referral URL', "BONGACASH_MODEL_REFERRAL_URL = 'https://bongacash.com/model-ref?c=843655'"],
+  ['BongaCash affiliate referral URL', "BONGACASH_AFFILIATE_REFERRAL_URL = 'https://bongacash.com/ref?c=843654'"],
   ['AVCams target domain', "domain: 'avcams.online'"],
   ['AVCams default path', "defaultPath: '/girls'"]
 ]) {
@@ -125,6 +127,38 @@ for (const required of [
     failed = true;
     console.error(`FAIL: AffiliateButton is missing required Stripcash attribution field: ${required}`);
   }
+}
+
+const bongaCashAffiliateButton = fs.readFileSync('src/components/BongaCashAffiliateReferralButton.astro', 'utf8');
+for (const required of [
+  'BONGACASH_AFFILIATE_REFERRAL_URL',
+  'data-affiliate-partner="bongacash"',
+  'data-affiliate-source={source}',
+  'data-affiliate-mode="affiliate-referral"',
+  'AFFILIATE_REL'
+]) {
+  if (!bongaCashAffiliateButton.includes(required)) {
+    failed = true;
+    console.error(`FAIL: BongaCash affiliate referral button is missing: ${required}`);
+  }
+}
+
+const webmasterAffiliatePage = fs.readFileSync('src/pages/stripcash-affiliate-program.astro', 'utf8');
+for (const required of [
+  'BongaCashAffiliateReferralButton',
+  'bongacash_webmaster_referral',
+  '5% of a referred webmaster’s earnings for life',
+  'while an active BongaCash Services Agreement remains in force'
+]) {
+  if (!webmasterAffiliatePage.includes(required)) {
+    failed = true;
+    console.error(`FAIL: webmaster affiliate page is missing BongaCash referral evidence: ${required}`);
+  }
+}
+const webmasterPaidLinkCount = (webmasterAffiliatePage.match(/class="webmaster-paid-link-label">Paid link<\/small>/g) || []).length;
+if (webmasterPaidLinkCount !== 4) {
+  failed = true;
+  console.error(`FAIL: webmaster affiliate page must label all four referral CTAs; found ${webmasterPaidLinkCount}.`);
 }
 
 const affiliateLib = fs.readFileSync('src/lib/affiliate.js', 'utf8');
