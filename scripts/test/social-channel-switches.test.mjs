@@ -89,9 +89,11 @@ test('Native workflow hard-quarantines all outbound channels and preserves indep
     assert.equal([...text.matchAll(new RegExp(`${name}: 'false'`, 'g'))].length, 4);
   }
   assert.match(text, /TELEGRAM_AUTONOMY_ENABLED: 'false'/);
-  assert.doesNotMatch(text, /SOCIAL_OUTBOX_(SEND|X_SEND|TELEGRAM_SEND)_ENABLED:\\s*\\$\\{\\{\\s*vars\\./);
+  for (const name of ['SOCIAL_OUTBOX_SEND_ENABLED', 'SOCIAL_OUTBOX_X_SEND_ENABLED', 'SOCIAL_OUTBOX_TELEGRAM_SEND_ENABLED']) {
+    assert.ok(!text.includes(`${name}: ${{ vars.${name}`));
+  }
   assert.doesNotMatch(text, /TELEGRAM_AUTONOMY_ENABLED: 'true'/);
   const seo = await fs.readFile(new URL('../../.github/workflows/seo-data-daily.yml', import.meta.url), 'utf8');
   const collect = seo.split('      - name: Collect Buffer performance')[1].split('      - name: ')[0];
   assert.ok(!collect.includes('SOCIAL_OUTBOX_X_SEND_ENABLED') && !collect.includes('SOCIAL_OUTBOX_SEND_ENABLED'));
-});;
+});
