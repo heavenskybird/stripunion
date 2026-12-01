@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-30T10:00:58.982Z",
+  "generatedAt": "2026-12-01T17:35:00.376Z",
   "scope": "tracked Astro pages plus indexable data-driven reviews; WordPress draft inventory remains separate",
   "sources": {
-    "gsc": "2026-11-30T09:57:16.466Z",
-    "bing": "2026-11-30T09:57:38.688Z",
+    "gsc": "2026-12-01T17:29:35.637Z",
+    "bing": "2026-12-01T17:29:58.215Z",
     "wordpressDrafts": {
       "status": "unavailable",
       "reason": "No authenticated WordPress draft-listing connector or repository export is available."
@@ -37,7 +37,7 @@
         "wordCount": 716,
         "headings": 10,
         "links": 9,
-        "queryImpressions": 1083
+        "queryImpressions": 1198
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready",
@@ -63,7 +63,7 @@
         "wordCount": 748,
         "headings": 8,
         "links": 9,
-        "queryImpressions": 3599
+        "queryImpressions": 3736
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready",
@@ -89,7 +89,7 @@
         "wordCount": 341,
         "headings": 5,
         "links": 9,
-        "queryImpressions": 1583
+        "queryImpressions": 1596
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready",
@@ -115,7 +115,7 @@
         "wordCount": 437,
         "headings": 5,
         "links": 7,
-        "queryImpressions": 236
+        "queryImpressions": 232
       },
       "candidateType": "update data-driven review",
       "qualityGate": "review-ready",
@@ -167,7 +167,7 @@
         "wordCount": 336,
         "headings": 6,
         "links": 6,
-        "queryImpressions": 1554
+        "queryImpressions": 1633
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready",
@@ -193,7 +193,7 @@
         "wordCount": 751,
         "headings": 7,
         "links": 5,
-        "queryImpressions": 350
+        "queryImpressions": 365
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready",
@@ -219,7 +219,7 @@
         "wordCount": 516,
         "headings": 7,
         "links": 3,
-        "queryImpressions": 534
+        "queryImpressions": 569
       },
       "candidateType": "update data-driven review",
       "qualityGate": "review-ready",
@@ -245,7 +245,7 @@
         "wordCount": 434,
         "headings": 7,
         "links": 3,
-        "queryImpressions": 707
+        "queryImpressions": 752
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready",
@@ -271,7 +271,7 @@
         "wordCount": 725,
         "headings": 7,
         "links": 3,
-        "queryImpressions": 552
+        "queryImpressions": 565
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready",
@@ -297,7 +297,7 @@
         "wordCount": 283,
         "headings": 5,
         "links": 3,
-        "queryImpressions": 250
+        "queryImpressions": 247
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "needs editorial review",
@@ -323,7 +323,7 @@
         "wordCount": 229,
         "headings": 4,
         "links": 2,
-        "queryImpressions": 292
+        "queryImpressions": 298
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "needs editorial review",
@@ -349,7 +349,7 @@
         "wordCount": 293,
         "headings": 4,
         "links": 3,
-        "queryImpressions": 525
+        "queryImpressions": 526
       },
       "candidateType": "update data-driven review",
       "qualityGate": "needs editorial review",
@@ -375,7 +375,7 @@
         "wordCount": 364,
         "headings": 5,
         "links": 0,
-        "queryImpressions": 419
+        "queryImpressions": 434
       },
       "candidateType": "update data-driven review",
       "qualityGate": "review-ready",
@@ -401,7 +401,7 @@
         "wordCount": 352,
         "headings": 4,
         "links": 3,
-        "queryImpressions": 71
+        "queryImpressions": 73
       },
       "candidateType": "update data-driven review",
       "qualityGate": "review-ready",
@@ -427,7 +427,7 @@
         "wordCount": 929,
         "headings": 7,
         "links": 3,
-        "queryImpressions": 74
+        "queryImpressions": 77
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready",
@@ -453,7 +453,7 @@
         "wordCount": 555,
         "headings": 7,
         "links": 3,
-        "queryImpressions": 1773
+        "queryImpressions": 1868
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready",
@@ -479,7 +479,7 @@
         "wordCount": 197,
         "headings": 3,
         "links": 6,
-        "queryImpressions": 137
+        "queryImpressions": 143
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "needs editorial review",
@@ -505,7 +505,7 @@
         "wordCount": 491,
         "headings": 8,
         "links": 5,
-        "queryImpressions": 156
+        "queryImpressions": 158
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready",
@@ -531,7 +531,7 @@
         "wordCount": 150,
         "headings": 3,
         "links": 0,
-        "queryImpressions": 16
+        "queryImpressions": 17
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "needs editorial review",
@@ -564,32 +564,6 @@
       "rank": 21
     },
     {
-      "route": "/vrporn",
-      "title": "VRPorn Review: VR Library, Headset Fit & Subscription Model",
-      "cluster": "mobile/device",
-      "score": 61,
-      "contentSource": "review-data",
-      "scorecard": {
-        "commercialIntent": 5,
-        "keywordOpportunity": 2,
-        "uniqueness": 4,
-        "freshnessSignal": 2,
-        "overlapRisk": 0.19,
-        "internalLinkPotential": 0,
-        "affiliateRelevance": 0,
-        "contentCompleteness": 4
-      },
-      "signals": {
-        "wordCount": 374,
-        "headings": 5,
-        "links": 0,
-        "queryImpressions": 15
-      },
-      "candidateType": "update data-driven review",
-      "qualityGate": "review-ready",
-      "rank": 22
-    },
-    {
       "route": "/f95zone",
       "title": "F95Zone Review 2026: Adult Games, Visual Novels & Community",
       "cluster": "platform reviews",
@@ -610,6 +584,32 @@
         "headings": 6,
         "links": 3,
         "queryImpressions": 0
+      },
+      "candidateType": "update data-driven review",
+      "qualityGate": "review-ready",
+      "rank": 22
+    },
+    {
+      "route": "/vrporn",
+      "title": "VRPorn Review: VR Library, Headset Fit & Subscription Model",
+      "cluster": "mobile/device",
+      "score": 57,
+      "contentSource": "review-data",
+      "scorecard": {
+        "commercialIntent": 5,
+        "keywordOpportunity": 1,
+        "uniqueness": 4,
+        "freshnessSignal": 2,
+        "overlapRisk": 0.19,
+        "internalLinkPotential": 0,
+        "affiliateRelevance": 0,
+        "contentCompleteness": 4
+      },
+      "signals": {
+        "wordCount": 374,
+        "headings": 5,
+        "links": 0,
+        "queryImpressions": 14
       },
       "candidateType": "update data-driven review",
       "qualityGate": "review-ready",
@@ -661,7 +661,7 @@
         "wordCount": 602,
         "headings": 8,
         "links": 8,
-        "queryImpressions": 12
+        "queryImpressions": 11
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready",
@@ -741,7 +741,7 @@
         "wordCount": 716,
         "headings": 10,
         "links": 9,
-        "queryImpressions": 1083
+        "queryImpressions": 1198
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready"
@@ -766,7 +766,7 @@
         "wordCount": 748,
         "headings": 8,
         "links": 9,
-        "queryImpressions": 3599
+        "queryImpressions": 3736
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready"
@@ -791,7 +791,7 @@
         "wordCount": 341,
         "headings": 5,
         "links": 9,
-        "queryImpressions": 1583
+        "queryImpressions": 1596
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready"
@@ -816,7 +816,7 @@
         "wordCount": 437,
         "headings": 5,
         "links": 7,
-        "queryImpressions": 236
+        "queryImpressions": 232
       },
       "candidateType": "update data-driven review",
       "qualityGate": "review-ready"
@@ -866,7 +866,7 @@
         "wordCount": 336,
         "headings": 6,
         "links": 6,
-        "queryImpressions": 1554
+        "queryImpressions": 1633
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready"
@@ -891,7 +891,7 @@
         "wordCount": 751,
         "headings": 7,
         "links": 5,
-        "queryImpressions": 350
+        "queryImpressions": 365
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready"
@@ -916,7 +916,7 @@
         "wordCount": 516,
         "headings": 7,
         "links": 3,
-        "queryImpressions": 534
+        "queryImpressions": 569
       },
       "candidateType": "update data-driven review",
       "qualityGate": "review-ready"
@@ -941,7 +941,7 @@
         "wordCount": 434,
         "headings": 7,
         "links": 3,
-        "queryImpressions": 707
+        "queryImpressions": 752
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready"
@@ -966,7 +966,7 @@
         "wordCount": 725,
         "headings": 7,
         "links": 3,
-        "queryImpressions": 552
+        "queryImpressions": 565
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready"
@@ -991,7 +991,7 @@
         "wordCount": 283,
         "headings": 5,
         "links": 3,
-        "queryImpressions": 250
+        "queryImpressions": 247
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "needs editorial review"
@@ -1016,7 +1016,7 @@
         "wordCount": 229,
         "headings": 4,
         "links": 2,
-        "queryImpressions": 292
+        "queryImpressions": 298
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "needs editorial review"
@@ -1041,7 +1041,7 @@
         "wordCount": 293,
         "headings": 4,
         "links": 3,
-        "queryImpressions": 525
+        "queryImpressions": 526
       },
       "candidateType": "update data-driven review",
       "qualityGate": "needs editorial review"
@@ -1066,7 +1066,7 @@
         "wordCount": 364,
         "headings": 5,
         "links": 0,
-        "queryImpressions": 419
+        "queryImpressions": 434
       },
       "candidateType": "update data-driven review",
       "qualityGate": "review-ready"
@@ -1091,7 +1091,7 @@
         "wordCount": 352,
         "headings": 4,
         "links": 3,
-        "queryImpressions": 71
+        "queryImpressions": 73
       },
       "candidateType": "update data-driven review",
       "qualityGate": "review-ready"
@@ -1116,7 +1116,7 @@
         "wordCount": 929,
         "headings": 7,
         "links": 3,
-        "queryImpressions": 74
+        "queryImpressions": 77
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready"
@@ -1141,7 +1141,7 @@
         "wordCount": 555,
         "headings": 7,
         "links": 3,
-        "queryImpressions": 1773
+        "queryImpressions": 1868
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready"
@@ -1166,7 +1166,7 @@
         "wordCount": 197,
         "headings": 3,
         "links": 6,
-        "queryImpressions": 137
+        "queryImpressions": 143
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "needs editorial review"
@@ -1191,7 +1191,7 @@
         "wordCount": 491,
         "headings": 8,
         "links": 5,
-        "queryImpressions": 156
+        "queryImpressions": 158
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready"
@@ -1216,7 +1216,7 @@
         "wordCount": 150,
         "headings": 3,
         "links": 0,
-        "queryImpressions": 16
+        "queryImpressions": 17
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "needs editorial review"
@@ -1247,31 +1247,6 @@
       "qualityGate": "review-ready"
     },
     {
-      "route": "/vrporn",
-      "title": "VRPorn Review: VR Library, Headset Fit & Subscription Model",
-      "cluster": "mobile/device",
-      "score": 61,
-      "contentSource": "review-data",
-      "scorecard": {
-        "commercialIntent": 5,
-        "keywordOpportunity": 2,
-        "uniqueness": 4,
-        "freshnessSignal": 2,
-        "overlapRisk": 0.19,
-        "internalLinkPotential": 0,
-        "affiliateRelevance": 0,
-        "contentCompleteness": 4
-      },
-      "signals": {
-        "wordCount": 374,
-        "headings": 5,
-        "links": 0,
-        "queryImpressions": 15
-      },
-      "candidateType": "update data-driven review",
-      "qualityGate": "review-ready"
-    },
-    {
       "route": "/f95zone",
       "title": "F95Zone Review 2026: Adult Games, Visual Novels & Community",
       "cluster": "platform reviews",
@@ -1292,6 +1267,31 @@
         "headings": 6,
         "links": 3,
         "queryImpressions": 0
+      },
+      "candidateType": "update data-driven review",
+      "qualityGate": "review-ready"
+    },
+    {
+      "route": "/vrporn",
+      "title": "VRPorn Review: VR Library, Headset Fit & Subscription Model",
+      "cluster": "mobile/device",
+      "score": 57,
+      "contentSource": "review-data",
+      "scorecard": {
+        "commercialIntent": 5,
+        "keywordOpportunity": 1,
+        "uniqueness": 4,
+        "freshnessSignal": 2,
+        "overlapRisk": 0.19,
+        "internalLinkPotential": 0,
+        "affiliateRelevance": 0,
+        "contentCompleteness": 4
+      },
+      "signals": {
+        "wordCount": 374,
+        "headings": 5,
+        "links": 0,
+        "queryImpressions": 14
       },
       "candidateType": "update data-driven review",
       "qualityGate": "review-ready"
@@ -1341,7 +1341,7 @@
         "wordCount": 602,
         "headings": 8,
         "links": 8,
-        "queryImpressions": 12
+        "queryImpressions": 11
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready"
