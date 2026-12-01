@@ -1,37 +1,37 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T21:26:24.964Z",
+  "generatedAt": "2026-12-01T00:44:43.200Z",
   "targetCount": 5,
   "count": 5,
   "carryoverCount": 0,
   "generatedCount": 5,
   "artifactFiles": [
-    "ops/editorial/content-artifacts/adult-anime-adaptation-completeness-audit.json",
-    "ops/editorial/content-artifacts/vr-adult-platform-headset-network-dependency-planner.json",
-    "ops/editorial/content-artifacts/free-video-search-freshness-evidence-workflow.json",
-    "ops/editorial/content-artifacts/adult-games-project-maintenance-signal-check.json",
-    "ops/editorial/content-artifacts/adult-shop-product-batch-and-variant-order-check.json"
+    "ops/editorial/content-artifacts/adult-platform-site-legitimacy-check-before-payment.json",
+    "ops/editorial/content-artifacts/dating-platform-relocation-discovery-transition-plan.json",
+    "ops/editorial/content-artifacts/live-cam-paid-session-interruption-recovery-plan.json",
+    "ops/editorial/content-artifacts/creator-platform-brand-legal-identity-disclosure-map.json",
+    "ops/editorial/content-artifacts/premium-video-event-replay-access-decision.json"
   ],
   "guideFiles": [
-    "src/data/guides/adult-anime-adaptation-completeness-audit.js",
-    "src/data/guides/vr-adult-platform-headset-network-dependency-planner.js",
-    "src/data/guides/free-video-search-freshness-evidence-workflow.js",
-    "src/data/guides/adult-games-project-maintenance-signal-check.js",
-    "src/data/guides/adult-shop-product-batch-and-variant-order-check.js"
+    "src/data/guides/adult-platform-site-legitimacy-check-before-payment.js",
+    "src/data/guides/dating-platform-relocation-discovery-transition-plan.js",
+    "src/data/guides/live-cam-paid-session-interruption-recovery-plan.js",
+    "src/data/guides/creator-platform-brand-legal-identity-disclosure-map.js",
+    "src/data/guides/premium-video-event-replay-access-decision.js"
   ],
   "categories": [
-    "hentai-anime",
-    "vr-ar",
-    "free-videos",
-    "adult-games",
-    "adult-shops"
+    "privacy-safety-payment",
+    "dating-hookups",
+    "live-cams",
+    "creator-platforms",
+    "premium-videos"
   ],
   "backlogIds": [
-    "adult-anime-adaptation-completeness-audit",
-    "vr-adult-platform-headset-network-dependency-planner",
-    "free-video-search-freshness-evidence-workflow",
-    "adult-games-project-maintenance-signal-check",
-    "adult-shop-product-batch-and-variant-order-check"
+    "adult-platform-site-legitimacy-check-before-payment",
+    "dating-platform-relocation-discovery-transition-plan",
+    "live-cam-paid-session-interruption-recovery-plan",
+    "creator-platform-brand-legal-identity-disclosure-map",
+    "premium-video-event-replay-access-decision"
   ],
   "skippedCarryover": [],
   "growthIntelligence": {
@@ -43,6 +43,5 @@
     "ctaSignalCount": 0,
     "behaviorSignalCount": 0
   },
-  "r1CycleId": "46516141811",
-  "phase": "closed"
+  "r1CycleId": "46547413601"
 }
