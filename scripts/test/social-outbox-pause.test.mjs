@@ -35,12 +35,15 @@ test('actual paused CLI emits summary/output with zero network or provider work'
 test('native social has trusted main-only producer completion fallback when cron does not arrive', async () => {
   const workflow = await fs.readFile(new URL('../../.github/workflows/social-outbox.yml', import.meta.url), 'utf8');
   assert.match(workflow, /workflow_run:\s*\n\s*workflows: \['Editorial producer scheduler'\]/);
+  for (const name of ['SOCIAL_OUTBOX_SEND_ENABLED', 'SOCIAL_OUTBOX_X_SEND_ENABLED', 'SOCIAL_OUTBOX_TELEGRAM_SEND_ENABLED']) {
+    assert.match(workflow, new RegExp(`${name}: 'false'`));
+  }
+  assert.match(workflow, /TELEGRAM_AUTONOMY_ENABLED: 'false'/);
+  assert.doesNotMatch(workflow, /SOCIAL_OUTBOX_(SEND|X_SEND|TELEGRAM_SEND)_ENABLED:\\s*\\$\\{\\{\\s*vars\\./);
   assert.match(workflow, /types: \[completed\]/);
   assert.match(workflow, /github\.event\.workflow_run\.head_branch == 'main'/);
   assert.match(workflow, /github\.event\.workflow_run\.conclusion == 'success'/);
   assert.match(workflow, /concurrency:[\s\S]*?native-social-outbox/);
-  assert.match(workflow, /SOCIAL_OUTBOX_X_SEND_ENABLED: \$\{\{ vars\.SOCIAL_OUTBOX_X_SEND_ENABLED \|\| 'false' \}\}/);
-  assert.match(workflow, /SOCIAL_OUTBOX_TELEGRAM_SEND_ENABLED: \$\{\{ vars\.SOCIAL_OUTBOX_TELEGRAM_SEND_ENABLED \|\| 'false' \}\}/);
 });
 
 test('scheduled workflow gates every operational step, while enabled failures and SEO degradation stay visible', async () => {
