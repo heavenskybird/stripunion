@@ -1,37 +1,37 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T05:46:28.301Z",
+  "generatedAt": "2026-12-02T18:09:28.031Z",
   "targetCount": 5,
   "count": 5,
   "carryoverCount": 0,
-  "generatedCount": 0,
+  "generatedCount": 5,
   "artifactFiles": [
-    "ops/editorial/content-artifacts/premium-video-account-access-continuity-planner.json",
-    "ops/editorial/content-artifacts/live-cam-viewer-identity-listing-visibility-check.json",
-    "ops/editorial/content-artifacts/creator-platform-public-post-correction-policy-planner.json",
-    "ops/editorial/content-artifacts/adult-platform-wearable-notification-privacy-plan.json",
-    "ops/editorial/content-artifacts/dating-platform-mutual-acquaintance-discovery-boundaries.json"
+    "ops/editorial/content-artifacts/adult-anime-platform-help-center-coverage-audit.json",
+    "ops/editorial/content-artifacts/vr-platform-cancellation-confirmation-evidence-check.json",
+    "ops/editorial/content-artifacts/free-video-platform-domain-transition-checklist.json",
+    "ops/editorial/content-artifacts/adult-games-cloud-save-conflict-recovery-workflow.json",
+    "ops/editorial/content-artifacts/adult-shop-product-documentation-after-purchase-access-audit.json"
   ],
   "guideFiles": [
-    "src/data/guides/premium-video-account-access-continuity-planner.js",
-    "src/data/guides/live-cam-viewer-identity-listing-visibility-check.js",
-    "src/data/guides/creator-platform-public-post-correction-policy-planner.js",
-    "src/data/guides/adult-platform-wearable-notification-privacy-plan.js",
-    "src/data/guides/dating-platform-mutual-acquaintance-discovery-boundaries.js"
+    "src/data/guides/adult-anime-platform-help-center-coverage-audit.js",
+    "src/data/guides/vr-platform-cancellation-confirmation-evidence-check.js",
+    "src/data/guides/free-video-platform-domain-transition-checklist.js",
+    "src/data/guides/adult-games-cloud-save-conflict-recovery-workflow.js",
+    "src/data/guides/adult-shop-product-documentation-after-purchase-access-audit.js"
   ],
   "categories": [
-    "premium-videos",
-    "live-cams",
-    "creator-platforms",
-    "privacy-safety-payment",
-    "dating-hookups"
+    "hentai-anime",
+    "vr-ar",
+    "free-videos",
+    "adult-games",
+    "adult-shops"
   ],
   "backlogIds": [
-    "premium-video-account-access-continuity-planner",
-    "live-cam-viewer-identity-listing-visibility-check",
-    "creator-platform-public-post-correction-policy-planner",
-    "adult-platform-wearable-notification-privacy-plan",
-    "dating-platform-mutual-acquaintance-discovery-boundaries"
+    "adult-anime-platform-help-center-coverage-audit",
+    "vr-platform-cancellation-confirmation-evidence-check",
+    "free-video-platform-domain-transition-checklist",
+    "adult-games-cloud-save-conflict-recovery-workflow",
+    "adult-shop-product-documentation-after-purchase-access-audit"
   ],
   "skippedCarryover": [],
   "growthIntelligence": {
@@ -43,8 +43,5 @@
     "ctaSignalCount": 0,
     "behaviorSignalCount": 0
   },
-  "r1CycleId": "46819315568",
-  "mode": "recovery",
-  "recoveryCount": 5,
-  "phase": "closed"
+  "r1CycleId": "46935736438"
 }
