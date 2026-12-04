@@ -39,8 +39,11 @@ test('native social has trusted main-only producer completion fallback when cron
   assert.match(workflow, /github\.event\.workflow_run\.head_branch == 'main'/);
   assert.match(workflow, /github\.event\.workflow_run\.conclusion == 'success'/);
   assert.match(workflow, /concurrency:[\s\S]*?native-social-outbox/);
-  assert.match(workflow, /SOCIAL_OUTBOX_X_SEND_ENABLED: \$\{\{ vars\.SOCIAL_OUTBOX_X_SEND_ENABLED \|\| 'false' \}\}/);
-  assert.match(workflow, /SOCIAL_OUTBOX_TELEGRAM_SEND_ENABLED: \$\{\{ vars\.SOCIAL_OUTBOX_TELEGRAM_SEND_ENABLED \|\| 'false' \}\}/);
+  assert.match(workflow, /SOCIAL_OUTBOX_SEND_ENABLED: 'false'/);
+  assert.match(workflow, /SOCIAL_OUTBOX_X_SEND_ENABLED: 'false'/);
+  assert.match(workflow, /SOCIAL_OUTBOX_TELEGRAM_SEND_ENABLED: 'false'/);
+  assert.match(workflow, /TELEGRAM_AUTONOMY_ENABLED: 'false'/);
+  assert.doesNotMatch(workflow, /SOCIAL_OUTBOX_(SEND|X_SEND|TELEGRAM_SEND)_ENABLED: \\$\\{\\{ vars\\./);
 });
 
 test('scheduled workflow gates every operational step, while enabled failures and SEO degradation stay visible', async () => {
