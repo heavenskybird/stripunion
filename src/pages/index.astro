@@ -1,6 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import AffiliateButton from '../components/AffiliateButton.astro';
+import PaidAffiliateButton from '../components/PaidAffiliateButton.astro';
 import ReviewCard from '../components/ReviewCard.astro';
 import LiveModelsGrid from '../components/LiveModelsGrid.astro';
 import { categories } from '../data/categories.js';
@@ -19,7 +19,7 @@ const featured = [reviews.stripchat, reviews.chaturbate, reviews.livejasmin, rev
       <h1>Adult platform reviews without the guesswork.</h1>
       <p>StripUnion helps you compare how adult platforms actually work — access model, paid features, usability, privacy considerations and key trade-offs — before you leave our site.</p>
       <div class="hero-actions">
-        <AffiliateButton source="homepage_hero" />
+        <PaidAffiliateButton source="homepage_hero" />
         <a class="button button-secondary" href="/stripchat-vs-chaturbate">Compare live cam options</a>
       </div>
     </div>

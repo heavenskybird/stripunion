@@ -124,3 +124,17 @@ CTR is diagnostic. Revenue is the objective.
 Do not add a server-side postback receiver yet.
 
 Statistics already exposes the dimensions required for early optimization. Add postbacks when traffic volume is meaningful enough that automated event joining or paid-media optimization justifies additional infrastructure.
+
+
+## Model referrals are a separate main-site route
+
+StripCash Support's article “Can I recruit models, studios, or new affiliates through my white-label?” was updated 10 September 2026. It states that a white-label has no dedicated model-referral landing page: model registration must be sent to the main Stripchat site. The documented direct route is `https://stripchat.com/become-a-model` with the account's `userId` and `sourceId`. The article also states there is no studio-acquisition referral program and no commission for models recruited by studios.
+
+Production implementation:
+- Use `program="model-referral"` on model registration CTAs.
+- Route to `stripchat.com/become-a-model`, never `avcams.online/signup/model`.
+- Keep the documented `userId` and `sourceId` parameters.
+- The browser may append the existing `memberId` for click/postback joining and `p3` for first-touch acquisition; model-registration postback credit remains unproven until matched against the provider report.
+- Do not describe studio signup or studio-recruited models as commissionable.
+
+Official source: https://help.stripcash.com/hc/en-us/articles/30212048997532-Can-I-recruit-models-studios-or-new-affiliates-through-my-white-label

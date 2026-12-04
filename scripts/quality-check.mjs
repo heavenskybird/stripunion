@@ -21,6 +21,7 @@ const allowedExternalPrefixes = [
   'https://stripunion.com',
   'https://blog.stripunion.com',
   'https://avcams.online',
+  'https://stripchat.com',
   'https://go.whitetrafsa.com',
   'https://stripcash.com',
   'https://stripunion-live-models.stripunion.workers.dev',
@@ -185,7 +186,7 @@ for (const required of ['ModelsCatalog', 'AttributionStore', '/events/click', '/
 }
 
 const avcamsPage = fs.readFileSync('src/pages/avcams.astro', 'utf8');
-for (const required of ['AVCams', 'LiveModelsGrid', 'destinationPath="/signup/model"', '/search/magic-search/', 'avcams_search_cosplay', 'avcams_search_gaming', 'avcams_search_natural', 'avcams_search_office']) {
+for (const required of ['AVCams', 'LiveModelsGrid', 'program="model-referral"', '/search/magic-search/', 'avcams_search_cosplay', 'avcams_search_gaming', 'avcams_search_natural', 'avcams_search_office']) {
   if (!avcamsPage.includes(required)) {
     failed = true;
     console.error(`FAIL: first-class AVCams landing page is missing required content: ${required}`);
@@ -235,7 +236,7 @@ for (const required of ['StripCash affiliate-referral guide', '5% lifetime share
 }
 
 const creatorPage = fs.readFileSync('src/pages/become-a-cam-model.astro', 'utf8');
-for (const required of ['Review official Stripchat model registration via AVCams', 'destinationPath="/signup/model"', 'Earnings are variable and never guaranteed', 'No studio signup promoted', 'Paid referral', 'AVCams does not register models itself']) {
+for (const required of ['Review official Stripchat model registration via AVCams', 'program="model-referral"', 'Earnings are variable and never guaranteed', 'No studio signup promoted', 'Paid referral', 'AVCams does not register models itself']) {
   if (!creatorPage.includes(required)) {
     failed = true;
     console.error(`FAIL: creator acquisition page is missing required content: ${required}`);

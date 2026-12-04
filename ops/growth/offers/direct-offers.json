@@ -29,13 +29,14 @@
       "studio_referral_monetization": "none_do_not_promote",
       "affiliate_tracking": "StripCash userId + memberId + campaignId/sourceId/p1/p2/p3",
       "viewer_default_path": "/girls",
-      "model_signup_path": "/signup/model",
+      "model_signup_path": "/become-a-model",
       "strategic_role": "primary conversion destination for StripUnion and blog traffic",
       "approval_status": "approved_active",
       "eligibility_verification": "Existing operator approval recorded; validate current territory/device/account terms before claiming eligibility.",
-      "model_direct_tracking_url": "https://go.mavrtracktor.com/signup/model?userId=103b9c78aec8b8b06d334ded4b9d5ae3c0c8add13eea35b59fc519455ece9fe2",
-      "model_whitelabel_navigation_url": "https://avcams.online/signup/model",
-      "model_whitelabel_route_note": "Owner confirms side-navigation model signup and fixed direct tracker both attribute to StripCash account; no false payroll claims."
+      "model_direct_tracking_url": "https://stripchat.com/become-a-model?userId=103b9c78aec8b8b06d334ded4b9d5ae3c0c8add13eea35b59fc519455ece9fe2&sourceId=stripunion",
+      "model_whitelabel_route_note": "Do not use avcams.online/signup/model as the registration destination. StripCash official Help Center updated 2026-09-10 requires white-label model registration to redirect to the main Stripchat site.",
+      "model_direct_route_source": "StripCash official Help Center updated 2026-09-10; documented main-site route with account userId and sourceId.",
+      "model_referral_credit_status": "pending_provider_confirmation"
     },
     {
       "id": "stripchat",
@@ -46,16 +47,17 @@
       "official_url": "https://stripcash.com/",
       "relationship": "first_party_operator_program",
       "viewer_affiliate_status": "active_via_avcams_whitelabel",
-      "model_referral_status": "active_via_avcams_whitelabel",
+      "model_referral_status": "main_site_route_required_credit_not_yet_verified",
       "whitelabel_status": "active",
       "whitelabel_domain": "avcams.online",
       "standard_revshare_observed": "20%",
-      "model_referral_route": "/signup/model",
+      "model_referral_route": "/become-a-model",
       "commercial_destination": "avcams",
       "approval_status": "approved_via_avcams_only",
       "eligibility_verification": "Existing operator approval recorded; validate current territory/device/account terms before claiming eligibility.",
-      "model_direct_tracking_url": "https://go.mavrtracktor.com/signup/model?userId=103b9c78aec8b8b06d334ded4b9d5ae3c0c8add13eea35b59fc519455ece9fe2",
-      "model_direct_route_source": "owner confirmed both direct and AVCams side navigation routes commissionable on 2026-11-15; final credited reward not independently observed"
+      "model_direct_tracking_url": "https://stripchat.com/become-a-model?userId=103b9c78aec8b8b06d334ded4b9d5ae3c0c8add13eea35b59fc519455ece9fe2&sourceId=stripunion",
+      "model_direct_route_source": "StripCash official Help Center updated 2026-09-10; documented main-site route with account userId and sourceId.",
+      "studio_referral_policy": "none_do_not_promote"
     },
     {
       "id": "chaturbate",

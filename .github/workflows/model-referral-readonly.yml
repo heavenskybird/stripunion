@@ -1,5 +1,20 @@
 name: Model referral read-only acceptance
 on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/model-referral-readonly.yml'
+      - 'scripts/model-referral-audit.mjs'
+      - 'scripts/quality-check.mjs'
+      - 'scripts/test/model-referral.test.mjs'
+      - 'src/pages/become-a-cam-model.astro'
+      - 'src/pages/avcams.astro'
+      - 'src/lib/affiliate.js'
+      - 'src/config/site.js'
+      - 'src/components/AffiliateButton.astro'
+      - 'src/components/PaidAffiliateButton.astro'
+      - 'src/layouts/BaseLayout.astro'
+      - 'ops/growth/offers/direct-offers.json'
   push:
     branches: [codex/model-referral-20261115]
     paths:
@@ -9,7 +24,11 @@ on:
       - 'src/pages/become-a-cam-model.astro'
       - 'src/pages/avcams.astro'
       - 'src/lib/affiliate.js'
+      - 'src/config/site.js'
       - 'src/components/AffiliateButton.astro'
+      - 'src/components/PaidAffiliateButton.astro'
+      - 'src/layouts/BaseLayout.astro'
+      - 'ops/growth/offers/direct-offers.json'
 permissions:
   contents: read
 concurrency:
@@ -29,7 +48,7 @@ jobs:
       - run: npm install --no-audit --no-fund
       - run: node --test scripts/test/model-referral.test.mjs
       - run: npm run check && PUBLIC_ALLOW_INDEXING=true npm run build && npm run check:prod-seo
-      - name: Observe live model paths without signup or click receiver
+      - name: Inspect live page link shape without following affiliate URLs
         run: node scripts/model-referral-audit.mjs
       - run: npx playwright install --with-deps chromium
       - name: Verify creator and AVCams responsive UI

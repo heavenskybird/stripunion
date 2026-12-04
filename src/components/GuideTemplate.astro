@@ -2,7 +2,7 @@
 import { searchCanonical } from '../config/search-canonical.mjs';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import StripCashReferralButton from './StripCashReferralButton.astro';
-import AffiliateButton from './AffiliateButton.astro';
+import PaidAffiliateButton from './PaidAffiliateButton.astro';
 import { guideCommercialOffer } from '../config/guide-commercial-policy.mjs';
 
 const { guide } = Astro.props;
@@ -96,14 +96,16 @@ const showStripCashReferralTrial = commercialOffer === 'stripcash-affiliate-refe
           <span class="kicker">Paid referral · Verified operator program</span>
           <h2>Review an official adult webcam affiliate program</h2>
           <p>
-            StripCash is a first-party affiliate program for Stripchat traffic. Compare its current
-            allowed traffic sources, referral terms, tracking and payout policies with other programs
-            before applying. It will not be suitable for every adult-content audience.
+            StripCash is a first-party affiliate program for Stripchat traffic. Its official help center,
+            updated 10 September 2026, says the Affiliate Referral Program pays 5% of revenue generated
+            by partners you invite, with onboarding on the main site rather than a dedicated white-label
+            landing page. Studio acquisition is not commissionable, and studios do not earn model-referral
+            payouts. Check the current official terms before applying.
           </p>
           <div class="hero-actions">
             <StripCashReferralButton
               source={'guide_webmaster_' + guide.slug}
-              label="Review StripCash affiliate terms →"
+              label="Join StripCash as an affiliate →"
             />
           </div>
           <p class="commercial-disclosure">
@@ -121,8 +123,7 @@ const showStripCashReferralTrial = commercialOffer === 'stripcash-affiliate-refe
             current charges and access conditions before choosing whether to participate.
             A private-room label is not a promise of anonymity, safety or recording prevention.</p>
           <div class="hero-actions">
-            <AffiliateButton source={'guide_viewer_' + guide.slug} label="Compare rooms on AVCams →" />
-            <span class="paid-link-label">Paid link</span>
+            <PaidAffiliateButton source={'guide_viewer_' + guide.slug} label="Compare rooms on AVCams →" />
           </div>
           <p class="commercial-disclosure">StripUnion may earn a commission from eligible activity.
             Browsing this guide does not require a purchase. This is a viewer link, not model registration.</p>
