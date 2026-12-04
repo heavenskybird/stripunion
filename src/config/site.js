@@ -21,6 +21,7 @@ export const STRIPCASH_USER_ID =
   '103b9c78aec8b8b06d334ded4b9d5ae3c0c8add13eea35b59fc519455ece9fe2';
 export const STRIPCASH_SOURCE_ID = 'stripunion';
 export const STRIPCASH_AFFILIATE_REFERRAL_URL = 'https://stripcash.com/sign-up/stripunion';
+export const BONGACASH_VIEWER_REFERRAL_URL = 'https://bongacams4.com/track?c=843651';
 
 export const AFFILIATE_REL = 'sponsored nofollow noopener noreferrer';
 

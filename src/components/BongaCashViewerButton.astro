@@ -1,0 +1,31 @@
+---
+import {
+  AFFILIATE_REL,
+  BONGACASH_VIEWER_REFERRAL_URL
+} from '../config/site.js';
+
+const {
+  source,
+  label = 'Explore BongaCams →',
+  className = ''
+} = Astro.props;
+---
+<span class="bongacash-viewer-cta">
+  <a
+    class:list={['button', 'button-secondary', className]}
+    href={BONGACASH_VIEWER_REFERRAL_URL}
+    target="_blank"
+    rel={AFFILIATE_REL}
+    data-affiliate-partner="bongacash"
+    data-affiliate-source={source}
+    data-affiliate-mode="viewer-revshare"
+  >
+    {label}
+  </a>
+  <small class="paid-link-label">Paid link</small>
+</span>
+
+<style>
+  .bongacash-viewer-cta{display:inline-flex;flex-direction:column;align-items:flex-start;gap:4px;vertical-align:top}
+  .paid-link-label{display:block;color:var(--muted);font-size:.75rem;line-height:1.2}
+</style>
