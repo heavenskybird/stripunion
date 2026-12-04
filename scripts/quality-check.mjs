@@ -149,6 +149,20 @@ for (const required of ['FAQPage', 'If discovery is the problem', 'If spending o
   }
 }
 
+const paidLinkDisclosurePages = [
+  ['src/pages/stripchat-alternatives.astro', 3],
+  ['src/pages/stripchat-app.astro', 3]
+];
+for (const [file, expectedCount] of paidLinkDisclosurePages) {
+  const content = fs.readFileSync(file, 'utf8');
+  const buttonCount = content.split('<AffiliateButton ').length - 1;
+  const disclosureCount = content.split('<small class="paid-link-label">Paid link</small>').length - 1;
+  if (buttonCount !== expectedCount || disclosureCount !== expectedCount) {
+    failed = true;
+    console.error(`FAIL: ${file} must have one adjacent Paid link label for each existing AffiliateButton (${expectedCount}).`);
+  }
+}
+
 const liveNowCommercialPages = [
   ['src/pages/index.astro', 'homepage_live_now'],
   ['src/pages/best-live-cam-sites.astro', 'best_live_cam_sites_live_now'],
@@ -165,7 +179,7 @@ for (const [file, source] of liveNowCommercialPages) {
 }
 
 const liveModelsComponent = fs.readFileSync('src/components/LiveModelsGrid.astro', 'utf8');
-for (const required of ['PUBLIC_LIVE_MODELS_API_URL', 'https://stripunion-live-models.stripunion.workers.dev/models', 'data-live-source', 'data-live-p1', 'data-live-limit', 'live_models_loaded', 'live_models_unavailable', 'targetDomain', 'search/magic-search']) {
+for (const required of ['PUBLIC_LIVE_MODELS_API_URL', 'https://stripunion-live-models.stripunion.workers.dev/models', 'data-live-source', 'data-live-p1', 'data-live-limit', 'live_models_loaded', 'live_models_unavailable', 'targetDomain', 'search/magic-search', 'live-model-paid-label', "textContent = 'Paid link'", 'affiliate-cta-disclosure']) {
   if (!liveModelsComponent.includes(required)) {
     failed = true;
     console.error(`FAIL: LiveModelsGrid is missing required AVCams live-discovery state: ${required}`);
