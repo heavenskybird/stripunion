@@ -21,10 +21,26 @@
           "url": "https://github.com/heavenskybird/stripunion/issues/198",
           "asOf": "2026-11-15",
           "kind": "issue_and_source_audit"
+        },
+        {
+          "url": "https://github.com/heavenskybird/stripunion/actions/runs/46201454689",
+          "asOf": "2026-11-30",
+          "kind": "branch_only_affiliate_coverage_audit"
+        },
+        {
+          "url": "https://stripunion.com/stripchat-alternatives/",
+          "asOf": "2026-11-30",
+          "kind": "production_comparison_page_observation"
+        },
+        {
+          "url": "https://github.com/heavenskybird/stripunion/pull/224",
+          "asOf": "2026-11-30",
+          "kind": "focused_high_intent_paid_link_disclosure_draft",
+          "proof": "5 files / 38 additions / 10 deletions based on current main; adds adjacent Paid link labels to 3 existing buttons on each of /stripchat-alternatives/ and /stripchat-app/, plus the shared LiveModelsGrid image/text/fallback links; no href or attribution change; Draft, not deployed."
         }
       ],
-      "lastEvidenceAt": "2026-11-15T03:14:54.961824Z",
-      "nextAction": "Audit current compiled/GSC inventory; test approved viewer exit on one eligible comparison guide. Hold anime/games without a proper product.",
+      "lastEvidenceAt": "2026-11-30T00:21:56.083Z",
+      "nextAction": "Owner reviews focused Draft PR #224 and exact rendered placement; merge only after checks and copy review. Then measure canonical /stripchat-alternatives and /stripchat-app separately over 7/28 days (GSC clicks/CTR, consented GA4 affiliate_click by existing source IDs, partner-confirmed referrals and USD). Keep WordPress Blog disclosure work separate and Draft-only.",
       "ownerAction": null,
       "history": [
         {
@@ -79,10 +95,15 @@
           "asOf": "2026-11-15T03:12:37Z",
           "kind": "production_http",
           "proof": "3servedHTTP200/articleCTA/referralURL/disclosure/canonical contracts and signupLanding200; no signup or revenue proof"
+        },
+        {
+          "url": "https://github.com/heavenskybird/stripunion/actions/runs/46244567708",
+          "asOf": "2026-11-30",
+          "kind": "stripcash_aggregate_and_attribution_snapshot"
         }
       ],
-      "lastEvidenceAt": "2026-11-15T03:12:37Z",
-      "nextAction": "Collect matched7/28 GSC and consent-safe affiliate events plus provider-confirmed affiliate referral outcomes; page delivery is proved, credit/earnings are not.",
+      "lastEvidenceAt": "2026-11-29T23:36:12Z",
+      "nextAction": "Keep viewer RevShare, Webmaster Referral and Model Referral separate; require a provider-confirmed qualified referral and reconciled USD payout before changing status to MEASURED.",
       "ownerAction": null,
       "history": [
         {
@@ -175,11 +196,27 @@
           "asOf": "2026-11-15T03:26:24Z",
           "kind": "production_http",
           "proof": "Canonical automated Brain output contains revenueTruth, confirmedUSDnull and12unexplained; deployment of analysis is not earned commission."
+        },
+        {
+          "url": "https://github.com/heavenskybird/stripunion/blob/main/ops/seo-data-layer/data/reports/2026-11-29.json",
+          "asOf": "2026-11-30",
+          "kind": "production_revenue_and_postback_snapshot"
+        },
+        {
+          "url": "https://github.com/heavenskybird/stripunion/actions/runs/46244567708",
+          "asOf": "2026-11-30",
+          "kind": "production_attribution_collector_run"
+        },
+        {
+          "url": "https://github.com/heavenskybird/stripunion/issues/174#issuecomment-7265115924",
+          "asOf": "2026-11-30",
+          "kind": "fresh_ga4_stripcash_and_postback_reconciliation",
+          "proof": "GA4 93 sessions / 19 main affiliate_click / Blog 3 sessions and 0 clicks; StripCash 1 signup, 0 verified, 0 purchases, $0; 94 first-party clicks, 16 postbacks, 4 matched, 12 unmatched, 224.25 UNKNOWN currency."
         }
       ],
-      "lastEvidenceAt": "2026-11-15T03:36:07Z",
-      "nextAction": "Keep deployed Brain classifications truthful; reconcile owner-sanitized scoped statement/macro evidence before confirmed USD or historical-cause attribution.",
-      "ownerAction": "One consolidated sanitized authenticated7/28 Statistics + Payout History export with exact dates/timezone/geo/campaign/SubID/netUSD/paid-approved status and postback amount/currency/transaction macro semantics; no secrets or artificial conversions.",
+      "lastEvidenceAt": "2026-11-30T00:17:58.570Z",
+      "nextAction": "Reconcile the 12 unmatched postbacks and UNKNOWN 224.25 amount against a same-period StripCash Statistics plus Payout History export; do not label it USD or infer historical causes.",
+      "ownerAction": "Owner supplies one sanitized 7/28-day Statistics + Payout History export with date range, timezone, GEO, campaign/SubID, transaction IDs, currency, net USD and paid/approved status; no secrets or artificial conversions.",
       "history": [
         {
           "from": null,
@@ -257,11 +294,49 @@
           "url": "https://github.com/heavenskybird/stripunion/issues/198",
           "asOf": "2026-11-15",
           "kind": "issue_and_source_audit"
+        },
+        {
+          "url": "https://www.lovense.com/affiliate-program",
+          "asOf": "2026-11-30",
+          "kind": "official_affiliate_agreement"
+        },
+        {
+          "url": "https://www.lovense.com/affiliate/become-an-affiliate",
+          "asOf": "2026-11-30",
+          "kind": "official_application_and_traffic_restrictions"
+        },
+        {
+          "url": "https://cash.ffn.com/",
+          "asOf": "2026-11-30",
+          "kind": "official_friendfinder_affiliate_portal"
+        },
+        {
+          "url": "https://adultfriendfinder.com/p/partners/main.cgi?action=viewmorewebcams&lang=english&product=Cams",
+          "asOf": "2026-11-30",
+          "kind": "official_friendfinder_program_signup"
+        },
+        {
+          "url": "https://www.lovense.com/affiliate-program",
+          "asOf": "2026-11-30",
+          "kind": "official_affiliate_commission_and_traffic_terms",
+          "proof": "20%/15% for most toys, same-visit only, no subsequent-sale credit, $100 minimum payout; PPC, coupon/deal/cashback/loyalty/reward traffic and spam prohibited. No account-level acceptance or GEO/placement approval verified."
+        },
+        {
+          "url": "https://www.amateur.tv/blog/get-your-friends-to-join-earn-rewards/",
+          "asOf": "2026-11-30",
+          "kind": "official_referral_program_not_cash",
+          "proof": "Official Amateur.tv blog post (May 12, 2023) describes a referral program with 100,000 coins ($50) for model referrals after eligibility conditions and states it is not available for Studios; rewards are platform coins, not a webmaster cash commission. Current account-level terms were not verified."
+        },
+        {
+          "url": "https://chaturbate.com/affiliates/",
+          "asOf": "2026-11-30",
+          "kind": "official_affiliate_program_commission_check",
+          "proof": "Official page currently lists $1 per free signup with tiered signup rates, 20% token-purchase revshare, $50 for a registered broadcaster who earns $20, and 5% revshare on referred Webmaster earnings. The canonical offer registry still marks the existing Chaturbate account/link as terms-review-pending; public program rates do not equal account approval."
         }
       ],
-      "lastEvidenceAt": "2026-11-15T03:14:54.961824Z",
-      "nextAction": "Prioritize Lovense, Lovehoney and DLsite official eligibility; leave targets disabled and EROLABS non-cash rewards ineligible.",
-      "ownerAction": "Owner applies to selected official programs, accepts terms and supplies sanitized approved tracking link; no login secrets.",
+      "lastEvidenceAt": "2026-11-30T00:27:29.658Z",
+      "nextAction": "Keep Chaturbate pending terms/account approval despite public official rates ($1 free signup tiered, 20% token revshare, $50 broadcaster after $20 earned, 5% Webmaster revshare). Confirm account status, GEO, attribution, payout and traffic-source permissions before using the existing link. Keep Lovense and FFN pending; Amateur.tv remains unsuitable as a cash Webmaster program based on the old coin-reward post.",
+      "ownerAction": "Owner applies to Lovense and, if still commercially relevant, FFN through their official portals; obtain written GEO, organic SEO placement, attribution, payout and content-use terms, then provide only a sanitized approved tracking link.",
       "history": [
         {
           "from": null,
@@ -332,11 +407,54 @@
           "asOf": "2026-11-15T03:35:04Z",
           "kind": "production_http",
           "proof": "Actual200servednewmodelmarker/3paidCTAs/su_model_referral; tracked3redirects reachStripchat200/referraluserId preserved. Finalcampaign/p1/p2lost, no signup/credit proof."
+        },
+        {
+          "url": "https://www.awempire.com/offer/livejasmin-unbeatable-conversion/",
+          "asOf": "2026-11-30",
+          "kind": "official_model_and_webmaster_referral_terms"
+        },
+        {
+          "url": "https://www.awempire.com/terms-of-service/",
+          "asOf": "2026-11-30",
+          "kind": "official_terms_last_updated_2026_09"
+        },
+        {
+          "url": "https://www.awempire.com/frequently-asked-questions/",
+          "asOf": "2026-11-30",
+          "kind": "official_referral_eligibility_and_pplr_faq"
+        },
+        {
+          "url": "https://www.i-camz.com/becomeagent.php",
+          "asOf": "2026-11-30",
+          "kind": "official_model_recruitment_agent_offer"
+        },
+        {
+          "url": "https://www.i-camz.com/legal.php",
+          "asOf": "2026-11-30",
+          "kind": "official_adult_voluntary_participation_and_2257_notice"
+        },
+        {
+          "url": "https://www.i-camz.com/Agent-Agreement.php",
+          "asOf": "2026-11-30",
+          "kind": "official_agent_agreement_mismatch",
+          "proof": "The page linked as Agent Agreement is headed I-CAMZ / I M Management INC. Modeling Agreement and contains performer revenue/age/termination terms, not agent commission duration, GEO, calculation or payout terms."
+        },
+        {
+          "url": "https://www.lovense.com/affiliate-program",
+          "asOf": "2026-11-30",
+          "kind": "official_affiliate_terms_review",
+          "proof": "Most toys list 20% first-hand / 15% second-hand, but attribution is same-visit only with no subsequent sales, $100 payout minimum, and PPC/coupon/deal/cashback/reward/spam restrictions; owner link remains approval/terms pending."
+        },
+        {
+          "url": "https://www.awempire.com/terms-of-service/",
+          "asOf": "2026-11-30",
+          "kind": "official_content_and_traffic_terms_review",
+          "proof": "AWE terms prohibit spam and Google Link Scheme violations and restrict links to content that may be obscene, harmful to minors, or otherwise unlawful; StripUnion's actual editorial category and traffic sources should be explicitly accepted before promotion."
         }
       ],
-      "lastEvidenceAt": "2026-11-15T03:36:07Z",
-      "nextAction": "Measure consented model-route clicks and legitimate platform-qualified referrals; verify country/account terms and reconcile provider credit before promoting external communities.",
-      "ownerAction": "Only platform account owner can independently prove actual credited qualified model referral when one legitimately occurs.",
+      "lastEvidenceAt": "2026-11-30T00:28:45.916Z",
+      "nextAction": "Keep the deployed StripCash model-referral route separate from candidate programs. AWE application is reviewed; use only its official promo materials and request written confirmation that StripUnion's actual content category, organic SEO traffic and target GEOs are accepted before any CTA. I-CAMZ remains blocked until a genuine agent agreement is supplied; Lovense remains account/terms pending. BongaCash is tracked separately as an existing approved individual-model offer; no Studio route.",
+      "ownerAction": "Owner requests written terms and account eligibility from AWE/I-CAMZ; no bulk outreach, no Studio commission assumption, and no model-referral success claim until the platform confirms a legitimate credited referral.",
       "history": [
         {
           "from": null,
@@ -424,10 +542,56 @@
           "asOf": "2026-11-15T03:27:58Z",
           "kind": "production_http",
           "proof": "ActualmaincoldcacheUSRSS200/10items/0eligible; persistedmaincache/19tests, hourlyreadonlyclock. AllhistorywindowsINSUFFICIENT, AlphaNOT_GRANTED."
+        },
+        {
+          "url": "https://github.com/heavenskybird/stripunion/actions/runs/46308800391",
+          "asOf": "2026-11-30",
+          "kind": "official_trends_rss_production_run"
+        },
+        {
+          "url": "https://trends.google.com/trending/rss?geo=US",
+          "asOf": "2026-11-30",
+          "kind": "official_google_trends_rss_source"
+        },
+        {
+          "url": "https://support.google.com/trends/answer/3076011?hl=en",
+          "asOf": "2026-11-30",
+          "kind": "official_trending_now_window_and_export_spec",
+          "proof": "Google documents 4h, 24h, 48h and 7d Trending Now windows, GEO selection and RSS/CSV export; this does not make a current RSS snapshot a historical Explore series."
+        },
+        {
+          "url": "https://github.com/heavenskybird/stripunion/issues/196#issuecomment-7265116734",
+          "asOf": "2026-11-30",
+          "kind": "official_trends_short_window_access_audit",
+          "proof": "Latest US RSS artifact: 10 current items / 0 adult-commercial candidates; 4h and 24h UI views accessible, 48h and 7d UI views not independently retrievable; no trend volume fabricated."
+        },
+        {
+          "url": "https://github.com/heavenskybird/stripunion/actions/runs/46308800391",
+          "asOf": "2026-11-30",
+          "kind": "latest_rss_run_freshness_check",
+          "proof": "This remains the latest production Trends RSS run observed as of 00:17Z; its 10-item RSS artifact is a 20:50Z snapshot, not a fresh current feed. No newer Trends run observed; direct RSS fetch failed. Manual US 4h/24h UI views were accessible, 48h/7d were not independently retrievable."
+        },
+        {
+          "url": "https://trends.google.com/trending?geo=US&hours=24",
+          "asOf": "2026-11-30",
+          "kind": "current_24h_trending_now_ui_check",
+          "proof": "US 24h UI shows 559 trends; first 25 relevance-ranked entries are sports/entertainment/news. Searches in the rendered page find no adult/stripchat/cam/porn terms. Only the first rendered page was inspected; not proof all 559 entries lack adult topics. Fresh 4h/48h/168h UI requests failed; current RSS retrieval failed."
+        },
+        {
+          "url": "https://trends.google.com/trending?geo=GB&hours=24",
+          "asOf": "2026-11-30",
+          "kind": "uk_24h_trending_now_ui_check",
+          "proof": "United Kingdom, Past 24 hours; first 25 relevance-ranked results are sport/news/entertainment. Searches in the rendered first page find no adult, stripchat, cam or porn terms; not proof about all 350 trends."
+        },
+        {
+          "url": "https://trends.google.com/trending?geo=CA&hours=24",
+          "asOf": "2026-11-30",
+          "kind": "ca_24h_trending_now_ui_check",
+          "proof": "Canada, Past 24 hours; first 25 relevance-ranked results are sport/news/entertainment. Searches in the rendered first page find no adult, stripchat, cam or porn terms; not proof about all 317 trends."
         }
       ],
-      "lastEvidenceAt": "2026-11-15T03:36:07Z",
-      "nextAction": "Accumulate main-scope snapshots naturally; report actual gaps and cold-cache resets; only review genuinely relevant candidates. No forced publication or Alpha assertion.",
+      "lastEvidenceAt": "2026-11-30T00:28:06.577Z",
+      "nextAction": "Latest production RSS remains a 20:50Z snapshot and direct current RSS retrieval failed. Manual 24h UI checks are available for US (559 trends), GB (350) and CA (317); the first 25 relevance-ranked results in each contain no adult/stripchat/cam/porn terms. Germany 24h and current 4h/48h/168h UI requests were unavailable. Do not infer the entire trend sets contain no adult terms; keep missing windows explicit and require fresh RSS/Explore evidence before promoting a candidate.",
       "ownerAction": null,
       "history": [
         {
@@ -500,10 +664,15 @@
           "url": "https://github.com/heavenskybird/stripunion/issues/196",
           "asOf": "2026-11-15",
           "kind": "issue_and_source_audit"
+        },
+        {
+          "url": "https://developers.google.com/search/apis/trends",
+          "asOf": "2026-11-30",
+          "kind": "official_google_trends_api_documentation"
         }
       ],
-      "lastEvidenceAt": "2026-11-15T03:14:54.961824Z",
-      "nextAction": "Retain NOT_GRANTED until real official entitlement is independently confirmed; no unofficial scraping.",
+      "lastEvidenceAt": "2026-11-29T23:36:12Z",
+      "nextAction": "Keep Alpha status NOT_GRANTED; submit an official access request only if the owner chooses. Continue the free RSS collector independently and never invent Explore values.",
       "ownerAction": "Owner may submit/complete official Alpha application; approval is external and not a prerequisite for RSS.",
       "history": [
         {
@@ -559,11 +728,32 @@
           "url": "https://github.com/heavenskybird/stripunion/issues/188",
           "asOf": "2026-11-15",
           "kind": "issue_and_source_audit"
+        },
+        {
+          "url": "https://github.com/heavenskybird/stripunion/blob/main/ops/seo-data-layer/data/reports/2026-11-29.json",
+          "asOf": "2026-11-30",
+          "kind": "production_gsc_host_and_page_rows"
+        },
+        {
+          "url": "https://www.stripunion.com/stripchat-alternatives/",
+          "asOf": "2026-11-30",
+          "kind": "live_www_host_observation"
+        },
+        {
+          "url": "https://stripunion.com/stripchat-alternatives/",
+          "asOf": "2026-11-30",
+          "kind": "live_apex_host_observation"
+        },
+        {
+          "url": "https://github.com/heavenskybird/stripunion/issues/188#issuecomment-7265116336",
+          "asOf": "2026-11-30",
+          "kind": "live_host_and_gsc_variant_audit",
+          "proof": "GSC still reports www and apex/slash variants for Stripchat Alternatives and Stripchat App; live www alternatives URL remains reachable on www, while apex no-slash redirects to apex slash."
         }
       ],
-      "lastEvidenceAt": "2026-11-15T03:14:54.961824Z",
-      "nextAction": "Preserve Hostinger DNS/CDN; prove supported deployment-level host rule before controlled change.",
-      "ownerAction": "Ask Hostinger for exact host-only www301 capability preserving path/query; do not change generic root forwarding.",
+      "lastEvidenceAt": "2026-11-30T00:17:58.570Z",
+      "nextAction": "Ask Hostinger for a host-only www-to-apex 301 preserving path and query; then verify one-hop redirect, canonical, sitemap and GSC URL Inspection. Do not change DNS or use generic root forwarding.",
+      "ownerAction": "Owner requests a documented Hosting/Edge 301 from Hostinger; no DNS changes.",
       "history": [
         {
           "from": null,
@@ -618,11 +808,32 @@
           "url": "https://github.com/heavenskybird/stripunion/issues/163",
           "asOf": "2026-11-15",
           "kind": "issue_and_source_audit"
+        },
+        {
+          "url": "https://blog.stripunion.com/live-cam-token-pricing-guide/",
+          "asOf": "2026-11-30",
+          "kind": "production_wordpress_post_observation"
+        },
+        {
+          "url": "https://github.com/heavenskybird/stripunion/blob/main/ops/seo-data-layer/data/reports/2026-11-29.json",
+          "asOf": "2026-11-30",
+          "kind": "production_blog_ga4_and_gsc_snapshot"
+        },
+        {
+          "url": "https://github.com/heavenskybird/stripunion/pull/222",
+          "asOf": "2026-11-30",
+          "kind": "wordpress_read_only_inventory_10_published_posts"
+        },
+        {
+          "url": "https://github.com/heavenskybird/stripunion/issues/163#issuecomment-7265114503",
+          "asOf": "2026-11-30",
+          "kind": "production_wordpress_10post_15cta_audit",
+          "proof": "15 published posts; 10 linked posts; 15 approved AVCams tracking CTA anchors; 15/15 rel sponsored nofollow and GA4 source attributes; 0/15 adjacent Paid link labels; 9/10 linked articles lack an in-article disclosure; Blog GA4 snapshot 3 sessions / 0 affiliate_click."
         }
       ],
-      "lastEvidenceAt": "2026-11-15T03:14:54.961824Z",
-      "nextAction": "Complete reviewed before/after-bound update transaction or genuinely distinct new content; do not reuse create-only pipeline.",
-      "ownerAction": "One exact Blog-specific content approval after safe update mechanism is reviewable; no blanket enable.",
+      "lastEvidenceAt": "2026-11-30T00:17:58.570Z",
+      "nextAction": "Prepare one-post-at-a-time WordPress Drafts for the ten existing AVCams-linked posts (IDs 108, 110, 112, 116, 118, 120, 122, 124, 126, 401); add an adjacent Paid link label to all 15 CTA anchors, preserve exact approved href/rel/GA4 attributes and consent behavior, and wait for explicit owner approval before any publication.",
+      "ownerAction": "Owner approves the exact first-post Draft and publication window; no blanket publishing or unreviewed content changes.",
       "history": [
         {
           "from": null,
@@ -677,10 +888,32 @@
           "url": "https://github.com/heavenskybird/stripunion/issues/173",
           "asOf": "2026-11-15",
           "kind": "issue_and_source_audit"
+        },
+        {
+          "url": "https://github.com/heavenskybird/stripunion/actions/runs/46319056525",
+          "asOf": "2026-11-30",
+          "kind": "r1_editorial_production_and_live_publication_run"
+        },
+        {
+          "url": "https://github.com/heavenskybird/stripunion/actions/runs/46319756643",
+          "asOf": "2026-11-30",
+          "kind": "native_social_outbox_production_run"
+        },
+        {
+          "url": "https://github.com/heavenskybird/stripunion/issues/173#issuecomment-7265115477",
+          "asOf": "2026-11-30",
+          "kind": "scheduler_and_outbox_production_recheck",
+          "proof": "Three five-guide R1 batches observed across schedule/workflow_run cycles; scheduler file declares 10-minute cron but observed schedule wakeups are widely spaced; Telegram send switches remain true, X false, Buffer key absent, no sends."
+        },
+        {
+          "url": "https://github.com/heavenskybird/stripunion/actions/runs/46327737626",
+          "asOf": "2026-11-30",
+          "kind": "latest_scheduler_event_recheck",
+          "proof": "Latest Editorial Producer Scheduler run was skipped (workflow_run event); no new R1 batch. Latest Outbox run 46327742666 was also skipped; previous successful Outbox run still had Telegram send switches true and no delivery."
         }
       ],
-      "lastEvidenceAt": "2026-11-15T03:14:54.961824Z",
-      "nextAction": "Continue existing read-only observer classification; do not add writer or reset Receipt.",
+      "lastEvidenceAt": "2026-11-30T00:21:56.083Z",
+      "nextAction": "Keep R1 single-writer intact; inspect why declared 10-minute cron has widely spaced observed schedule events and why workflow_run wakeups are skipped. Preserve the current production cadence/admission state until evidence-backed review; do not force-dispatch. Separately, owner must close Telegram send variables and verify Outbox DISABLED.",
       "ownerAction": null,
       "history": [
         {
@@ -800,10 +1033,38 @@
           "asOf": "2026-11-15T03:35:10Z",
           "kind": "production_http",
           "proof": "All5guideCTAcontracts verified plus completedHostinger productionbuild01a1dd41-491d-7322-907e-24f5842d1b83; providercommitunknown."
+        },
+        {
+          "url": "https://github.com/heavenskybird/stripunion/blob/main/ops/seo-data-layer/data/reports/2026-11-29.json",
+          "asOf": "2026-11-30",
+          "kind": "production_search_and_funnel_snapshot"
+        },
+        {
+          "url": "https://stripunion.com/stripchat-alternatives/",
+          "asOf": "2026-11-30",
+          "kind": "production_high_intent_comparison_page"
+        },
+        {
+          "url": "https://fetishaura.com/best/stripchat-alternatives",
+          "asOf": "2026-11-30",
+          "kind": "competitor_serp_content_observation",
+          "proof": "Public search result shows a five-platform ranked Stripchat-alternatives comparison with price/free-access details and a November 21, 2026 freshness marker. This is visible competitor content, not verified ranking position or traffic."
+        },
+        {
+          "url": "https://livecamwiki.com/en/guide/mobile",
+          "asOf": "2026-11-30",
+          "kind": "international_mobile_competitor_observation",
+          "proof": "Public search result shows a dedicated Stripchat mobile guide with iOS/Android browser steps and official-web-app framing; no traffic or ranking metrics verified."
+        },
+        {
+          "url": "https://flirtfunk.com/stripchat-alternative/",
+          "asOf": "2026-11-30",
+          "kind": "german_language_competitor_observation",
+          "proof": "Public search result shows a German-language Stripchat alternatives page and Germany-specific age-check context; no traffic or ranking metrics verified."
         }
       ],
-      "lastEvidenceAt": "2026-11-15T03:36:07Z",
-      "nextAction": "Evaluate exact two page/placement cohorts over matched7/28days and only genuinely joined partner USD; preserve no-purchase choice and unrelated-category HOLD.",
+      "lastEvidenceAt": "2026-11-30T00:24:42.265Z",
+      "nextAction": "Use the existing comparison and mobile pages only. Review the public competitor content gaps (dated five-platform pricing/free-access comparison and mobile browser steps) against official platform sources, then update existing pages without copying competitor claims. Country-level demand is unverified until GSC query/page/country access is restored; measure the existing two-page pilot over 7/28 days.",
       "ownerAction": null,
       "history": [
         {
@@ -860,6 +1121,159 @@
         "status": "NOT_YET_MEASURED"
       },
       "historyInterpretation": "Backfill records review observation time, not invented original approval or deployment timestamps. Existing approved product and merged PR203 are authority; no new partner approval."
+    },
+    {
+      "id": "bongacash-model-referral-secondary-cta",
+      "status": "EVALUATED",
+      "origin": {
+        "issue": 199,
+        "url": "https://github.com/heavenskybird/stripunion/issues/199",
+        "discoveredAt": "2026-11-30T00:17:58.570Z"
+      },
+      "hypothesis": "A separate, disclosed BongaCams individual-model referral CTA on the existing 18+ creator page can capture eligible new-model referrals without replacing the existing Stripchat/AVCams onboarding route.",
+      "priority": 2,
+      "owner": "StripUnion repository operator",
+      "cost": "existing-free-stack",
+      "dependencies": [
+        "Owner review of focused Draft PR #223",
+        "BongaCash model-referral account approval remains active"
+      ],
+      "confidence": "source-backed-gap-not-measured-uplift",
+      "evidence": [
+        {
+          "url": "https://github.com/heavenskybird/stripunion/blob/main/ops/growth/offers/direct-offers.json",
+          "asOf": "2026-11-30",
+          "kind": "canonical_approved_model_referral_offer",
+          "proof": "BongaCash model referral is recorded approved_active with the exact owner-provided model-ref URL; no new tracking parameters are invented."
+        },
+        {
+          "url": "https://bongacash.com/faq",
+          "asOf": "2026-11-30",
+          "kind": "official_model_referral_terms",
+          "proof": "Up to $100 for a new eligible model with country-specific minimum earnings thresholds; previously registered models are excluded; bonus belongs to the affiliate, not the model."
+        },
+        {
+          "url": "https://stripunion.com/become-a-cam-model/",
+          "asOf": "2026-11-30",
+          "kind": "production_model_page_route_gap",
+          "proof": "Current production page contains the AVCams/StripCash route but no BongaCash model CTA."
+        },
+        {
+          "url": "https://github.com/heavenskybird/stripunion/pull/223",
+          "asOf": "2026-11-30",
+          "kind": "focused_draft_implementation",
+          "proof": "3 files / 17 additions / 1 deletion based on current main; Local Regression and Build pass; Production Regression skipped; not deployed."
+        },
+        {
+          "url": "https://github.com/heavenskybird/stripunion/actions/runs/46327575581",
+          "asOf": "2026-11-30",
+          "kind": "draft_build_validation",
+          "proof": "Build succeeded for the exact PR #223 head; no production or referral outcome."
+        }
+      ],
+      "lastEvidenceAt": "2026-11-30T00:17:58.570Z",
+      "nextAction": "Owner reviews the exact copy and PR #223; merge only after approval. After reviewed deployment, measure consented BongaCash model-referral clicks over 7/28 days and reconcile only against provider-confirmed eligible new models and payout. Keep this separate from StripCash memberId/postback attribution; no Studio route.",
+      "ownerAction": "Review and approve or reject PR #223; confirm the BongaCash account still lists the model-referral offer as active. No signup or external outreach is required for this existing approved link.",
+      "history": [
+        {
+          "from": null,
+          "to": "DISCOVERED",
+          "at": "2026-11-30T00:17:58.570Z",
+          "evidenceUrl": "https://github.com/heavenskybird/stripunion/issues/199"
+        },
+        {
+          "from": "DISCOVERED",
+          "to": "EVALUATED",
+          "at": "2026-11-30T00:17:58.570Z",
+          "evidenceUrl": "https://github.com/heavenskybird/stripunion/pull/223"
+        }
+      ],
+      "evaluation": {
+        "windowsDays": [
+          7,
+          28
+        ],
+        "metrics": [
+          "consented_model_referral_clicks",
+          "provider_confirmed_eligible_models",
+          "partner_confirmed_USD_earnings"
+        ],
+        "status": "NOT_YET_MEASURED"
+      },
+      "historyInterpretation": "PR validation is implementation evidence only. Deployment, provider credit and confirmed USD payout are separate state transitions."
+    },
+    {
+      "id": "uk-age-assurance-privacy-guide-refresh",
+      "status": "EVALUATED",
+      "origin": {
+        "issue": 188,
+        "url": "https://github.com/heavenskybird/stripunion/issues/188",
+        "discoveredAt": "2026-11-30T00:24:42.265Z"
+      },
+      "hypothesis": "Updating the existing age-verification privacy checklist with Ofcom's 16 November 2026 distinction between Part 3 user-to-user services and Part 5 pornography publishers can improve UK legal accuracy and trust without creating another near-duplicate article.",
+      "priority": 4,
+      "owner": "StripUnion repository operator",
+      "cost": "existing-free-stack",
+      "dependencies": [
+        "GSC query/page/country data for the existing age-assurance guide cluster",
+        "Owner review of compliance wording; no legal advice or bypass instructions"
+      ],
+      "confidence": "official_regulatory_update_existing_page_demand_unverified",
+      "evidence": [
+        {
+          "url": "https://www.ofcom.org.uk/online-safety/protecting-children/age-assurance",
+          "asOf": "2026-11-30",
+          "kind": "official_uk_regulatory_update",
+          "proof": "Ofcom page last updated 2026-11-16: Part 3 user-to-user duties depend on children's access/risk and require access assessment; all Part 5 pornography publishers must implement HEAA before content access and keep records of methods and privacy/data-protection considerations."
+        },
+        {
+          "url": "https://github.com/heavenskybird/stripunion/blob/050997af26bb13c2a0f1fc6c16d3062d9a890bc5/src/data/guides/adult-platform-age-verification-privacy-checklist.js",
+          "asOf": "2026-11-30",
+          "kind": "existing_guide_freshness_gap",
+          "proof": "Existing guide published/updated 2026-10-07 covers generic privacy review but does not distinguish UK Part 3/Part 5 or the 16 November 2026 Ofcom update."
+        },
+        {
+          "url": "https://www.stripunion.com/guides/adult-platform-age-verification-privacy-checklist/",
+          "asOf": "2026-11-30",
+          "kind": "existing_indexed_url_observation",
+          "proof": "Public search result shows the existing URL crawled about two weeks ago; multiple similar StripUnion age-check/privacy guides also appear, so consolidation/cannibalization risk must be checked before editing."
+        },
+        {
+          "url": "https://github.com/heavenskybird/stripunion/issues/197#issuecomment-7265116734",
+          "asOf": "2026-11-30",
+          "kind": "gsc_access_limitation",
+          "proof": "Current production SEO report does not surface this URL/query in its top rows; GSC Wizard query-level access returned payment_required, so demand and country split are not verified."
+        }
+      ],
+      "lastEvidenceAt": "2026-11-30T00:24:42.265Z",
+      "nextAction": "Do not create a new guide. First obtain query/page/GB-country evidence for the existing age-check guide cluster and identify one canonical winner. If the page has meaningful demand, update only that existing guide with a dated Part 3 vs Part 5 explanation, HEAA and recordkeeping duties, privacy/data-protection considerations, and an explicit no-bypass/no-legal-advice boundary; otherwise defer.",
+      "ownerAction": "Restore or export GSC query/page/country data for the age-assurance guide cluster and review the proposed compliance wording. No partner application or new CTA is required.",
+      "history": [
+        {
+          "from": null,
+          "to": "DISCOVERED",
+          "at": "2026-11-30T00:24:42.265Z",
+          "evidenceUrl": "https://www.ofcom.org.uk/online-safety/protecting-children/age-assurance"
+        },
+        {
+          "from": "DISCOVERED",
+          "to": "EVALUATED",
+          "at": "2026-11-30T00:24:42.265Z",
+          "evidenceUrl": "https://github.com/heavenskybird/stripunion/blob/050997af26bb13c2a0f1fc6c16d3062d9a890bc5/src/data/guides/adult-platform-age-verification-privacy-checklist.js"
+        }
+      ],
+      "evaluation": {
+        "windowsDays": [
+          7,
+          28
+        ],
+        "metrics": [
+          "GSC_clicks_impressions_ctr_by_url_and_GEO",
+          "organic_sessions",
+          "engaged_sessions"
+        ],
+        "status": "NOT_YET_MEASURED"
+      }
     }
   ]
 }
