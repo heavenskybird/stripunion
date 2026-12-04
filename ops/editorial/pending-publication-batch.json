@@ -1,37 +1,37 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-04T10:27:30.548Z",
+  "generatedAt": "2026-12-04T11:18:47.982Z",
   "targetCount": 5,
   "count": 5,
   "carryoverCount": 0,
   "generatedCount": 5,
   "artifactFiles": [
-    "ops/editorial/content-artifacts/free-video-age-gate-browse-access-check.json",
-    "ops/editorial/content-artifacts/adult-game-storefront-vs-game-community-rules-map.json",
-    "ops/editorial/content-artifacts/adult-shop-delivery-stage-language-comparison.json",
-    "ops/editorial/content-artifacts/adult-anime-format-label-consistency-check.json",
-    "ops/editorial/content-artifacts/vr-adult-platform-billing-route-confirmation.json"
+    "ops/editorial/content-artifacts/creator-platform-creator-business-entity-transition-readiness.json",
+    "ops/editorial/content-artifacts/adult-platform-launcher-icon-visibility-check.json",
+    "ops/editorial/content-artifacts/premium-video-dialog-preview-playback-comparison.json",
+    "ops/editorial/content-artifacts/webmaster-affiliate-referral-link-relaunch-revalidation.json",
+    "ops/editorial/content-artifacts/live-cam-room-schedule-timezone-verification.json"
   ],
   "guideFiles": [
-    "src/data/guides/free-video-age-gate-browse-access-check.js",
-    "src/data/guides/adult-game-storefront-vs-game-community-rules-map.js",
-    "src/data/guides/adult-shop-delivery-stage-language-comparison.js",
-    "src/data/guides/adult-anime-format-label-consistency-check.js",
-    "src/data/guides/vr-adult-platform-billing-route-confirmation.js"
+    "src/data/guides/creator-platform-creator-business-entity-transition-readiness.js",
+    "src/data/guides/adult-platform-launcher-icon-visibility-check.js",
+    "src/data/guides/premium-video-dialog-preview-playback-comparison.js",
+    "src/data/guides/webmaster-affiliate-referral-link-relaunch-revalidation.js",
+    "src/data/guides/live-cam-room-schedule-timezone-verification.js"
   ],
   "categories": [
-    "free-videos",
-    "adult-games",
-    "adult-shops",
-    "hentai-anime",
-    "vr-ar"
+    "creator-platforms",
+    "privacy-safety-payment",
+    "premium-videos",
+    "webmaster-affiliate",
+    "live-cams"
   ],
   "backlogIds": [
-    "free-video-age-gate-browse-access-check",
-    "adult-game-storefront-vs-game-community-rules-map",
-    "adult-shop-delivery-stage-language-comparison",
-    "adult-anime-format-label-consistency-check",
-    "vr-adult-platform-billing-route-confirmation"
+    "creator-platform-creator-business-entity-transition-readiness",
+    "adult-platform-launcher-icon-visibility-check",
+    "premium-video-dialog-preview-playback-comparison",
+    "webmaster-affiliate-referral-link-relaunch-revalidation",
+    "live-cam-room-schedule-timezone-verification"
   ],
   "skippedCarryover": [],
   "growthIntelligence": {
@@ -43,6 +43,5 @@
     "ctaSignalCount": 0,
     "behaviorSignalCount": 0
   },
-  "r1CycleId": "47315395668",
-  "phase": "closed"
+  "r1CycleId": "47323803135"
 }
