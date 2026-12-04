@@ -860,6 +860,83 @@
         "status": "NOT_YET_MEASURED"
       },
       "historyInterpretation": "Backfill records review observation time, not invented original approval or deployment timestamps. Existing approved product and merged PR203 are authority; no new partner approval."
+    },
+    {
+      "id": "herfans-creator-affiliate-candidate",
+      "status": "BLOCKED",
+      "origin": {
+        "issue": 198,
+        "url": "https://github.com/heavenskybird/stripunion/issues/198",
+        "discoveredAt": "2026-11-28T23:18:00Z"
+      },
+      "hypothesis": "A first-party creator-level affiliate program could add a non-cam creator-fan revenue model to existing creator-platform and affiliate-business-model content, but only if the operator, creator acceptance, GEO and tracking terms are verifiable.",
+      "priority": 4,
+      "owner": "StripUnion repository operator",
+      "cost": "existing-free-stack",
+      "dependencies": [
+        "HerFans operator legal name, registered number, VAT ID and records-custodian identity/address must be published and independently verifiable",
+        "Full affiliate terms and payout route must remain accessible and be reviewed",
+        "Promoter account must pass identity approval",
+        "A creator must have an active program and explicitly accept the affiliate; otherwise commission is zero",
+        "Relevant existing URL and GSC query-by-page intent must be confirmed before any CTA"
+      ],
+      "confidence": "official-creator-level-terms-found-but-operator-identity-incomplete-and-no-account-or-creator-acceptance",
+      "evidence": [
+        {
+          "url": "https://herfans.com/make-money-promoting-creators",
+          "asOf": "2026-11-29",
+          "kind": "official_promoter_program",
+          "proof": "18+; creator-set 10–50% of creator's post-fee share; lifetime per fan; 30-day last click; 60-day hold; $50 minimum; identity approval; IBAN or PayPal; no audience check."
+        },
+        {
+          "url": "https://herfans.com/affiliate-terms",
+          "asOf": "2026-11-29",
+          "kind": "official_affiliate_terms",
+          "proof": "Commission only applies when a creator runs a program and accepts the affiliate; no creator program means zero commission; reserve can extend to day 120; prohibits spam, false earnings claims and explicit material in public places."
+        },
+        {
+          "url": "https://herfans.com/legal-notice",
+          "asOf": "2026-11-29",
+          "kind": "official_legal_notice_blocker",
+          "proof": "Operator legal name, registered number, VAT ID, records custodian and custodian address are blank."
+        },
+        {
+          "url": "https://github.com/heavenskybird/stripunion/issues/198",
+          "asOf": "2026-11-28T23:16:00Z",
+          "kind": "affiliate_coverage_issue",
+          "proof": "Candidate recorded as BLOCKED; no application, tracking link or CTA authorized."
+        }
+      ],
+      "lastEvidenceAt": "2026-11-28T23:18:00Z",
+      "nextAction": "Keep BLOCKED. Recheck the official legal notice only after operator and custodian fields are completed; then verify account identity, creator-level acceptance, payout/GEO and existing URL intent. Do not create a new page or CTA until those gates pass.",
+      "ownerAction": "Owner to request complete operator and records-custodian details from HerFans only if choosing to pursue this candidate; no account signup or promotion before verification.",
+      "history": [
+        {
+          "from": null,
+          "to": "DISCOVERED",
+          "at": "2026-11-28T23:18:00Z",
+          "evidenceUrl": "https://herfans.com/make-money-promoting-creators"
+        },
+        {
+          "from": "DISCOVERED",
+          "to": "BLOCKED",
+          "at": "2026-11-28T23:18:00Z",
+          "evidenceUrl": "https://herfans.com/legal-notice"
+        }
+      ],
+      "evaluation": {
+        "windowsDays": [
+          7,
+          28
+        ],
+        "metrics": [
+          "creator_program_acceptance",
+          "qualified_referral_clicks",
+          "partner_confirmed_USD_earnings"
+        ],
+        "status": "NOT_YET_MEASURED"
+      },
+      "historyInterpretation": "Discovered and immediately blocked on 2026-11-29 because legal operator and records-custodian fields are incomplete. No application, approved partner relationship, deployed link or revenue is implied."
     }
   ]
 }
