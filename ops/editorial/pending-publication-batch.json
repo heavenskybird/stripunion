@@ -1,37 +1,37 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-05T22:19:40.555Z",
+  "generatedAt": "2026-12-05T23:14:57.226Z",
   "targetCount": 5,
   "count": 5,
   "carryoverCount": 0,
   "generatedCount": 5,
   "artifactFiles": [
-    "ops/editorial/content-artifacts/affiliate-program-content-refresh-obligations-workbook.json",
-    "ops/editorial/content-artifacts/dating-platform-profile-photo-crop-visibility-review.json",
-    "ops/editorial/content-artifacts/adult-anime-game-demo-to-full-version-transition-check.json",
-    "ops/editorial/content-artifacts/vr-adult-platform-controller-input-alternatives-fit.json",
-    "ops/editorial/content-artifacts/free-video-playlist-queue-portability-and-account-fit.json"
+    "ops/editorial/content-artifacts/adult-games-update-evidence-source-comparison.json",
+    "ops/editorial/content-artifacts/adult-shop-product-consumable-replenishment-planning.json",
+    "ops/editorial/content-artifacts/webmaster-affiliate-browser-restriction-attribution-planning.json",
+    "ops/editorial/content-artifacts/adult-platform-marketing-opt-out-notification-boundary.json",
+    "ops/editorial/content-artifacts/creator-platform-archive-publication-lifecycle-planner.json"
   ],
   "guideFiles": [
-    "src/data/guides/affiliate-program-content-refresh-obligations-workbook.js",
-    "src/data/guides/dating-platform-profile-photo-crop-visibility-review.js",
-    "src/data/guides/adult-anime-game-demo-to-full-version-transition-check.js",
-    "src/data/guides/vr-adult-platform-controller-input-alternatives-fit.js",
-    "src/data/guides/free-video-playlist-queue-portability-and-account-fit.js"
+    "src/data/guides/adult-games-update-evidence-source-comparison.js",
+    "src/data/guides/adult-shop-product-consumable-replenishment-planning.js",
+    "src/data/guides/webmaster-affiliate-browser-restriction-attribution-planning.js",
+    "src/data/guides/adult-platform-marketing-opt-out-notification-boundary.js",
+    "src/data/guides/creator-platform-archive-publication-lifecycle-planner.js"
   ],
   "categories": [
+    "adult-games",
+    "adult-shops",
     "webmaster-affiliate",
-    "dating-hookups",
-    "hentai-anime",
-    "vr-ar",
-    "free-videos"
+    "privacy-safety-payment",
+    "creator-platforms"
   ],
   "backlogIds": [
-    "affiliate-program-content-refresh-obligations-workbook",
-    "dating-platform-profile-photo-crop-visibility-review",
-    "adult-anime-game-demo-to-full-version-transition-check",
-    "vr-adult-platform-controller-input-alternatives-fit",
-    "free-video-playlist-queue-portability-and-account-fit"
+    "adult-games-update-evidence-source-comparison",
+    "adult-shop-product-consumable-replenishment-planning",
+    "webmaster-affiliate-browser-restriction-attribution-planning",
+    "adult-platform-marketing-opt-out-notification-boundary",
+    "creator-platform-archive-publication-lifecycle-planner"
   ],
   "skippedCarryover": [],
   "growthIntelligence": {
@@ -43,6 +43,5 @@
     "ctaSignalCount": 0,
     "behaviorSignalCount": 0
   },
-  "r1CycleId": "47576086710",
-  "phase": "closed"
+  "r1CycleId": "47581215199"
 }
