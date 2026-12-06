@@ -156,3 +156,45 @@ Production boundary: this branch remains undeployed. No actual production behavi
 
 
 Initial optimization commit `9f3739ea1411777f2a5d5b00c4aba7c4481b55eb` failed PR Build 44566827190 because the existing migration quality gate still hard-coded `MIN_UPSTREAM_INTERVAL_MS = 10_000`. The initial local quality invocation also failed with that marker; it must not be counted as a pass. The guard now explicitly requires `MIN_UPSTREAM_INTERVAL_MS = 60_000` and `CATALOG_VALIDITY_MS = 90_000`, preserving timing validation under the new policy. Delivery checks must refer to the corrected new head.
+
+## December 6 recovery acceptance (Asia/Shanghai)
+
+Reconciled the existing Draft #211 against canonical main
+`b751ddbfc86b3b4798157f8df733b2a0b40184e8` using a non-destructive
+merge. The 60-second browser polling, 60-second minimum Worker upstream
+refresh and 90-second maximum display validity are unchanged.
+
+A catalog Durable Object transport failure now returns the same structured
+503/no-store response and approved-origin CORS headers as an upstream failure;
+internal error details are withheld. Boundary fixtures also confirm that caller
+`x-su-*` headers cannot override trusted Cloudflare visitor geography.
+
+Local validation on Node 24.19.0: Worker/frontend tests 35 passed, zero failed;
+quality check passed across 2,908 source/public files; production-indexable build
+and production SEO acceptance passed; synthetic Chromium regression passed
+viewport admission, 60-second renewal, unchanged DOM, affiliate click-time
+parameters, seven widths (320/360/375/390/412/768/1280) and failed-refresh fallback.
+The browser uses local synthetic responses, not production inventory or partner
+conversion events. GitHub's Node 22 exact-head checks remain the delivery gate.
+
+Production evidence has separate scope:
+- December 6 ecosystem health Run 47605612166, oracle job 145943403226:
+  Main and Blog passed; AVCams passed with `sitemap_not_observed` warning.
+  It does not test the proposed Worker freshness contract.
+- Latest listed Worker deployment Run 43145721142 (November 12),
+  SHA `9883f05bc11fb65a7c6e12f00000eeb79c9b67cb`, job 130942942796:
+  actual deploy and smoke steps succeeded; logs show Worker health, both approved
+  origins' three-card inventory and rejection of an unapproved browser origin.
+  This predates #211 and cannot establish December production behavior.
+- December 6 direct public Worker probes could not reach `/health` or `/models`
+  from this runtime (transport failure). Current live inventory freshness remains
+  UNKNOWN; do not label this a production failure without independent evidence.
+- Scheduler Run 47606635502 actually recorded `R1_ADMISSION` skip/backoff,
+  not a newly published five-guide batch. Runtime receipts were not changed.
+
+Status: IMPLEMENTED and locally validated; Draft, unmerged, undeployed and not
+PRODUCTION-VERIFIED. No provider credentials, production configuration, affiliate
+destinations, R1 controls, social sends or WordPress publication changed. Provider
+specific freshness/removal obligations still need current authenticated official
+documentation. After reviewed deployment, run the existing Worker smoke and
+verify real no-store/freshness/CORS/failure behavior before production acceptance.

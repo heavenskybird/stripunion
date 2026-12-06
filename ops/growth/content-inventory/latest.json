@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-19T08:56:07.592Z",
+  "generatedAt": "2026-12-05T09:16:46.255Z",
   "scope": "tracked Astro pages plus indexable data-driven reviews; WordPress draft inventory remains separate",
   "sources": {
-    "gsc": "2026-11-19T08:53:14.667Z",
-    "bing": "2026-11-19T08:53:35.410Z",
+    "gsc": "2026-12-05T09:12:58.906Z",
+    "bing": "2026-12-05T09:13:18.997Z",
     "wordpressDrafts": {
       "status": "unavailable",
       "reason": "No authenticated WordPress draft-listing connector or repository export is available."
@@ -37,7 +37,7 @@
         "wordCount": 716,
         "headings": 10,
         "links": 9,
-        "queryImpressions": 359
+        "queryImpressions": 1759
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready",
@@ -63,7 +63,7 @@
         "wordCount": 748,
         "headings": 8,
         "links": 9,
-        "queryImpressions": 1704
+        "queryImpressions": 4248
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready",
@@ -89,7 +89,7 @@
         "wordCount": 341,
         "headings": 5,
         "links": 9,
-        "queryImpressions": 1018
+        "queryImpressions": 1767
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready",
@@ -115,7 +115,7 @@
         "wordCount": 437,
         "headings": 5,
         "links": 7,
-        "queryImpressions": 127
+        "queryImpressions": 316
       },
       "candidateType": "update data-driven review",
       "qualityGate": "review-ready",
@@ -141,7 +141,7 @@
         "wordCount": 458,
         "headings": 7,
         "links": 13,
-        "queryImpressions": 118
+        "queryImpressions": 139
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "needs editorial review",
@@ -167,7 +167,7 @@
         "wordCount": 336,
         "headings": 6,
         "links": 6,
-        "queryImpressions": 717
+        "queryImpressions": 2084
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready",
@@ -193,7 +193,7 @@
         "wordCount": 751,
         "headings": 7,
         "links": 5,
-        "queryImpressions": 208
+        "queryImpressions": 494
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready",
@@ -219,7 +219,7 @@
         "wordCount": 516,
         "headings": 7,
         "links": 3,
-        "queryImpressions": 306
+        "queryImpressions": 765
       },
       "candidateType": "update data-driven review",
       "qualityGate": "review-ready",
@@ -245,7 +245,7 @@
         "wordCount": 434,
         "headings": 7,
         "links": 3,
-        "queryImpressions": 388
+        "queryImpressions": 951
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready",
@@ -271,7 +271,7 @@
         "wordCount": 725,
         "headings": 7,
         "links": 3,
-        "queryImpressions": 296
+        "queryImpressions": 643
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready",
@@ -297,7 +297,7 @@
         "wordCount": 283,
         "headings": 5,
         "links": 3,
-        "queryImpressions": 170
+        "queryImpressions": 265
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "needs editorial review",
@@ -323,7 +323,7 @@
         "wordCount": 229,
         "headings": 4,
         "links": 2,
-        "queryImpressions": 192
+        "queryImpressions": 371
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "needs editorial review",
@@ -349,37 +349,11 @@
         "wordCount": 293,
         "headings": 4,
         "links": 3,
-        "queryImpressions": 355
+        "queryImpressions": 609
       },
       "candidateType": "update data-driven review",
       "qualityGate": "needs editorial review",
       "rank": 13
-    },
-    {
-      "route": "/vrporn",
-      "title": "VRPorn Review: VR Library, Headset Fit & Subscription Model",
-      "cluster": "mobile/device",
-      "score": 73,
-      "contentSource": "review-data",
-      "scorecard": {
-        "commercialIntent": 5,
-        "keywordOpportunity": 5,
-        "uniqueness": 4,
-        "freshnessSignal": 2,
-        "overlapRisk": 0.19,
-        "internalLinkPotential": 0,
-        "affiliateRelevance": 0,
-        "contentCompleteness": 4
-      },
-      "signals": {
-        "wordCount": 374,
-        "headings": 5,
-        "links": 0,
-        "queryImpressions": 58
-      },
-      "candidateType": "update data-driven review",
-      "qualityGate": "review-ready",
-      "rank": 14
     },
     {
       "route": "/sexlikereal",
@@ -401,11 +375,11 @@
         "wordCount": 364,
         "headings": 5,
         "links": 0,
-        "queryImpressions": 274
+        "queryImpressions": 493
       },
       "candidateType": "update data-driven review",
       "qualityGate": "review-ready",
-      "rank": 15
+      "rank": 14
     },
     {
       "route": "/chaturbate",
@@ -427,9 +401,35 @@
         "wordCount": 352,
         "headings": 4,
         "links": 3,
-        "queryImpressions": 49
+        "queryImpressions": 109
       },
       "candidateType": "update data-driven review",
+      "qualityGate": "review-ready",
+      "rank": 15
+    },
+    {
+      "route": "/become-a-cam-model",
+      "title": "Become a Cam Model: Official Stripchat Registration via AVCams",
+      "cluster": "creator/model referral",
+      "score": 70,
+      "contentSource": "astro-page",
+      "scorecard": {
+        "commercialIntent": 2,
+        "keywordOpportunity": 5,
+        "uniqueness": 4,
+        "freshnessSignal": 4,
+        "overlapRisk": 0.23,
+        "internalLinkPotential": 1,
+        "affiliateRelevance": 5,
+        "contentCompleteness": 5
+      },
+      "signals": {
+        "wordCount": 929,
+        "headings": 7,
+        "links": 3,
+        "queryImpressions": 122
+      },
+      "candidateType": "update existing Astro page",
       "qualityGate": "review-ready",
       "rank": 16
     },
@@ -453,7 +453,7 @@
         "wordCount": 555,
         "headings": 7,
         "links": 3,
-        "queryImpressions": 843
+        "queryImpressions": 2388
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready",
@@ -479,7 +479,7 @@
         "wordCount": 197,
         "headings": 3,
         "links": 6,
-        "queryImpressions": 61
+        "queryImpressions": 168
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "needs editorial review",
@@ -505,7 +505,7 @@
         "wordCount": 491,
         "headings": 8,
         "links": 5,
-        "queryImpressions": 61
+        "queryImpressions": 249
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready",
@@ -515,11 +515,11 @@
       "route": "/about",
       "title": "StripUnion helps adults compare platforms before clicking out.",
       "cluster": "guides",
-      "score": 62,
+      "score": 66,
       "contentSource": "astro-page",
       "scorecard": {
         "commercialIntent": 5,
-        "keywordOpportunity": 1,
+        "keywordOpportunity": 2,
         "uniqueness": 5,
         "freshnessSignal": 2,
         "overlapRisk": 0,
@@ -531,47 +531,21 @@
         "wordCount": 150,
         "headings": 3,
         "links": 0,
-        "queryImpressions": 10
+        "queryImpressions": 19
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "needs editorial review",
       "rank": 20
     },
     {
-      "route": "/stripchat-magic-search",
-      "title": "Stripchat Magic Search Guide (2026)",
-      "cluster": "features",
-      "score": 59,
-      "contentSource": "astro-page",
-      "scorecard": {
-        "commercialIntent": 2,
-        "keywordOpportunity": 2,
-        "uniqueness": 3,
-        "freshnessSignal": 4,
-        "overlapRisk": 0.31,
-        "internalLinkPotential": 4,
-        "affiliateRelevance": 5,
-        "contentCompleteness": 5
-      },
-      "signals": {
-        "wordCount": 602,
-        "headings": 8,
-        "links": 8,
-        "queryImpressions": 20
-      },
-      "candidateType": "update existing Astro page",
-      "qualityGate": "review-ready",
-      "rank": 21
-    },
-    {
       "route": "/avcams",
       "title": "AVCams: Explore Live Cam Rooms",
       "cluster": "guides",
-      "score": 57,
+      "score": 65,
       "contentSource": "astro-page",
       "scorecard": {
         "commercialIntent": 2,
-        "keywordOpportunity": 2,
+        "keywordOpportunity": 4,
         "uniqueness": 4,
         "freshnessSignal": 2,
         "overlapRisk": 0.16,
@@ -583,9 +557,35 @@
         "wordCount": 341,
         "headings": 6,
         "links": 7,
-        "queryImpressions": 24
+        "queryImpressions": 38
       },
       "candidateType": "update existing Astro page",
+      "qualityGate": "review-ready",
+      "rank": 21
+    },
+    {
+      "route": "/vrporn",
+      "title": "VRPorn Review: VR Library, Headset Fit & Subscription Model",
+      "cluster": "mobile/device",
+      "score": 61,
+      "contentSource": "review-data",
+      "scorecard": {
+        "commercialIntent": 5,
+        "keywordOpportunity": 2,
+        "uniqueness": 4,
+        "freshnessSignal": 2,
+        "overlapRisk": 0.19,
+        "internalLinkPotential": 0,
+        "affiliateRelevance": 0,
+        "contentCompleteness": 4
+      },
+      "signals": {
+        "wordCount": 374,
+        "headings": 5,
+        "links": 0,
+        "queryImpressions": 15
+      },
+      "candidateType": "update data-driven review",
       "qualityGate": "review-ready",
       "rank": 22
     },
@@ -616,40 +616,14 @@
       "rank": 23
     },
     {
-      "route": "/become-a-cam-model",
-      "title": "Become a Cam Model: Official Stripchat Registration via AVCams",
-      "cluster": "creator/model referral",
-      "score": 54,
-      "contentSource": "astro-page",
-      "scorecard": {
-        "commercialIntent": 2,
-        "keywordOpportunity": 1,
-        "uniqueness": 4,
-        "freshnessSignal": 4,
-        "overlapRisk": 0.23,
-        "internalLinkPotential": 1,
-        "affiliateRelevance": 5,
-        "contentCompleteness": 5
-      },
-      "signals": {
-        "wordCount": 929,
-        "headings": 7,
-        "links": 3,
-        "queryImpressions": 13
-      },
-      "candidateType": "update existing Astro page",
-      "qualityGate": "review-ready",
-      "rank": 24
-    },
-    {
       "route": "/adultfriendfinder",
       "title": "AdultFriendFinder Review: Membership, Features & Trade-Offs",
       "cluster": "features",
-      "score": 52,
+      "score": 56,
       "contentSource": "review-data",
       "scorecard": {
         "commercialIntent": 5,
-        "keywordOpportunity": 0,
+        "keywordOpportunity": 1,
         "uniqueness": 4,
         "freshnessSignal": 2,
         "overlapRisk": 0.21,
@@ -661,10 +635,36 @@
         "wordCount": 245,
         "headings": 4,
         "links": 0,
-        "queryImpressions": 2
+        "queryImpressions": 9
       },
       "candidateType": "update data-driven review",
       "qualityGate": "needs editorial review",
+      "rank": 24
+    },
+    {
+      "route": "/stripchat-magic-search",
+      "title": "Stripchat Magic Search Guide (2026)",
+      "cluster": "features",
+      "score": 55,
+      "contentSource": "astro-page",
+      "scorecard": {
+        "commercialIntent": 2,
+        "keywordOpportunity": 1,
+        "uniqueness": 3,
+        "freshnessSignal": 4,
+        "overlapRisk": 0.31,
+        "internalLinkPotential": 4,
+        "affiliateRelevance": 5,
+        "contentCompleteness": 5
+      },
+      "signals": {
+        "wordCount": 602,
+        "headings": 8,
+        "links": 8,
+        "queryImpressions": 8
+      },
+      "candidateType": "update existing Astro page",
+      "qualityGate": "review-ready",
       "rank": 25
     },
     {
@@ -741,7 +741,7 @@
         "wordCount": 716,
         "headings": 10,
         "links": 9,
-        "queryImpressions": 359
+        "queryImpressions": 1759
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready"
@@ -766,7 +766,7 @@
         "wordCount": 748,
         "headings": 8,
         "links": 9,
-        "queryImpressions": 1704
+        "queryImpressions": 4248
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready"
@@ -791,7 +791,7 @@
         "wordCount": 341,
         "headings": 5,
         "links": 9,
-        "queryImpressions": 1018
+        "queryImpressions": 1767
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready"
@@ -816,7 +816,7 @@
         "wordCount": 437,
         "headings": 5,
         "links": 7,
-        "queryImpressions": 127
+        "queryImpressions": 316
       },
       "candidateType": "update data-driven review",
       "qualityGate": "review-ready"
@@ -841,7 +841,7 @@
         "wordCount": 458,
         "headings": 7,
         "links": 13,
-        "queryImpressions": 118
+        "queryImpressions": 139
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "needs editorial review"
@@ -866,7 +866,7 @@
         "wordCount": 336,
         "headings": 6,
         "links": 6,
-        "queryImpressions": 717
+        "queryImpressions": 2084
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready"
@@ -891,7 +891,7 @@
         "wordCount": 751,
         "headings": 7,
         "links": 5,
-        "queryImpressions": 208
+        "queryImpressions": 494
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready"
@@ -916,7 +916,7 @@
         "wordCount": 516,
         "headings": 7,
         "links": 3,
-        "queryImpressions": 306
+        "queryImpressions": 765
       },
       "candidateType": "update data-driven review",
       "qualityGate": "review-ready"
@@ -941,7 +941,7 @@
         "wordCount": 434,
         "headings": 7,
         "links": 3,
-        "queryImpressions": 388
+        "queryImpressions": 951
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready"
@@ -966,7 +966,7 @@
         "wordCount": 725,
         "headings": 7,
         "links": 3,
-        "queryImpressions": 296
+        "queryImpressions": 643
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready"
@@ -991,7 +991,7 @@
         "wordCount": 283,
         "headings": 5,
         "links": 3,
-        "queryImpressions": 170
+        "queryImpressions": 265
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "needs editorial review"
@@ -1016,7 +1016,7 @@
         "wordCount": 229,
         "headings": 4,
         "links": 2,
-        "queryImpressions": 192
+        "queryImpressions": 371
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "needs editorial review"
@@ -1041,35 +1041,10 @@
         "wordCount": 293,
         "headings": 4,
         "links": 3,
-        "queryImpressions": 355
+        "queryImpressions": 609
       },
       "candidateType": "update data-driven review",
       "qualityGate": "needs editorial review"
-    },
-    {
-      "route": "/vrporn",
-      "title": "VRPorn Review: VR Library, Headset Fit & Subscription Model",
-      "cluster": "mobile/device",
-      "score": 73,
-      "contentSource": "review-data",
-      "scorecard": {
-        "commercialIntent": 5,
-        "keywordOpportunity": 5,
-        "uniqueness": 4,
-        "freshnessSignal": 2,
-        "overlapRisk": 0.19,
-        "internalLinkPotential": 0,
-        "affiliateRelevance": 0,
-        "contentCompleteness": 4
-      },
-      "signals": {
-        "wordCount": 374,
-        "headings": 5,
-        "links": 0,
-        "queryImpressions": 58
-      },
-      "candidateType": "update data-driven review",
-      "qualityGate": "review-ready"
     },
     {
       "route": "/sexlikereal",
@@ -1091,7 +1066,7 @@
         "wordCount": 364,
         "headings": 5,
         "links": 0,
-        "queryImpressions": 274
+        "queryImpressions": 493
       },
       "candidateType": "update data-driven review",
       "qualityGate": "review-ready"
@@ -1116,9 +1091,34 @@
         "wordCount": 352,
         "headings": 4,
         "links": 3,
-        "queryImpressions": 49
+        "queryImpressions": 109
       },
       "candidateType": "update data-driven review",
+      "qualityGate": "review-ready"
+    },
+    {
+      "route": "/become-a-cam-model",
+      "title": "Become a Cam Model: Official Stripchat Registration via AVCams",
+      "cluster": "creator/model referral",
+      "score": 70,
+      "contentSource": "astro-page",
+      "scorecard": {
+        "commercialIntent": 2,
+        "keywordOpportunity": 5,
+        "uniqueness": 4,
+        "freshnessSignal": 4,
+        "overlapRisk": 0.23,
+        "internalLinkPotential": 1,
+        "affiliateRelevance": 5,
+        "contentCompleteness": 5
+      },
+      "signals": {
+        "wordCount": 929,
+        "headings": 7,
+        "links": 3,
+        "queryImpressions": 122
+      },
+      "candidateType": "update existing Astro page",
       "qualityGate": "review-ready"
     },
     {
@@ -1141,7 +1141,7 @@
         "wordCount": 555,
         "headings": 7,
         "links": 3,
-        "queryImpressions": 843
+        "queryImpressions": 2388
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready"
@@ -1166,7 +1166,7 @@
         "wordCount": 197,
         "headings": 3,
         "links": 6,
-        "queryImpressions": 61
+        "queryImpressions": 168
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "needs editorial review"
@@ -1191,7 +1191,7 @@
         "wordCount": 491,
         "headings": 8,
         "links": 5,
-        "queryImpressions": 61
+        "queryImpressions": 249
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready"
@@ -1200,11 +1200,11 @@
       "route": "/about",
       "title": "StripUnion helps adults compare platforms before clicking out.",
       "cluster": "guides",
-      "score": 62,
+      "score": 66,
       "contentSource": "astro-page",
       "scorecard": {
         "commercialIntent": 5,
-        "keywordOpportunity": 1,
+        "keywordOpportunity": 2,
         "uniqueness": 5,
         "freshnessSignal": 2,
         "overlapRisk": 0,
@@ -1216,45 +1216,20 @@
         "wordCount": 150,
         "headings": 3,
         "links": 0,
-        "queryImpressions": 10
+        "queryImpressions": 19
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "needs editorial review"
     },
     {
-      "route": "/stripchat-magic-search",
-      "title": "Stripchat Magic Search Guide (2026)",
-      "cluster": "features",
-      "score": 59,
-      "contentSource": "astro-page",
-      "scorecard": {
-        "commercialIntent": 2,
-        "keywordOpportunity": 2,
-        "uniqueness": 3,
-        "freshnessSignal": 4,
-        "overlapRisk": 0.31,
-        "internalLinkPotential": 4,
-        "affiliateRelevance": 5,
-        "contentCompleteness": 5
-      },
-      "signals": {
-        "wordCount": 602,
-        "headings": 8,
-        "links": 8,
-        "queryImpressions": 20
-      },
-      "candidateType": "update existing Astro page",
-      "qualityGate": "review-ready"
-    },
-    {
       "route": "/avcams",
       "title": "AVCams: Explore Live Cam Rooms",
       "cluster": "guides",
-      "score": 57,
+      "score": 65,
       "contentSource": "astro-page",
       "scorecard": {
         "commercialIntent": 2,
-        "keywordOpportunity": 2,
+        "keywordOpportunity": 4,
         "uniqueness": 4,
         "freshnessSignal": 2,
         "overlapRisk": 0.16,
@@ -1266,9 +1241,34 @@
         "wordCount": 341,
         "headings": 6,
         "links": 7,
-        "queryImpressions": 24
+        "queryImpressions": 38
       },
       "candidateType": "update existing Astro page",
+      "qualityGate": "review-ready"
+    },
+    {
+      "route": "/vrporn",
+      "title": "VRPorn Review: VR Library, Headset Fit & Subscription Model",
+      "cluster": "mobile/device",
+      "score": 61,
+      "contentSource": "review-data",
+      "scorecard": {
+        "commercialIntent": 5,
+        "keywordOpportunity": 2,
+        "uniqueness": 4,
+        "freshnessSignal": 2,
+        "overlapRisk": 0.19,
+        "internalLinkPotential": 0,
+        "affiliateRelevance": 0,
+        "contentCompleteness": 4
+      },
+      "signals": {
+        "wordCount": 374,
+        "headings": 5,
+        "links": 0,
+        "queryImpressions": 15
+      },
+      "candidateType": "update data-driven review",
       "qualityGate": "review-ready"
     },
     {
@@ -1297,39 +1297,14 @@
       "qualityGate": "review-ready"
     },
     {
-      "route": "/become-a-cam-model",
-      "title": "Become a Cam Model: Official Stripchat Registration via AVCams",
-      "cluster": "creator/model referral",
-      "score": 54,
-      "contentSource": "astro-page",
-      "scorecard": {
-        "commercialIntent": 2,
-        "keywordOpportunity": 1,
-        "uniqueness": 4,
-        "freshnessSignal": 4,
-        "overlapRisk": 0.23,
-        "internalLinkPotential": 1,
-        "affiliateRelevance": 5,
-        "contentCompleteness": 5
-      },
-      "signals": {
-        "wordCount": 929,
-        "headings": 7,
-        "links": 3,
-        "queryImpressions": 13
-      },
-      "candidateType": "update existing Astro page",
-      "qualityGate": "review-ready"
-    },
-    {
       "route": "/adultfriendfinder",
       "title": "AdultFriendFinder Review: Membership, Features & Trade-Offs",
       "cluster": "features",
-      "score": 52,
+      "score": 56,
       "contentSource": "review-data",
       "scorecard": {
         "commercialIntent": 5,
-        "keywordOpportunity": 0,
+        "keywordOpportunity": 1,
         "uniqueness": 4,
         "freshnessSignal": 2,
         "overlapRisk": 0.21,
@@ -1341,10 +1316,35 @@
         "wordCount": 245,
         "headings": 4,
         "links": 0,
-        "queryImpressions": 2
+        "queryImpressions": 9
       },
       "candidateType": "update data-driven review",
       "qualityGate": "needs editorial review"
+    },
+    {
+      "route": "/stripchat-magic-search",
+      "title": "Stripchat Magic Search Guide (2026)",
+      "cluster": "features",
+      "score": 55,
+      "contentSource": "astro-page",
+      "scorecard": {
+        "commercialIntent": 2,
+        "keywordOpportunity": 1,
+        "uniqueness": 3,
+        "freshnessSignal": 4,
+        "overlapRisk": 0.31,
+        "internalLinkPotential": 4,
+        "affiliateRelevance": 5,
+        "contentCompleteness": 5
+      },
+      "signals": {
+        "wordCount": 602,
+        "headings": 8,
+        "links": 8,
+        "queryImpressions": 8
+      },
+      "candidateType": "update existing Astro page",
+      "qualityGate": "review-ready"
     },
     {
       "route": "/categories",

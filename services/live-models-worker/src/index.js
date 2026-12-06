@@ -744,10 +744,17 @@ export default {
           'x-su-languages': request.headers.get('accept-language') || ''
         }
       });
-      const response = await stub.fetch(internal);
-      const outgoing = new Response(response.body, response);
-      headers.forEach((value, key) => outgoing.headers.set(key, value));
-      return outgoing;
+      try {
+        const response = await stub.fetch(internal);
+        const outgoing = new Response(response.body, response);
+        headers.forEach((value, key) => outgoing.headers.set(key, value));
+        return outgoing;
+      } catch {
+        // Storage/transport failures must use the same browser-visible contract
+        // as an upstream refresh failure, without exposing internal errors.
+        headers.set('cache-control', 'no-store');
+        return json({ ok: false, error: 'models_unavailable' }, { status: 503, headers });
+      }
     }
 
     if (url.pathname === '/events/click' || url.pathname === '/events/experiment') {
