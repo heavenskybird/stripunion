@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T07:47:49.636Z",
+  "generatedAt": "2026-12-06T08:58:11.958Z",
   "sourceDates": {
     "gsc": "2026-12-04",
     "gscBlog": "2026-12-04",
@@ -2451,7 +2451,7 @@
     "crawlEvidence": [
       {
         "site": "stripunion.com",
-        "collectedAt": "2026-12-06T07:43:59.065Z",
+        "collectedAt": "2026-12-06T08:58:03.055Z",
         "providerDataAsOf": "2026-12-05T00:00:00.000Z",
         "ageDays": 1,
         "aggregateCrawlErrors": 2,
@@ -2464,7 +2464,7 @@
       },
       {
         "site": "blog.stripunion.com",
-        "collectedAt": "2026-12-06T07:43:59.065Z",
+        "collectedAt": "2026-12-06T08:58:03.055Z",
         "providerDataAsOf": "2026-12-05T00:00:00.000Z",
         "ageDays": 1,
         "aggregateCrawlErrors": 0,
@@ -2616,31 +2616,10 @@
         },
         {
           "__type": "Keyword:#Microsoft.Bing.Webmaster.Api",
-          "BroadImpressions": 389872,
-          "Impressions": 25815,
-          "Query": "hamster",
-          "seed": "xhamster review"
-        },
-        {
-          "__type": "Keyword:#Microsoft.Bing.Webmaster.Api",
-          "BroadImpressions": 389872,
-          "Impressions": 25815,
-          "Query": "hamster",
-          "seed": "xhamster reviews"
-        },
-        {
-          "__type": "Keyword:#Microsoft.Bing.Webmaster.Api",
           "BroadImpressions": 342784,
           "Impressions": 329958,
           "Query": "freeporn",
           "seed": "xhamster site overview"
-        },
-        {
-          "__type": "Keyword:#Microsoft.Bing.Webmaster.Api",
-          "BroadImpressions": 276048,
-          "Impressions": 275749,
-          "Query": "xhampster",
-          "seed": "xhamster review"
         },
         {
           "__type": "Keyword:#Microsoft.Bing.Webmaster.Api",
@@ -2665,6 +2644,13 @@
         },
         {
           "__type": "Keyword:#Microsoft.Bing.Webmaster.Api",
+          "BroadImpressions": 233880,
+          "Impressions": 222777,
+          "Query": "xhamster.com",
+          "seed": "xhamster reviews"
+        },
+        {
+          "__type": "Keyword:#Microsoft.Bing.Webmaster.Api",
           "BroadImpressions": 205031,
           "Impressions": 1750,
           "Query": "webcams",
@@ -2675,21 +2661,14 @@
           "BroadImpressions": 108373,
           "Impressions": 92599,
           "Query": "x hamster",
-          "seed": "xhamster review"
-        },
-        {
-          "__type": "Keyword:#Microsoft.Bing.Webmaster.Api",
-          "BroadImpressions": 108373,
-          "Impressions": 92599,
-          "Query": "x hamster",
           "seed": "xhamster site overview"
         },
         {
           "__type": "Keyword:#Microsoft.Bing.Webmaster.Api",
-          "BroadImpressions": 108373,
-          "Impressions": 92599,
-          "Query": "x hamster",
-          "seed": "xhamster reviews"
+          "BroadImpressions": 99450,
+          "Impressions": 87162,
+          "Query": "hamster porn",
+          "seed": "xhamster review"
         },
         {
           "__type": "Keyword:#Microsoft.Bing.Webmaster.Api",
@@ -2710,6 +2689,27 @@
           "BroadImpressions": 80509,
           "Impressions": 4155,
           "Query": "affiliate",
+          "seed": "adult affiliate program"
+        },
+        {
+          "__type": "Keyword:#Microsoft.Bing.Webmaster.Api",
+          "BroadImpressions": 71906,
+          "Impressions": 69225,
+          "Query": "xham",
+          "seed": "xhamster site overview"
+        },
+        {
+          "__type": "Keyword:#Microsoft.Bing.Webmaster.Api",
+          "BroadImpressions": 55436,
+          "Impressions": 54354,
+          "Query": "chatterbate",
+          "seed": "chaturbate alternatives"
+        },
+        {
+          "__type": "Keyword:#Microsoft.Bing.Webmaster.Api",
+          "BroadImpressions": 44619,
+          "Impressions": 24033,
+          "Query": "amazon associates",
           "seed": "adult affiliate program"
         }
       ]
@@ -2863,7 +2863,7 @@
       "EngagementTime"
     ],
     "metricGroups": 9,
-    "informationRows": 849
+    "informationRows": 863
   },
   "buffer": {
     "status": "stale_or_invalid",
