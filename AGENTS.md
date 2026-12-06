@@ -9,7 +9,7 @@
 
 ## Source of truth and scope
 - Treat the current Git checkout, tracked files, and repository documentation as project truth. Inspect `git status`, the current branch, and recent history before making changes; do not infer state from old chat, generated reports, or stale status notes.
-- Read `README.md` and the relevant material in `docs/` before changing site behavior. For analytics or automation work, read `docs/SEO-DATA-LAYER.md`, `docs/AUTOMATION-SETUP.md`, the applicable workflow files, and the relevant integration README/source.
+- Read the relevant material in `docs/` and current source/configuration before changing site behavior. The root README is intentionally minimal; do not restore a promotional overview there. For analytics or automation work, read `docs/SEO-DATA-LAYER.md`, `docs/AUTOMATION-SETUP.md`, the applicable workflow files, and the relevant integration README/source.
 - Keep StripUnion an independent adult-platform review, comparison, and discovery website for adults 18+. Preserve useful public URLs and existing editorial intent.
 - Keep changes focused. Do not rewrite unrelated production pages or introduce paid infrastructure or public SaaS/multi-tenant features without an explicit request.
 - The repository is the canonical source for the current Astro site. Do not treat the legacy Hostinger AI Builder export as the runtime or current architecture.
