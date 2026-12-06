@@ -35,3 +35,17 @@ test('foreign sitemap page origins remain visible and HTTP www expects HTTPS ape
   const redirect = await observeRedirect('http://www.stripunion.com/a?x=1', 'HEAD', { fetchImpl: async () => new Response(null, { status: 301, headers: { location: 'https://stripunion.com/a?x=1' } }) });
   assert.equal(redirect.accepted, true);
 });
+
+test('bounded chains distinguish direct apex redirect from Hostinger preliminary HTTPS hop', async () => {
+  const { observeRedirectChain } = await import('../lib/search-public-evidence.mjs');
+  const source = 'http://www.stripunion.com/a%20b/?x=1&x=2';
+  const responses = [new Response(null, { status: 301, headers: { location: 'https://www.stripunion.com/a%20b/?x=1&x=2' } }), new Response(null, { status: 301, headers: { location: 'https://stripunion.com/a%20b/?x=1&x=2' } }), new Response('missing', { status: 404 })];
+  const result = await observeRedirectChain(source, 'HEAD', { fetchImpl: async () => responses.shift() });
+  assert.equal(result.direct301, false); assert.equal(result.convergedToExpectedUrl, true); assert.equal(result.redirectCount, 2); assert.equal(result.finalStatus, 404); assert.equal(result.allRedirectsPermanent, true);
+});
+test('chain observation stops on loops and foreign hosts without following them', async () => {
+  const { observeRedirectChain } = await import('../lib/search-public-evidence.mjs');
+  let calls = 0;
+  const result = await observeRedirectChain('https://www.stripunion.com/', 'GET', { fetchImpl: async () => { calls++; return new Response(null, { status: 301, headers: { location: 'https://foreign.example/' } }); } });
+  assert.equal(result.failure, 'OUT_OF_SCOPE_REDIRECT'); assert.equal(result.convergedToExpectedUrl, null); assert.equal(calls, 1);
+});

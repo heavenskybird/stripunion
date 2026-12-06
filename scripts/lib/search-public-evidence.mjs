@@ -36,3 +36,28 @@ export async function observeRedirect(url, method, { fetchImpl = fetch } = {}) {
     return { url, method, status: response.status, location, expectedLocation: expected.href, pathAndQueryPreserved: resolved === expected.href, accepted: response.status === 301 && resolved === expected.href };
   } catch { return { url, method, status: 0, accepted: null, classification: 'WEB_FETCH_LIMITATION' }; }
 }
+
+// Manual bounded chains expose Hostinger HTTPS hops without weakening acceptance.
+export async function observeRedirectChain(url, method, { fetchImpl = fetch, maxHops = 5 } = {}) {
+  const expected = new URL(url); expected.protocol = 'https:'; expected.hostname = 'stripunion.com';
+  const chain = []; const seen = new Set(); let current = url; let failure = null;
+  for (let i = 0; i <= maxHops; i++) {
+    if (seen.has(current)) { failure = 'REDIRECT_LOOP'; break; } seen.add(current);
+    try {
+      const parsed = new URL(current);
+      if (!['stripunion.com', 'www.stripunion.com', 'blog.stripunion.com'].includes(parsed.hostname) || !['http:', 'https:'].includes(parsed.protocol)) { failure = 'OUT_OF_SCOPE_REDIRECT'; break; }
+      const response = await fetchImpl(current, { method, redirect: 'manual', signal: AbortSignal.timeout(10000) });
+      const location = response.headers.get('location');
+      let canonical = null;
+      if (method === 'GET' && response.status === 200) { const html = await response.text(); canonical = html.match(/rel=["']canonical["'][^>]*href=["']([^"']+)/i)?.[1] || null; } else await response.body?.cancel();
+      chain.push({ url: current, status: response.status, location, canonical });
+      if (![301, 302, 303, 307, 308].includes(response.status) || !location) break;
+      current = new URL(location, current).href;
+      if (i === maxHops) failure = 'HOP_LIMIT';
+    } catch { failure = 'WEB_FETCH_LIMITATION'; break; }
+  }
+  const redirects = chain.filter(row => [301, 302, 303, 307, 308].includes(row.status));
+  const final = chain.at(-1);
+  return { url, method, expectedLocation: expected.href, chain, failure, redirectCount: redirects.length, direct301: chain[0]?.status === 301 && new URL(chain[0]?.location || url, url).href === expected.href,
+    convergedToExpectedUrl: failure ? null : final?.url === expected.href, allRedirectsPermanent: redirects.every(row => row.status === 301), finalStatus: final?.status ?? null };
+}
