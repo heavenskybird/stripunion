@@ -7,6 +7,9 @@ on:
     paths:
       - scripts/search-public-audit.mjs
       - scripts/lib/search-public-evidence.mjs
+      - scripts/search-integrity-diagnostics.mjs
+      - scripts/lib/search-integrity-diagnostics.mjs
+      - scripts/test/search-integrity-diagnostics.test.mjs
       - scripts/test/search-public-evidence.test.mjs
       - .github/workflows/search-public-inventory.yml
 permissions:
@@ -25,12 +28,21 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: node --test scripts/test/search-public-evidence.test.mjs
+      - run: node --test scripts/test/search-public-evidence.test.mjs scripts/test/search-integrity-diagnostics.test.mjs
+      - run: npm install --no-audit --no-fund
+      - name: Build and diagnose compiled overlap using stored official snapshots
+        env:
+          PUBLIC_ALLOW_INDEXING: 'true'
+          ASTRO_TELEMETRY_DISABLED: '1'
+        run: |
+          npm run build
+          npm run check:prod-seo
+          node scripts/search-integrity-diagnostics.mjs
       - name: Observe public sitemap and host redirects without provider credentials
         run: node scripts/search-public-audit.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: public-search-inventory-${{ github.run_id }}
-          path: artifacts/search-growth/public-health.json
+          path: artifacts/search-growth/*.json
           retention-days: 14
