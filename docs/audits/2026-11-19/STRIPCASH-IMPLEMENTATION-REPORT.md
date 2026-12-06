@@ -238,3 +238,26 @@ November12 version ID as a current rollback target. Revert frontend source throu
 a focused PR and normal site deployment if needed; preserve R1/ledgers and avoid
 receipt resets. Official reference:
 https://developers.cloudflare.com/workers/versions-and-deployments/rollbacks/ .
+
+## December 6 final warning diagnosis
+
+The hosted warning was conclusively reproduced after exposing existing warning
+payloads in CI logs: mobile320, premium-adult-video-subscription-value-privacy-guide,
+18px document overflow. With DejaVu Sans, the heading text range extended to
+338.484375px despite its element fitting the viewport; the default local font fit.
+This explains why the earlier local0-warning result did not settle hosted CI.
+
+Extracted only the preserved PR165 heading-wrap correction:
+`.page-hero h1 { overflow-wrap: anywhere; }`. It permits long headings to wrap;
+there is no overflow clipping, text removal, font reduction or layout redesign.
+Added a local built-HTML regression across7 widths and3 fonts, including DejaVu
+Sans, to the existing Visual QA job. The before-fix regression fails with the same
+18px overflow, rather than merely asserting that the CSS declaration exists.
+Existing warning severity is unchanged; warning details now remain readable in
+logs even when screenshot archives exceed a client's download limit.
+
+The live-inventory60/60/90 policy and deploy gate are untouched. Release still
+requires readable applicable provider requirements and confirmation of existing
+protected deploy/rollback permission. A normal browser attempt to the official
+Models guide failed with ERR_TUNNEL_CONNECTION_FAILED in this runtime; this is
+not a provider denial, and no sign-in/network restriction was bypassed.
