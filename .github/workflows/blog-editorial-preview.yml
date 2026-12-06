@@ -5,7 +5,7 @@ on:
       mode:
         description: Prepare artifacts by default; publish requires separate operator flag and exact review
         type: choice
-        options: [prepare, publish, reconcile]
+        options: [inspect, prepare, publish, reconcile]
         default: prepare
       brief_path:
         description: Reviewed proposal brief JSON in the repository (outside live WordPress queue)
@@ -30,6 +30,30 @@ on:
 permissions:
   contents: read
 jobs:
+  inspect:
+    if: inputs.mode == 'inspect'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Read authenticated inventory and journal without publisher or sends
+        env:
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+          GH_TOKEN: ${{ github.token }}
+          BLOG_PUBLISH_ENABLED: 'false'
+        run: node scripts/blog-readonly-readiness.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: blog-readonly-readiness-${{ github.run_id }}
+          path: artifacts/blog-recovery/readiness.json
+          retention-days: 7
   prepare:
     if: inputs.mode == 'prepare'
     runs-on: ubuntu-latest
