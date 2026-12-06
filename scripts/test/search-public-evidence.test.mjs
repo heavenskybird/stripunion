@@ -28,3 +28,10 @@ test('www acceptance requires actual 301 and exact path and query for GET and HE
 test('transport failure is unknown redirect acceptance, not production failure', async () => {
   const result = await observeRedirect(root, 'GET', { fetchImpl: async () => { throw Error('private transport detail'); } }); assert.equal(result.accepted, null); assert.equal(result.classification, 'WEB_FETCH_LIMITATION');
 });
+
+test('foreign sitemap page origins remain visible and HTTP www expects HTTPS apex', async () => {
+  const sitemap = await sitemapInventory(root, { fetchImpl: async () => new Response('<urlset><loc>https://www.stripunion.com/a</loc></urlset>') });
+  assert.deepEqual(sitemap.nonCanonicalUrls, ['https://www.stripunion.com/a']);
+  const redirect = await observeRedirect('http://www.stripunion.com/a?x=1', 'HEAD', { fetchImpl: async () => new Response(null, { status: 301, headers: { location: 'https://stripunion.com/a?x=1' } }) });
+  assert.equal(redirect.accepted, true);
+});
