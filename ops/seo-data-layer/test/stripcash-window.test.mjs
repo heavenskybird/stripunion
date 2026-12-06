@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {buildStatisticsQuery,normalizeStripCashPayload} from '../src/collectors/stripcash.mjs';
+import {buildStatisticsQuery,normalizeStripCashPayload,privateStatisticsRoot} from '../src/collectors/stripcash.mjs';
 const userId='a'.repeat(64);
 test('default request remains unchanged and does not infer a dated cohort',()=>{
  const r=buildStatisticsQuery({userId});assert.equal(r.query.size,1);assert.equal(r.requestedWindow,null);
@@ -28,4 +28,16 @@ test('scoped CI execution fails before network and does not expose credentials o
  const result=spawnSync(process.execPath,[script.pathname],{encoding:'utf8',env:{...process.env,GITHUB_ACTIONS:'true',STRIPCASH_STATS_API_TOKEN:'offline-secret-never-send',STRIPCASH_USER_ID:userId,STRIPCASH_STATS_FROM:'2026-10-16',STRIPCASH_STATS_TO:'2026-10-29'}});
  assert.equal(result.status,1);assert.match(result.stderr,/SCOPED_PRIVATE_EXECUTION_ONLY/);
  assert(!result.stderr.includes('offline-secret'));assert(!result.stderr.includes(userId));
+});
+
+test('repository-contained or symlinked TMPDIR is refused before any private write',async()=>{
+ const fs=await import('node:fs/promises');
+ const repo=new URL('../../../',import.meta.url).pathname;
+ await assert.rejects(()=>privateStatisticsRoot(repo),/LOCATION_REFUSED/);
+ const dir=await fs.mkdtemp('/tmp/stripcash-location-test-');
+ try {
+  await fs.symlink(repo,dir+'/linked-repo');
+  await assert.rejects(()=>privateStatisticsRoot(dir+'/linked-repo'),/LOCATION_REFUSED/);
+  assert.equal(await privateStatisticsRoot(dir),await fs.realpath(dir));
+ } finally {await fs.rm(dir,{recursive:true,force:true});}
 });

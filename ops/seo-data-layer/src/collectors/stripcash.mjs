@@ -10,6 +10,13 @@ const token = process.env.STRIPCASH_STATS_API_TOKEN?.trim();
 const snapshotDate = process.env.SEO_END_DATE || daysAgo(1);
 
 export const STATISTICS_GUIDE = 'https://help.stripcash.com/hc/en-us/articles/30210343874076-How-do-I-use-the-Stripcash-Statistics-API';
+export async function privateStatisticsRoot(root=os.tmpdir()) {
+  const resolved=await fs.realpath(root), temporary=await fs.realpath('/tmp');
+  const repository=await fs.realpath(path.resolve(packageRoot,'../..'));
+  const inside=(parent,child)=>child===parent || child.startsWith(parent+path.sep);
+  if(!inside(temporary,resolved) || inside(repository,resolved)) throw Error('STRIPCASH_PRIVATE_OUTPUT_LOCATION_REFUSED');
+  return resolved;
+}
 export function buildStatisticsQuery({userId,from,to}={}) {
   if(!/^[a-f0-9]{64}$/i.test(userId || '')) throw Error('STRIPCASH_ACCOUNT_ID_INVALID');
   const query=new URLSearchParams({userId});
@@ -152,6 +159,7 @@ async function main() {
   const url = new URL(API_URL);
   const {query,requestedWindow}=buildStatisticsQuery({userId,from:process.env.STRIPCASH_STATS_FROM,to:process.env.STRIPCASH_STATS_TO});
   if(requestedWindow && process.env.GITHUB_ACTIONS==='true') throw Error('STRIPCASH_SCOPED_PRIVATE_EXECUTION_ONLY');
+  const privateRoot=requestedWindow ? await privateStatisticsRoot() : null;
   url.search=query.toString();
 
   const response = await fetch(url, {
@@ -171,7 +179,7 @@ async function main() {
   // Dated account evidence is private: never write it to tracked snapshots or CI artifacts.
   if(requestedWindow) {
     if(process.env.GITHUB_ACTIONS==='true') throw Error('STRIPCASH_SCOPED_PRIVATE_EXECUTION_ONLY');
-    const directory=await fs.mkdtemp(path.join(os.tmpdir(),'stripunion-stripcash-scoped-'));
+    const directory=await fs.mkdtemp(path.join(privateRoot,'stripunion-stripcash-scoped-'));
     await fs.chmod(directory,0o700);
     await fs.writeFile(path.join(directory,'snapshot.json'),JSON.stringify(normalized,null,2)+'\n',{mode:0o600});
     console.log('Private dated snapshot saved outside the repository: '+path.join(directory,'snapshot.json'));
