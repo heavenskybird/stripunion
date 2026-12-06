@@ -1,37 +1,37 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T07:29:19.470Z",
+  "generatedAt": "2026-12-06T10:39:35.287Z",
   "targetCount": 5,
   "count": 5,
   "carryoverCount": 0,
   "generatedCount": 5,
   "artifactFiles": [
-    "ops/editorial/content-artifacts/premium-video-account-country-change-planning.json",
-    "ops/editorial/content-artifacts/creator-platform-publish-check-before-release.json",
-    "ops/editorial/content-artifacts/adult-platform-unexpected-password-reset-response.json",
-    "ops/editorial/content-artifacts/live-cam-public-to-paid-transition-check.json",
-    "ops/editorial/content-artifacts/adult-anime-game-translation-patch-update-check.json"
+    "ops/editorial/content-artifacts/premium-video-search-query-privacy-review.json",
+    "ops/editorial/content-artifacts/creator-platform-member-search-findability-audit.json",
+    "ops/editorial/content-artifacts/webmaster-affiliate-link-context-disclosure-fit.json",
+    "ops/editorial/content-artifacts/dating-platform-profile-activity-visibility-tradeoff.json",
+    "ops/editorial/content-artifacts/adult-platform-payment-dispute-preparation-plan.json"
   ],
   "guideFiles": [
-    "src/data/guides/premium-video-account-country-change-planning.js",
-    "src/data/guides/creator-platform-publish-check-before-release.js",
-    "src/data/guides/adult-platform-unexpected-password-reset-response.js",
-    "src/data/guides/live-cam-public-to-paid-transition-check.js",
-    "src/data/guides/adult-anime-game-translation-patch-update-check.js"
+    "src/data/guides/premium-video-search-query-privacy-review.js",
+    "src/data/guides/creator-platform-member-search-findability-audit.js",
+    "src/data/guides/webmaster-affiliate-link-context-disclosure-fit.js",
+    "src/data/guides/dating-platform-profile-activity-visibility-tradeoff.js",
+    "src/data/guides/adult-platform-payment-dispute-preparation-plan.js"
   ],
   "categories": [
     "premium-videos",
     "creator-platforms",
-    "privacy-safety-payment",
-    "live-cams",
-    "hentai-anime"
+    "webmaster-affiliate",
+    "dating-hookups",
+    "privacy-safety-payment"
   ],
   "backlogIds": [
-    "premium-video-account-country-change-planning",
-    "creator-platform-publish-check-before-release",
-    "adult-platform-unexpected-password-reset-response",
-    "live-cam-public-to-paid-transition-check",
-    "adult-anime-game-translation-patch-update-check"
+    "premium-video-search-query-privacy-review",
+    "creator-platform-member-search-findability-audit",
+    "webmaster-affiliate-link-context-disclosure-fit",
+    "dating-platform-profile-activity-visibility-tradeoff",
+    "adult-platform-payment-dispute-preparation-plan"
   ],
   "skippedCarryover": [],
   "growthIntelligence": {
@@ -43,6 +43,6 @@
     "ctaSignalCount": 0,
     "behaviorSignalCount": 0
   },
-  "r1CycleId": "47622867730",
+  "r1CycleId": "47639469719",
   "phase": "closed"
 }
