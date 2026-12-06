@@ -19,7 +19,15 @@ This path:
 - generates non-explicit category cover art without an image-generation quota;
 - waits for the production URL to return HTTP 200 before social distribution.
 
-## First-party WordPress path
+## Current controlled WordPress path
+
+As of 2026-12-06, `wordpress-editorial-publish.yml` is intentionally retired (`if: false`). Its two legacy queue files are historical payloads, not a new editorial workload. Do not re-enable that consumer or replay it. The current `blog-editorial-preview.yml` supports `prepare`, exact-review `publish`, and zero-POST `reconcile`; it has no scheduled authoring producer. This explains why healthy site checks and Astro guide production do not restore Blog cadence.
+
+The new `inspect` mode performs authenticated GET inventory and journal reads only. Its sanitized artifact reports published/unpublished counts, latest published date, and held journal entries; it excludes draft titles, bodies, credentials and provider error text. Authentication and journal failures remain explicit blockers. This mode does not enable publishing or prove a live publication.
+
+Before a controlled repair, run inspect, supply a fresh complete inventory to prepare, choose a Blog-specific brief distinct from existing Astro/Blog intents, and review the exact resulting artifact. Publication still requires the existing operator allowlist, main-only first attempt, enabled flag, review hash, and durable journal. Do not enable social sends or replay unknown outcomes.
+
+## Historical first-party WordPress path
 
 For content that belongs on `blog.stripunion.com`, GitHub publishes directly through the WordPress REST API using the dedicated publisher account and Application Password. WPWriter is not in the critical path.
 
@@ -64,9 +72,9 @@ New first-publish transitions are also observed by the first-party StripUnion Gr
 If Yoast private meta is not writable through WordPress core REST, the publisher does not fail the article. WordPress title/excerpt remain the safe fallback, and the ledger records whether Yoast REST writes were available. A future first-party plugin endpoint can expose only the required SEO keys if we decide the extra write control is worth maintaining.
 
 
-## Production acceptance — 2026-10-04
+## Historical production acceptance — 2026-10-04
 
-The first-party WordPress path is production-active.
+This historical run verified the old path on that date; it does not establish current authentication or editorial cadence.
 
 Verified:
 - GitHub Actions authenticates to `blog.stripunion.com` with the dedicated WordPress publisher Application Password.

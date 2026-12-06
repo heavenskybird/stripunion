@@ -128,7 +128,7 @@ test('free-text approval cannot authorize publishing without trusted actor prove
 test('prepare workflow never receives publisher credentials', async () => {
   const fs = await import('node:fs/promises');
   const yaml = await fs.readFile('.github/workflows/blog-editorial-preview.yml', 'utf8');
-  const prepare = yaml.split('  reviewed-publish:')[0];
+  const prepare = yaml.split('  prepare:')[1].split('  reviewed-publish:')[0];
   assert.ok(!prepare.includes('secrets.WP_'));
   assert.ok(prepare.includes('--inventory'));
 });
