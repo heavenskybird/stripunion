@@ -1,37 +1,37 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T07:29:19.470Z",
+  "generatedAt": "2026-12-06T09:30:36.934Z",
   "targetCount": 5,
   "count": 5,
   "carryoverCount": 0,
   "generatedCount": 5,
   "artifactFiles": [
-    "ops/editorial/content-artifacts/premium-video-account-country-change-planning.json",
-    "ops/editorial/content-artifacts/creator-platform-publish-check-before-release.json",
-    "ops/editorial/content-artifacts/adult-platform-unexpected-password-reset-response.json",
-    "ops/editorial/content-artifacts/live-cam-public-to-paid-transition-check.json",
-    "ops/editorial/content-artifacts/adult-anime-game-translation-patch-update-check.json"
+    "ops/editorial/content-artifacts/vr-platform-family-network-policy-preflight.json",
+    "ops/editorial/content-artifacts/free-video-platform-search-result-disclosure-audit.json",
+    "ops/editorial/content-artifacts/adult-games-project-communication-channel-choice.json",
+    "ops/editorial/content-artifacts/adult-shop-product-question-prepurchase-privacy-boundary.json",
+    "ops/editorial/content-artifacts/live-cam-platform-public-profile-audience-boundary.json"
   ],
   "guideFiles": [
-    "src/data/guides/premium-video-account-country-change-planning.js",
-    "src/data/guides/creator-platform-publish-check-before-release.js",
-    "src/data/guides/adult-platform-unexpected-password-reset-response.js",
-    "src/data/guides/live-cam-public-to-paid-transition-check.js",
-    "src/data/guides/adult-anime-game-translation-patch-update-check.js"
+    "src/data/guides/vr-platform-family-network-policy-preflight.js",
+    "src/data/guides/free-video-platform-search-result-disclosure-audit.js",
+    "src/data/guides/adult-games-project-communication-channel-choice.js",
+    "src/data/guides/adult-shop-product-question-prepurchase-privacy-boundary.js",
+    "src/data/guides/live-cam-platform-public-profile-audience-boundary.js"
   ],
   "categories": [
-    "premium-videos",
-    "creator-platforms",
-    "privacy-safety-payment",
-    "live-cams",
-    "hentai-anime"
+    "vr-ar",
+    "free-videos",
+    "adult-games",
+    "adult-shops",
+    "live-cams"
   ],
   "backlogIds": [
-    "premium-video-account-country-change-planning",
-    "creator-platform-publish-check-before-release",
-    "adult-platform-unexpected-password-reset-response",
-    "live-cam-public-to-paid-transition-check",
-    "adult-anime-game-translation-patch-update-check"
+    "vr-platform-family-network-policy-preflight",
+    "free-video-platform-search-result-disclosure-audit",
+    "adult-games-project-communication-channel-choice",
+    "adult-shop-product-question-prepurchase-privacy-boundary",
+    "live-cam-platform-public-profile-audience-boundary"
   ],
   "skippedCarryover": [],
   "growthIntelligence": {
@@ -43,6 +43,5 @@
     "ctaSignalCount": 0,
     "behaviorSignalCount": 0
   },
-  "r1CycleId": "47622867730",
-  "phase": "closed"
+  "r1CycleId": "47633338053"
 }
