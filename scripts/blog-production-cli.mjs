@@ -1,6 +1,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
+import { readBlogPostsInventory } from './blog-inventory.mjs';
 import { produceBlogDraft, publishReviewedBlog, reconcileReviewedBlog, proposeFromBlogGsc } from './blog-production-chain.mjs';
 import { githubBlogJournal, existingWordpressPublisher, wordpressLiveVerifier, authorizeBlogOperator } from './blog-production-adapters.mjs';
 
@@ -24,21 +25,8 @@ export async function currentBlogInventory({ env = process.env, fetchImpl = fetc
     const artifact = await load('ops/editorial/content-artifacts/' + name);
     rows.push({ slug: artifact.slug, title: artifact.title, intentKey: artifact.intentKey, destination: 'astro-artifact' });
   }
-  if (!env.WP_USERNAME || !env.WP_APP_PASSWORD) throw new Error('BLOG_FRESH_PRIVATE_INVENTORY_CREDENTIALS_REQUIRED');
-  for (let page = 1; page <= 50; page++) {
-    const url = `https://blog.stripunion.com/wp-json/wp/v2/posts?context=edit&status=any&per_page=100&page=${page}&_fields=id,slug,title,status,date_gmt,modified_gmt`;
-    const response = await fetchImpl(url, { redirect: 'error', signal: AbortSignal.timeout(20000), headers: {
-      authorization: 'Basic ' + Buffer.from(env.WP_USERNAME + ':' + env.WP_APP_PASSWORD.replace(/\s+/g, '')).toString('base64') } });
-    if (!response.ok) throw new Error('BLOG_INVENTORY_API_REFUSED_HTTP' + response.status);
-    const pages = Number(response.headers.get('x-wp-totalpages'));
-    if (!Number.isSafeInteger(pages) || pages < 1 || pages > 50) throw new Error('BLOG_INVENTORY_PAGINATION_NOT_PROVEN_COMPLETE');
-    const posts = await response.json();
-    if (!Array.isArray(posts)) throw new Error('BLOG_INVENTORY_INVALID');
-    rows.push(...posts.map(post => ({ slug: post.slug, title: post.title?.raw || post.title?.rendered,
-      destination: 'blog', status: post.status, postId: post.id, publishedAt: post.date_gmt ? post.date_gmt + 'Z' : null })));
-    if (page === pages) return { rows, complete: true, checkedAt: new Date().toISOString() };
-  }
-  throw new Error('BLOG_INVENTORY_INCOMPLETE');
+  rows.push(...await readBlogPostsInventory({ env, fetchImpl }));
+  return { rows, complete: true, checkedAt: new Date().toISOString() };
 }
 
 async function main() {
