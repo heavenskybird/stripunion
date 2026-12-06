@@ -1,37 +1,37 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T19:26:53.010Z",
+  "generatedAt": "2026-12-06T21:02:33.753Z",
   "targetCount": 5,
   "count": 5,
   "carryoverCount": 0,
   "generatedCount": 5,
   "artifactFiles": [
-    "ops/editorial/content-artifacts/adult-anime-browser-profile-privacy-setup.json",
-    "ops/editorial/content-artifacts/premium-video-vpn-privacy-access-decision.json",
-    "ops/editorial/content-artifacts/live-cam-checkout-handoff-trust-review.json",
-    "ops/editorial/content-artifacts/creator-platform-payout-region-eligibility-preflight.json",
-    "ops/editorial/content-artifacts/dating-platform-conversation-screenshot-boundary-planner.json"
+    "ops/editorial/content-artifacts/adult-platform-gift-card-redemption-privacy-map.json",
+    "ops/editorial/content-artifacts/webmaster-affiliate-conversion-event-trial-to-paid-audit.json",
+    "ops/editorial/content-artifacts/vr-adult-platform-controller-battery-and-session-power-budget.json",
+    "ops/editorial/content-artifacts/hentai-anime-manga-volume-reading-order-check.json",
+    "ops/editorial/content-artifacts/free-video-player-quality-label-claim-verification.json"
   ],
   "guideFiles": [
-    "src/data/guides/adult-anime-browser-profile-privacy-setup.js",
-    "src/data/guides/premium-video-vpn-privacy-access-decision.js",
-    "src/data/guides/live-cam-checkout-handoff-trust-review.js",
-    "src/data/guides/creator-platform-payout-region-eligibility-preflight.js",
-    "src/data/guides/dating-platform-conversation-screenshot-boundary-planner.js"
+    "src/data/guides/adult-platform-gift-card-redemption-privacy-map.js",
+    "src/data/guides/webmaster-affiliate-conversion-event-trial-to-paid-audit.js",
+    "src/data/guides/vr-adult-platform-controller-battery-and-session-power-budget.js",
+    "src/data/guides/hentai-anime-manga-volume-reading-order-check.js",
+    "src/data/guides/free-video-player-quality-label-claim-verification.js"
   ],
   "categories": [
+    "privacy-safety-payment",
+    "webmaster-affiliate",
+    "vr-ar",
     "hentai-anime",
-    "premium-videos",
-    "live-cams",
-    "creator-platforms",
-    "dating-hookups"
+    "free-videos"
   ],
   "backlogIds": [
-    "adult-anime-browser-profile-privacy-setup",
-    "premium-video-vpn-privacy-access-decision",
-    "live-cam-checkout-handoff-trust-review",
-    "creator-platform-payout-region-eligibility-preflight",
-    "dating-platform-conversation-screenshot-boundary-planner"
+    "adult-platform-gift-card-redemption-privacy-map",
+    "webmaster-affiliate-conversion-event-trial-to-paid-audit",
+    "vr-adult-platform-controller-battery-and-session-power-budget",
+    "hentai-anime-manga-volume-reading-order-check",
+    "free-video-player-quality-label-claim-verification"
   ],
   "skippedCarryover": [],
   "growthIntelligence": {
@@ -43,6 +43,5 @@
     "ctaSignalCount": 0,
     "behaviorSignalCount": 0
   },
-  "r1CycleId": "47691306697",
-  "phase": "closed"
+  "r1CycleId": "47701168852"
 }
