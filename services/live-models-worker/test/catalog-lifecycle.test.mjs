@@ -25,19 +25,22 @@ test('catalog failure, cooldown, replacement, single-flight and retention', asyn
   assert.equal(calls, 1);
   const fresh = await results[0].json();
   assert.equal(fresh.models.length, 1);
-  assert.equal(Date.parse(fresh.validUntil) - Date.parse(fresh.refreshedAt), 90_000);
+  assert.equal(Date.parse(fresh.validUntil) - Date.parse(fresh.refreshedAt), 300_000);
   assert.equal(results[0].headers.get('cache-control'), 'no-store');
   assert.equal(data.get('alarm'), 1_000_000 + 86_400_000);
-  t.mock.method(Date, 'now', () => 1_059_999);
+  t.mock.method(Date, 'now', () => 1_179_999);
   assert.equal((await store.fetch(req())).status, 200);
-  assert.equal(calls, 1, 'requests within 60 seconds reuse the verified catalog');
-  t.mock.method(Date, 'now', () => 1_060_000);
+  assert.equal(calls, 1, 'requests within 180 seconds reuse the verified catalog');
+  t.mock.method(Date, 'now', () => 1_180_000);
   response = () => new Response('', {status: 429});
   assert.equal((await store.fetch(req())).status, 503);
   assert.equal(data.has('catalog'), false);
   assert.equal((await store.fetch(req())).status, 503);
   assert.equal(calls, 2);
-  t.mock.method(Date, 'now', () => 1_120_000);
+  t.mock.method(Date, 'now', () => 1_359_999);
+  assert.equal((await store.fetch(req())).status, 503);
+  assert.equal(calls, 2, 'failed attempts also retain the 180-second cooldown');
+  t.mock.method(Date, 'now', () => 1_360_000);
   response = () => Response.json({ models: [] });
   const empty = await (await store.fetch(req())).json();
   assert.deepEqual(empty.models, []);
@@ -49,9 +52,9 @@ for (const [name, response] of [
   ['timeout', () => { throw new DOMException('timeout', 'TimeoutError'); }],
   ['invalid JSON', () => new Response('{')],
   ['invalid schema', () => Response.json({ count: 1 })]
-]) test(`${name} cannot expose expired catalog`, async t => {
+]) test(`${name} cannot expose the previous catalog`, async t => {
   t.mock.method(globalThis, 'fetch', async () => response());
-  const { data, store } = fixture({ catalog: [model], fetchedAt: Date.now() - 60_001 });
+  const { data, store } = fixture({ catalog: [model], fetchedAt: Date.now() - 180_001 });
   const result = await store.fetch(req());
   assert.equal(result.status, 503);
   assert.equal((await result.json()).models, undefined);
@@ -60,7 +63,7 @@ for (const [name, response] of [
 test('expired persisted state is rejected during cooldown and future timestamps are not fresh', async () => {
   const { store } = fixture({ catalog: [model], fetchedAt: Date.now() - 86_400_001, attemptedAt: Date.now() });
   assert.equal((await store.fetch(req())).status, 503);
-  const future = fixture({ catalog: [model], fetchedAt: Date.now() + 60_000 });
+  const future = fixture({ catalog: [model], fetchedAt: Date.now() + 180_000 });
   assert.equal((await future.store.fetch(req())).status, 503);
 });
 test('online catalog removes offline/missing models, strips stream and bounds retention', () => {

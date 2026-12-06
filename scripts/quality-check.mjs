@@ -165,7 +165,7 @@ for (const [file, source] of liveNowCommercialPages) {
 }
 
 const liveModelsComponent = fs.readFileSync('src/components/LiveModelsGrid.astro', 'utf8');
-for (const required of ['PUBLIC_LIVE_MODELS_API_URL', 'https://stripunion-live-models.stripunion.workers.dev/models', 'data-live-source', 'data-live-p1', 'data-live-limit', 'live_models_loaded', 'live_models_unavailable', 'targetDomain', 'search/magic-search']) {
+for (const required of ['PUBLIC_LIVE_MODELS_API_URL', 'https://stripunion-live-models.stripunion.workers.dev/models', 'POLL_INTERVAL_MS = 180_000', 'MAX_VALIDITY_MS = 300_000', 'data-live-source', 'data-live-p1', 'data-live-limit', 'live_models_loaded', 'live_models_unavailable', 'targetDomain', 'search/magic-search']) {
   if (!liveModelsComponent.includes(required)) {
     failed = true;
     console.error(`FAIL: LiveModelsGrid is missing required AVCams live-discovery state: ${required}`);
@@ -177,7 +177,7 @@ if (liveModelsComponent.includes('STRIPCASH_MODELS_API_KEY')) {
 }
 
 const liveModelsWorker = fs.readFileSync('services/live-models-worker/src/index.js', 'utf8');
-for (const required of ['ModelsCatalog', 'AttributionStore', '/events/click', '/postback/stripcash', '/analytics/summary', 'MIN_UPSTREAM_INTERVAL_MS = 60_000', 'CATALOG_VALIDITY_MS = 90_000', 'ATTRIBUTION_RETENTION_MS', 'blockedCountries', 'blockedRegions', 'blockedLanguages', 'setAlarm', 'MAX_STORED_MODELS = 500']) {
+for (const required of ['ModelsCatalog', 'AttributionStore', '/events/click', '/postback/stripcash', '/analytics/summary', 'MIN_UPSTREAM_INTERVAL_MS = 180_000', 'CATALOG_VALIDITY_MS = 300_000', 'ATTRIBUTION_RETENTION_MS', 'blockedCountries', 'blockedRegions', 'blockedLanguages', 'setAlarm', 'MAX_STORED_MODELS = 500']) {
   if (!liveModelsWorker.includes(required)) {
     failed = true;
     console.error(`FAIL: live models worker is missing a required compliance/control marker: ${required}`);

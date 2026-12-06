@@ -1,6 +1,6 @@
 # Stripcash discovery compliance — Implementation Report
 
-**Current policy (November 20, 2026, Asia/Shanghai):** the 60-second browser/upstream cadence and 90-second maximum display validity below supersede the earlier 5/10-second acceptance snapshots. Historical test results remain labelled by their original SHA.
+**Current candidate policy (December 6, 2026, Asia/Shanghai):** browser regular polling180 seconds, Worker minimum refresh180 seconds, maximum display validity300 seconds. This supersedes prior timing candidates below for the current PR only. Not provider-approved, merged or deployed; all historical test results retain their original scope/SHA.
 
 Date: November 19, 2026 (Asia/Shanghai). Status: IMPLEMENTED, awaiting PR validation and deployment; not DEPLOYED or MEASURED.
 
@@ -261,3 +261,24 @@ requires readable applicable provider requirements and confirmation of existing
 protected deploy/rollback permission. A normal browser attempt to the official
 Models guide failed with ERR_TUNNEL_CONNECTION_FAILED in this runtime; this is
 not a provider denial, and no sign-in/network restriction was bypassed.
+
+
+## Maintenance candidate — 180/180/300 seconds
+
+Owner requested a new candidate: browser regular polling180 seconds after completed
+requests; Worker minimum upstream refresh180 seconds; maximum display validity300
+seconds from original server refresh. Worker/frontend constants, offline clock
+fixtures, synthetic Chromium timing, deployment smoke freshness and quality guards
+are updated together. This is not provider approval or a production setting change.
+
+Failed revalidation still removes cards immediately inside the300-second window.
+Inactive/offline/hidden/offscreen pages clear cards and abort requests; late responses
+cannot restore inactive inventory. Geobans, consent, existing approved routing and
+image-only architecture are preserved. Cached responses do not extend the original
+deadline; an older shared snapshot may revalidate at expiry before regular polling.
+
+The prior fallback-font heading wrap and21-case browser regression remain. Current
+main's intentionally visually blank README is preserved byte-for-byte. No financial,
+social, DNS, credentials, deploy enable flags or R1 receipt changes. Existing PR211
+remains the only candidate. No merge/deploy until applicable provider requirements
+and protected deploy/rollback gates are satisfied; exact-head CI is code evidence.

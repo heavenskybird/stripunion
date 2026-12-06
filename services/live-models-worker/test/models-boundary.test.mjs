@@ -34,7 +34,7 @@ test('models boundary forwards trusted geography and retains CORS/no-store on ca
 
 test('models boundary preserves verified freshness and strips spoofed geography when cf is absent', async () => {
   const request = new Request('https://worker.example/models', { headers: { origin, 'x-su-country': 'US' } });
-  const payload = { ok: true, stale: false, refreshedAt: '2026-12-06T00:00:00.000Z', validUntil: '2026-12-06T00:01:30.000Z', models: [], count: 0 };
+  const payload = { ok: true, stale: false, refreshedAt: '2026-12-06T00:00:00.000Z', validUntil: '2026-12-06T00:05:00.000Z', models: [], count: 0 };
   const response = await worker.fetch(request, fixture(async internal => {
     assert.equal(internal.headers.get('x-su-country'), '');
     return Response.json(payload, { headers: { 'cache-control': 'no-store' } });

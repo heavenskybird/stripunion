@@ -1,6 +1,6 @@
 const STRIPCASH_MODELS_URL = 'https://go.whitetrafsa.com/app/models-ext/models';
-const MIN_UPSTREAM_INTERVAL_MS = 60_000;
-const CATALOG_VALIDITY_MS = 90_000;
+const MIN_UPSTREAM_INTERVAL_MS = 180_000;
+const CATALOG_VALIDITY_MS = 300_000;
 const CATALOG_RETENTION_MS = 24 * 60 * 60 * 1000;
 const MAX_STORED_MODELS = 500;
 const DEFAULT_LIMIT = 12;

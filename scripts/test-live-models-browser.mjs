@@ -19,7 +19,7 @@ await page.route('**/*',async route=>{
  if(url.includes('/models?')){
   modelRequests++;
   const now=await page.evaluate(()=>Date.now());
-  return failed?route.fulfill({status:503,body:'{}'}):route.fulfill({contentType:'application/json',body:JSON.stringify({ok:true,stale:false,refreshedAt:new Date(now).toISOString(),validUntil:new Date(now+90000).toISOString(),models:[{id:1,username:'fixture',status:'public',snapshotUrl:'https://cdn.example.invalid/image.jpg'}]})});
+  return failed?route.fulfill({status:503,body:'{}'}):route.fulfill({contentType:'application/json',body:JSON.stringify({ok:true,stale:false,refreshedAt:new Date(now).toISOString(),validUntil:new Date(now+300000).toISOString(),models:[{id:1,username:'fixture',status:'public',snapshotUrl:'https://cdn.example.invalid/image.jpg'}]})});
  }
  return route.abort();
 });
@@ -40,16 +40,16 @@ for (const key of ['userId','campaignId','creativeId','sourceId','p1','p2','p3',
 }
 console.log('PASS Chromium: dynamic card click retains all affiliate parameters including p3/memberId');
 await page.evaluate(()=>{window.originalCard=document.querySelector('.live-model-card');});
-await page.clock.runFor(59_999);
-if(modelRequests!==1)throw Error('polled sooner than 60 seconds');
+await page.clock.runFor(179_999);
+if(modelRequests!==1)throw Error('polled sooner than 180 seconds');
 await page.clock.runFor(1);
 await page.waitForFunction(()=>window.dataLayer && document.querySelector('.live-model-card'));
 // Wait for the intercepted response to settle without advancing another poll.
 await new Promise(resolve=>setTimeout(resolve,100));
-if(modelRequests!==2)throw Error('expected one healthy 60-second revalidation');
+if(modelRequests!==2)throw Error('expected one healthy 180-second revalidation');
 if(!await page.evaluate(()=>document.querySelector('.live-model-card')===window.originalCard))throw Error('healthy renewal replaced identical cards');
 if(await page.evaluate(()=>(window.dataLayer||[]).filter(e=>e.event==='live_models_loaded'||(e[0]==='event'&&e[1]==='live_models_loaded')).length)!==1)throw Error('repeated loaded analytics');
-console.log('PASS Chromium: 60-second renewal preserves image DOM and does not repeat loaded analytics');
+console.log('PASS Chromium: 180-second renewal preserves image DOM and does not repeat loaded analytics');
 for(const width of [320,360,375,390,412,768,1280]){
  await page.setViewportSize({width,height:900});
  const overflow=await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth);
@@ -58,7 +58,7 @@ for(const width of [320,360,375,390,412,768,1280]){
 console.log('PASS Chromium: seven widths, no document overflow, image-only AVCams route');
 await page.locator('[data-live-models]').scrollIntoViewIfNeeded();
 failed=true;
-await page.clock.runFor(60_000);
+await page.clock.runFor(180_000);
 await page.waitForFunction(()=>document.querySelectorAll('.live-model-card').length===0,{},{timeout:12000});
 if(!await page.locator('[data-live-fallback]').isVisible())throw Error('fallback hidden');
 console.log('PASS Chromium: failed revalidation removes previous cards and exposes fallback');
