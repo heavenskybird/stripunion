@@ -1,7 +1,8 @@
 {
   "source": "stripcash-statistics-api",
-  "collectedAt": "2026-12-06T07:31:43.970Z",
+  "collectedAt": "2026-12-06T08:58:05.373Z",
   "reportScope": "StripCash API default aggregate scope; date-window semantics are not documented in the supplied API reference.",
+  "requestedWindow": null,
   "businessBaseCurrency": "USD",
   "businessCurrencyEvidence": "Owner confirmation in Issue174 on 2026-11-14; does not repair historical postbacks",
   "reportingPeriod": null,

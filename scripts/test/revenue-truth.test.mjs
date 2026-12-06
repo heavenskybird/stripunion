@@ -53,3 +53,22 @@ test('StripCash normalizer does not turn missing/null monetary fields into zero 
  const r=normalizeStripCashPayload(payload);assert.equal(r.businessBaseCurrency,'USD');assert.equal(r.reportingPeriod,null);assert.equal(r.metrics.totalEarnings,0);
  assert.throws(()=>normalizeStripCashPayload({statistics:{data:{data:[{...payload.statistics.data.data[0],totalEarnings:null}]}}}),/reported numeric/);
 });
+test('owner payout attestation is separate from ledger reconciliation and never discloses an amount',()=>{
+ const r=buildRevenueTruth({attribution,partner,now});
+ assert.equal(r.ownerSettlement.status,'OWNER_ATTESTED_HISTORICAL_PAYOUT_RECEIVED');
+ assert.equal(r.ownerSettlement.providerLedgerReconciled,false);
+ assert.equal(r.ownerSettlement.amountDisclosed,false);
+ assert.equal(r.confirmedUsd.amount,null);
+ assert(!Object.hasOwn(r.ownerSettlement,'amount'));
+});
+test('contradictory diagnostic windows never explain historical unmatched events',()=>{
+ for(const patch of [
+  {diagnostics:{observedPostbacks:2,joinStatus:{matched:2,missing_member_id:3}}},
+  {diagnostics:{observedPostbacks:5,joinStatus:{matched:4,missing_member_id:1}}},
+  {totalPostbacks:14},
+  {diagnostics:{observedPostbacks:5,joinStatus:{missing_member_id:-1}}}
+ ]) {
+  const r=unmatchedEvidence({...attribution,...patch});
+  assert.equal(r.status,'COUNTER_SCOPE_UNKNOWN');assert.equal(r.unexplainedUnmatched,null);
+ }
+});

@@ -1,5 +1,6 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
+import os from 'node:os';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { daysAgo, writeSnapshot } from '../lib/io.mjs';
 
@@ -8,7 +9,27 @@ const packageRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '
 const token = process.env.STRIPCASH_STATS_API_TOKEN?.trim();
 const snapshotDate = process.env.SEO_END_DATE || daysAgo(1);
 
+export const STATISTICS_GUIDE = 'https://help.stripcash.com/hc/en-us/articles/30210343874076-How-do-I-use-the-Stripcash-Statistics-API';
+export async function privateStatisticsRoot(root=os.tmpdir()) {
+  const resolved=await fs.realpath(root), temporary=await fs.realpath('/tmp');
+  const repository=await fs.realpath(path.resolve(packageRoot,'../..'));
+  const inside=(parent,child)=>child===parent || child.startsWith(parent+path.sep);
+  if(!inside(temporary,resolved) || inside(repository,resolved)) throw Error('STRIPCASH_PRIVATE_OUTPUT_LOCATION_REFUSED');
+  return resolved;
+}
+export function buildStatisticsQuery({userId,from,to}={}) {
+  if(!/^[a-f0-9]{64}$/i.test(userId || '')) throw Error('STRIPCASH_ACCOUNT_ID_INVALID');
+  const query=new URLSearchParams({userId});
+  if(from==null && to==null)return {query,requestedWindow:null};
+  const date=value=>typeof value==='string' && /^\d{4}-\d{2}-\d{2}$/.test(value) && Number.isFinite(Date.parse(value)) && new Date(value).toISOString().slice(0,10)===value;
+  if(!date(from)||!date(to)||to<from||Date.parse(to)-Date.parse(from)>30*86400000) throw Error('STRIPCASH_WINDOW_REQUIRES_1_TO_31_VALID_DAYS');
+  query.set('groups[]','groupTotal');query.set('filters[includeTraffic]','true');
+  query.set('filters[from]',from);query.set('filters[to]',to);
+  return {query,requestedWindow:{from,to,group:'groupTotal',includeTraffic:true,timezone:'UNKNOWN_PROVIDER_ACCOUNT_TIMEZONE',status:'REQUESTED_NOT_PROVIDER_VALIDATED',documentation:STATISTICS_GUIDE}};
+}
+
 const allowedMetricFields = [
+  'clicks',
   'signup',
   'verifiedSignup',
   'verifiedSignupRate',
@@ -62,7 +83,7 @@ function pickNumericMetrics(row) {
   return metrics;
 }
 
-export function normalizeStripCashPayload(payload) {
+export function normalizeStripCashPayload(payload, {requestedWindow=null}={}) {
   const statistics = payload?.statistics;
   const report = statistics?.data;
   const rows = Array.isArray(report?.data) ? report.data : [];
@@ -87,11 +108,12 @@ export function normalizeStripCashPayload(payload) {
   return {
     source: 'stripcash-statistics-api',
     collectedAt: new Date().toISOString(),
-    reportScope: 'StripCash API default aggregate scope; date-window semantics are not documented in the supplied API reference.',
+    reportScope: requestedWindow ? 'StripCash explicitly requested dated aggregate; provider timezone and returned period require validation.' : 'StripCash API default aggregate scope; date-window semantics are not documented in the supplied API reference.',
+    requestedWindow,
     businessBaseCurrency: 'USD',
     businessCurrencyEvidence: 'Owner confirmation in Issue174 on 2026-11-14; does not repair historical postbacks',
     reportingPeriod: null,
-    reportingPeriodStatus: 'UNKNOWN_DEFAULT_SCOPE',
+    reportingPeriodStatus: requestedWindow ? 'REQUESTED_NOT_PROVIDER_VALIDATED' : 'UNKNOWN_DEFAULT_SCOPE',
     monetaryStatus: 'PROVIDER_REPORTED_NOT_RECONCILED_FINANCIAL_STATEMENT',
     reportStatus: typeof statistics.status === 'string' ? statistics.status : null,
     rowCount: rows.length,
@@ -135,7 +157,10 @@ async function main() {
 
   const userId = await readConfiguredUserId();
   const url = new URL(API_URL);
-  url.searchParams.set('userId', userId);
+  const {query,requestedWindow}=buildStatisticsQuery({userId,from:process.env.STRIPCASH_STATS_FROM,to:process.env.STRIPCASH_STATS_TO});
+  if(requestedWindow && process.env.GITHUB_ACTIONS==='true') throw Error('STRIPCASH_SCOPED_PRIVATE_EXECUTION_ONLY');
+  const privateRoot=requestedWindow ? await privateStatisticsRoot() : null;
+  url.search=query.toString();
 
   const response = await fetch(url, {
     headers: {
@@ -150,8 +175,15 @@ async function main() {
   }
 
   const payload = await response.json();
-  const normalized = normalizeStripCashPayload(payload);
-  await writeSnapshot('stripcash', snapshotDate, normalized);
+  const normalized = normalizeStripCashPayload(payload,{requestedWindow});
+  // Dated account evidence is private: never write it to tracked snapshots or CI artifacts.
+  if(requestedWindow) {
+    if(process.env.GITHUB_ACTIONS==='true') throw Error('STRIPCASH_SCOPED_PRIVATE_EXECUTION_ONLY');
+    const directory=await fs.mkdtemp(path.join(privateRoot,'stripunion-stripcash-scoped-'));
+    await fs.chmod(directory,0o700);
+    await fs.writeFile(path.join(directory,'snapshot.json'),JSON.stringify(normalized,null,2)+'\n',{mode:0o600});
+    console.log('Private dated snapshot saved outside the repository: '+path.join(directory,'snapshot.json'));
+  } else await writeSnapshot('stripcash', snapshotDate, normalized);
   console.log(`StripCash aggregate snapshot collected with ${Object.keys(normalized.metrics).length} approved metrics.`);
 }
 
