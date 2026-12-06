@@ -87,3 +87,41 @@ export async function collectRss({geo,state=emptyState(geo),now=Date.now(),fetch
   return {state:{...updated,etag:response.headers.get('etag'),lastModified:response.headers.get('last-modified'),bodyHash:digest(xml)},status:'OK',requests:1,xml};
  }catch(e){return {state:{...state,lastAttemptAt:at,failures:state.failures+1,nextFetchAt:new Date(now+15*60000).toISOString()},status:/^(?:RSS_|XML_)/.test(e.message)?'INVALID_RSS':'TRANSPORT_FAILURE',requests:1};}
 }
+export async function analyzeTrendsData(trendsData, gscData, bingData) {
+  if (!trendsData || trendsData.status !== 'IMPORTED') {
+    return {
+      status: 'INCOMPLETE',
+      message: 'Missing or invalid Trends data for analysis',
+      insights: []
+    };
+  }
+
+  // Merge with GSC and Bing metrics
+  const mergedInsights = trendsData.data.map(trend => {
+    const gscMatch = gscData.find(gsc => 
+      gsc.query === trend.topQueries[0] || 
+      gsc.query === trend.risingQueries[0]
+    );
+    
+    const bingMatch = bingData.find(bing => 
+      bing.keyword === trend.topQueries[0] || 
+      bing.keyword === trend.risingQueries[0]
+    );
+
+    return {
+      ...trend,
+      gscImpressions: gscMatch ? gscMatch.impressions : 0,
+      gscCtr: gscMatch ? gscMatch.ctr : 0,
+      bingSearchVolume: bingMatch ? bingMatch.searchVolume : 0,
+      bingTrend: bingMatch ? bingMatch.trend : 0
+    };
+  });
+
+  return {
+    status: 'ANALYZED',
+    insights: mergedInsights,
+    metadata: {
+      dataSources: ['Trends', 'GSC', 'Bing']
+    }
+  };
+}
