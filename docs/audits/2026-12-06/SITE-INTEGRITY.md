@@ -13,11 +13,45 @@ Base: `b751ddbfc86b3b4798157f8df733b2a0b40184e8`. This is a source and reporting
 
 Latest inspected main ecosystem health run: https://github.com/heavenskybird/stripunion/actions/runs/47605612166 (December 6 03:54 UTC, source `17c7693d`). Actual main job logs passed sitemap origin and staging-safe canonical checks; oracle job logged PASS. This does not establish deployment of the current `b751ddbf` source, complete live URL coverage, or a www redirect.
 
-Direct public audit from the current Cloud runtime returned WEB_FETCH_LIMITATION for hosts and sitemap. The live sitemap total and www redirect acceptance remain UNKNOWN, not zero or production downtime. No provider API requests, index submissions, DNS, nameserver, CDN, WAF, or redirect configuration changes were made.
+Direct public audit from the Cloud runtime returned WEB_FETCH_LIMITATION, so hosted observation was used. Actual GitHub-hosted run [47621928690](https://github.com/heavenskybird/stripunion/actions/runs/47621928690), observed December 6 at approximately 07:15 UTC, fetched the live sitemap HTTP 200: **2,887 unique URLs, zero duplicate entries, zero foreign-origin URLs**. This verifies public sitemap inventory, not the deployed body/fingerprint of every listed URL or a deployed source SHA.
 
-The new public-only workflow archives actual GET/HEAD observations, exact expected path/query redirects, and bounded sitemap traversal. Workflow success means evidence collection completed, not that redirects were accepted; inspect each `accepted` field (true/false/null) and sitemap COMPLETE/INCOMPLETE state.
+The same actual artifact confirms **www redirect acceptance FAILED**: HTTPS www root, `/stripchat-alternatives/` and `/guides/creator-platform-public-search-indexing-audit/`, each with query parameters, returned HTTP 200 to GET and HEAD without Location. HTTP www returned 301 to HTTPS **www**, preserving path/query but retaining the wrong host. All twelve www acceptance probes therefore recorded `accepted:false`. The five sampled apex hub slash URLs returned 200, apex canonical and no noindex; their unslashed variants returned 301 to the slash canonical. This is a production observation of a remaining host-convergence defect, not a repaired redirect.
 
-Hostinger-managed DNS/CDN is the latest owner evidence in #188; prior Cloudflare-zone instructions are superseded. Minimum owner-only action, if hosted observations confirm failure: ask Hostinger whether the existing plan supports a host-only www 301 preserving path/query with rollback. Do not create a broad root redirect or change DNS/CDN blindly.
+No provider API requests, index submissions, DNS, nameserver, CDN, WAF, or redirect configuration changes were made. The public-only workflow has contents:read, no service credentials and no production writer. Workflow success means observation completed; inspect each `accepted` field and COMPLETE/INCOMPLETE inventory state.
+
+Hostinger-managed DNS/CDN is the latest owner evidence in #188; prior Cloudflare-zone instructions are superseded. Repository inspection found no `.htaccess`, `_redirects`, or request-serving redirect configuration. Astro is static and cannot issue an HTTP host-based 301 from a route component. There is no evidence this Hostinger Web App honors Apache or Cloudflare Pages configuration; adding an unverified rule would not establish a fix.
+
+**Minimum owner-only action:** ask Hostinger support to confirm and persist a rule at the existing request-serving edge that matches only `www.stripunion.com`, returns 301 to `https://stripunion.com` plus the unchanged path and query, and leaves apex and Blog unaffected. Require a reversible rule identifier/rollback, then rerun the public evidence workflow and confirm GET/HEAD root, hub and guide acceptances. Do not use a broad hPanel domain-forward rule, change DNS/CDN, or configure avcams.online. This remains BLOCKED on a supported host-only rule; no production fix is claimed.
+
+## Compiled canonical, duplication and link audit
+
+Full local production build audit of all 2,887 sitemap URLs found zero missing/multiple/mismatched canonical tags and zero duplicate canonical groups. A full HTML anchor scan checked 121,936 internal absolute-path targets against actual built files/routes with zero missing targets. External URLs, fragment IDs and relative non-root paths were not asserted by that scan.
+
+Normalized rendered `<main>` text excluding script/style found zero exactly identical body groups. Exact title matching found **21 collision groups across 43 guide URLs**. These are overlap candidates, not proof of identical content or a search-engine cannibalization outcome. For example, both geographic-eligibility guides have the same title and visitor-routing intent, but distinct summaries and checklist bodies; both first-meeting guides share a title and safety-planning intent but different wording. Do not automatically merge, redirect or noindex them without per-URL official query/canonical evidence and editorial selection of the best destination. Their current self-canonicals are syntactically valid; duplicate title intent remains a content consolidation backlog.
+
+Collision groups (paths without `/guides/` prefix):
+
+- `affiliate-program-geographic-eligibility-and-routing-audit` ; `affiliate-program-geographic-eligibility-review`
+- `adult-dating-first-meetup-planning-checklist` ; `adult-dating-first-meeting-safety-planning`
+- `dating-platform-message-access-model-comparison` ; `dating-platforms-compare-messaging-access-before-signing-up`
+- `adult-shop-checkout-total-cost-transparency-audit` ; `adult-shop-order-total-price-transparency-audit`
+- `free-video-cookie-storage-privacy-audit` ; `free-video-platform-browser-storage-privacy-audit`
+- `adult-platform-upload-image-metadata-privacy-checklist` ; `adult-upload-image-metadata-privacy-check`
+- `adult-games-community-feature-dependency-preflight` ; `adult-games-community-required-play-dependency-audit`
+- `adult-shop-customer-support-escalation-prepurchase-check` ; `adult-shop-customer-support-preorder-readiness` ; `adult-shop-prepurchase-customer-support-readiness-audit`
+- `adult-platform-managed-work-device-privacy-check` ; `adult-platform-managed-device-privacy-review`
+- `adult-game-input-controls-accessibility-and-device-support-checklist` ; `adult-games-input-controls-accessibility-audit`
+- `adult-shop-shipping-returns-and-discretion-checklist` ; `adult-shop-shipping-returns-prepurchase-checklist`
+- `live-cam-credits-check-expiration-refund-and-unused-balance-terms` ; `live-cam-platform-unused-credit-policy-audit`
+- `vr-adult-platform-controller-input-alternatives-fit` ; `vr-platform-controller-input-alternatives-fit`
+- `adult-shop-recyclable-packaging-and-disposal-check` ; `adult-shop-packaging-end-of-life-information-check`
+- `adult-shop-customer-support-prepurchase-audit` ; `adult-shop-prepurchase-customer-support-evidence-check`
+- `adult-anime-platform-format-fit-comparison` ; `adult-anime-platforms-choose-streaming-manga-or-games`
+- `premium-video-content-labels-filtering-fit` ; `premium-video-content-label-filter-audit`
+- `adult-games-version-specific-review-context-check` ; `adult-games-review-demo-context-workflow`
+- `live-cam-platform-audio-video-permission-boundary-check` ; `live-cam-platform-device-permission-audit`
+- `dating-platform-paid-messaging-access-audit` ; `dating-platform-messaging-access-fit-checklist`
+- `adult-shop-product-care-documentation-review` ; `adult-shop-product-care-instructions-comparison`
 
 ## Verification
 
