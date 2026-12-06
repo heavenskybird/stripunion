@@ -9,6 +9,9 @@ on:
       - scripts/lib/search-public-evidence.mjs
       - scripts/search-integrity-diagnostics.mjs
       - scripts/lib/search-integrity-diagnostics.mjs
+      - scripts/lib/search-intent-review.mjs
+      - scripts/test/search-intent-review.test.mjs
+      - ops/seo-data-layer/config/intent-overlap-review.json
       - scripts/test/search-integrity-diagnostics.test.mjs
       - scripts/test/search-public-evidence.test.mjs
       - .github/workflows/search-public-inventory.yml
@@ -28,7 +31,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: node --test scripts/test/search-public-evidence.test.mjs scripts/test/search-integrity-diagnostics.test.mjs
+      - run: node --test scripts/test/search-public-evidence.test.mjs scripts/test/search-integrity-diagnostics.test.mjs scripts/test/search-intent-review.test.mjs
       - run: npm install --no-audit --no-fund
       - name: Build and diagnose compiled overlap using stored official snapshots
         env:
