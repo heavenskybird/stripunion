@@ -2,7 +2,7 @@
 
 Sources: GSC 2026-12-04 · Bing 2026-12-05 · GA4 2026-12-05 · Clarity 2026-12-06 · Attribution 2026-12-05 · StripCash 2026-12-05 · competitor snapshot 2026-12-06 · diff 2026-12-06.
 
-Query hygiene: canonical clustering enabled · synthetic/prompt-like rows dropped: 97 · off-topic/broad Bing expansion rows dropped: 129.
+Query hygiene: canonical clustering enabled · synthetic/prompt-like rows dropped: 97 · off-topic/broad Bing expansion rows dropped: 136.
 
 WordPress draft inventory: unavailable in this run; no draft rows or publish-ready count are inferred.
 
@@ -10,21 +10,21 @@ StripCash aggregate funnel connected: 2 signups · 0 verified · 2 purchases · 
 
 ## Keyword expansion from Bing
 
-1. **xhamster'** — 3624191 Bing keyword-research impressions signal; seed(s): xhamster review, xhamster site overview; use: refresh_existing:/xhamster.
-2. **xhamster com** — 564522 Bing keyword-research impressions signal; seed(s): xhamster review, xhamster site overview, xhamster reviews; use: refresh_existing:/xhamster.
-3. **xhampster** — 552096 Bing keyword-research impressions signal; seed(s): xhamster site overview, xhamster reviews; use: refresh_existing:/xhamster.
-4. **hamster porn** — 298350 Bing keyword-research impressions signal; seed(s): xhamster review, xhamster site overview, xhamster reviews; use: refresh_existing:/xhamster.
-5. **xhamster porn** — 77496 Bing keyword-research impressions signal; seed(s): xhamster review, xhamster site overview; use: refresh_existing:/xhamster.
-6. **xhamsters** — 51046 Bing keyword-research impressions signal; seed(s): xhamster review, xhamster reviews; use: refresh_existing:/xhamster.
-7. **xhamster live** — 40673 Bing keyword-research impressions signal; seed(s): xhamster review; use: refresh_existing:/xhamster.
-8. **live cams** — 22949 Bing keyword-research impressions signal; seed(s): live cam sites; use: refresh_existing:/best-live-cam-sites.
-9. **live porn** — 22542 Bing keyword-research impressions signal; seed(s): live cam sites; use: new_content_candidate.
-10. **exhamster** — 21710 Bing keyword-research impressions signal; seed(s): xhamster site overview, xhamster reviews; use: refresh_existing:/xhamster.
-11. **porn xhamster** — 17600 Bing keyword-research impressions signal; seed(s): xhamster review, xhamster reviews; use: refresh_existing:/xhamster.
+1. **xhamster'** — 3629254 Bing keyword-research impressions signal; seed(s): xhamster review, xhamster site overview; use: refresh_existing:/xhamster.
+2. **xhampster** — 552096 Bing keyword-research impressions signal; seed(s): xhamster site overview, xhamster reviews; use: refresh_existing:/xhamster.
+3. **xhamster.com** — 501458 Bing keyword-research impressions signal; seed(s): xhamster review, xhamster site overview; use: refresh_existing:/xhamster.
+4. **hamster porn** — 198900 Bing keyword-research impressions signal; seed(s): xhamster review, xhamster site overview; use: refresh_existing:/xhamster.
+5. **chaturbate com** — 78262 Bing keyword-research impressions signal; seed(s): chaturbate alternatives; use: refresh_existing:/chaturbate.
+6. **xhamster porn** — 77496 Bing keyword-research impressions signal; seed(s): xhamster site overview, xhamster reviews; use: refresh_existing:/xhamster.
+7. **xhamster live** — 40673 Bing keyword-research impressions signal; seed(s): xhamster reviews; use: refresh_existing:/xhamster.
+8. **xhamster gay** — 25829 Bing keyword-research impressions signal; seed(s): xhamster reviews; use: refresh_existing:/xhamster.
+9. **exhamster** — 21710 Bing keyword-research impressions signal; seed(s): xhamster site overview, xhamster reviews; use: refresh_existing:/xhamster.
+10. **hamster xxx** — 13863 Bing keyword-research impressions signal; seed(s): xhamster reviews; use: refresh_existing:/xhamster.
+11. **xhamster videos** — 13180 Bing keyword-research impressions signal; seed(s): xhamster review, xhamster reviews; use: refresh_existing:/xhamster.
 12. **xxx hamster** — 12791 Bing keyword-research impressions signal; seed(s): xhamster reviews; use: refresh_existing:/xhamster.
-13. **xxxhamster** — 11003 Bing keyword-research impressions signal; seed(s): xhamster review; use: refresh_existing:/xhamster.
-14. **xhamsters videos** — 10301 Bing keyword-research impressions signal; seed(s): xhamster site overview; use: refresh_existing:/xhamster.
-15. **xhamter** — 7240 Bing keyword-research impressions signal; seed(s): xhamster review; use: refresh_existing:/xhamster.
+13. **chaturbate login** — 11593 Bing keyword-research impressions signal; seed(s): chaturbate alternatives; use: refresh_existing:/chaturbate.
+14. **xxxhamster** — 11003 Bing keyword-research impressions signal; seed(s): xhamster review; use: refresh_existing:/xhamster.
+15. **www xhamster com** — 10465 Bing keyword-research impressions signal; seed(s): xhamster review, xhamster reviews; use: refresh_existing:/xhamster.
 
 ## Rising keyword signals
 
@@ -68,7 +68,7 @@ No actionable Clarity friction signals were found in the latest export.
 20. **freelivecam** — evaluate a new on-site guide against the content inventory; 234 clustered impressions, 10 clicks, best position 7, 31 query variant(s); intent unknown; route none; confidence medium; risk low.
 21. **strip chat app** — evaluate a new on-site guide against the content inventory; 62 clustered impressions, 1 clicks, best position 6, 19 query variant(s); intent unknown; route none; confidence low; risk low.
 22. **avcams** — evaluate an AVCams-conversion guide against the current content inventory; 15 clustered impressions, 4 clicks, best position 1, 10 query variant(s); intent unknown; route avcams-viewer; confidence low; risk low.
-23. **xHamster review** — refresh existing /xhamster landing page using clustered search evidence; 408 clustered impressions, 3 clicks, best position 2, 186 query variant(s); intent commercial/review intent; monetization relationship not approved; route none; confidence low; risk low.
+23. **xHamster review** — refresh existing /xhamster landing page using clustered search evidence; 409 clustered impressions, 3 clicks, best position 2, 187 query variant(s); intent commercial/review intent; monetization relationship not approved; route none; confidence low; risk low.
 24. **anime 18 + game** — evaluate a new on-site guide against the content inventory; 14 clustered impressions, 3 clicks, best position 6, 13 query variant(s); intent unknown; route none; confidence low; risk low.
 25. **hentai streaming sites** — evaluate a new on-site guide against the content inventory; 54 clustered impressions, 1 clicks, best position 14.5, 25 query variant(s); intent unknown; route none; confidence low; risk low.
 26. **hentai sites** — evaluate a new on-site guide against the content inventory; 251 clustered impressions, 3 clicks, best position 12.5, 29 query variant(s); intent unknown; route none; confidence medium; risk low.
