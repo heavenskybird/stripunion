@@ -3,6 +3,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { bingCrawlEvidence, bingDate } from '../lib/bing-crawl-evidence.mjs';
 import { freshSnapshot } from '../../../growth/snapshot-freshness.mjs';
+import { summarizePublicationLedger } from '../lib/publication-ledger-summary.mjs';
 
 const packageRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const repoRoot = path.resolve(packageRoot, '../..');
@@ -49,6 +50,13 @@ const stripcash = await latestSnapshot('stripcash.json');
 const attribution = await latestSnapshot('attribution.json');
 const growthOpportunities = await readRepoJson('ops/growth/opportunities/latest.json');
 const contentInventory = await readRepoJson('ops/growth/content-inventory/latest.json');
+// An unreadable ledger must not invalidate otherwise usable source snapshots.
+let guidePublicationLedger;
+try {
+  guidePublicationLedger = summarizePublicationLedger(await readRepoJson('ops/editorial/hourly-backlog.json'));
+} catch {
+  guidePublicationLedger = summarizePublicationLedger({});
+}
 
 const cutoff = new Date(); cutoff.setUTCDate(cutoff.getUTCDate() - 7);
 const inLastWeek = (value) => {
@@ -306,6 +314,8 @@ summary.trafficControlPlane = {
     trackedMainSitePages: contentInventory?.inventorySize ?? null,
     astroPagesTracked: contentInventory?.inventoryBreakdown?.astroPages ?? null,
     dataDrivenReviewsTracked: contentInventory?.inventoryBreakdown?.dataDrivenReviews ?? null,
+    trackedMainSitePagesScope: 'legacy inventory of tracked static Astro pages and data-driven reviews; excludes generated guide ledger',
+    guidePublicationLedger,
     wordpressPublishedPosts: null,
     wordpressDraftInventory: 'unavailable'
   },
@@ -395,7 +405,8 @@ md.push(
   `- Qualified sessions (GA4 engaged sessions): ${summary.trafficControlPlane.qualifiedSessions}.`,
   `- Outbound affiliate CTR: ${summary.trafficControlPlane.outboundAffiliateCtr == null ? 'unavailable' : pct(summary.trafficControlPlane.outboundAffiliateCtr)} of sessions.`,
   `- Organic impressions/clicks: ${summary.trafficControlPlane.organicImpressions}/${summary.trafficControlPlane.organicClicks}; indexed pages: ${summary.trafficControlPlane.indexedPages} (Bing-reported index signal).`,
-  `- Published content count: ${contentInventory?.inventorySize ?? astroPages ?? 'unavailable'} tracked main-site pages (${contentInventory?.inventoryBreakdown?.astroPages ?? astroPages ?? 'n/a'} Astro + ${contentInventory?.inventoryBreakdown?.dataDrivenReviews ?? 'n/a'} data-driven reviews); WordPress published count unavailable.`,
+  `- Tracked legacy main-site inventory: ${contentInventory?.inventorySize ?? 'unavailable'} pages (${contentInventory?.inventoryBreakdown?.astroPages ?? 'n/a'} Astro + ${contentInventory?.inventoryBreakdown?.dataDrivenReviews ?? 'n/a'} data-driven reviews); generated guides excluded from this count.`,
+  `- Generated editorial guide ledger: ${guidePublicationLedger.status === 'available' ? `${guidePublicationLedger.publishedEntries} marked published / ${guidePublicationLedger.totalEntries} total entries (ledger date ${guidePublicationLedger.updatedAt ?? 'unknown'})` : guidePublicationLedger.status}; not verified live URLs or search-engine index coverage. WordPress published count unavailable.`,
   '- Content freshness: not measured in available source snapshots.',
 `- ${stripcash ? `StripCash aggregate connected: ${summary.trafficControlPlane.stripcash.signups} signups · ${summary.trafficControlPlane.stripcash.verifiedSignups} verified · ${summary.trafficControlPlane.stripcash.newCustomers} new customers · ${summary.trafficControlPlane.stripcash.purchases} purchases · ${summary.trafficControlPlane.stripcash.totalEarnings} total earnings (API default scope).` : 'STRIPCASH AGGREGATE REVENUE NOT YET CONNECTED.'}`,
   `- ${attribution ? `First-party attribution connected: ${summary.trafficControlPlane.firstPartyAttribution.clicks} clicks · ${summary.trafficControlPlane.firstPartyAttribution.postbacks} postbacks · ${summary.trafficControlPlane.firstPartyAttribution.matchedPostbacks} matched.` : 'First-party clicks are being emitted; StripCash postback joining is not yet connected.'}`,
