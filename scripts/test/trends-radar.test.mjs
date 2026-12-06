@@ -18,3 +18,18 @@ test('corrupt/future history fails closed, never resets first seen to make cover
 test('streamed oversized XML is canceled and preserves prior history',async()=>{const s=updateHistory(emptyState('US'),[row],new Date(now-3600000).toISOString());const r=await collectRss({geo:'US',state:s,now,fetchImpl:async()=>new Response('x'.repeat(2*1024*1024+1),{status:200})});assert.equal(r.status,'INVALID_RSS');assert.deepEqual(r.state.items,s.items);});
 test('StripCash and Stripchat webmaster intent uses approved affiliate referral page, never a viewer hub',()=>{for(const query of ['StripCash affiliate','Stripchat affiliate commission']){const s=updateHistory(emptyState('US'),[{...row,query}],new Date(now).toISOString());const r=rankCandidate(s.items[0],{...context,offers:[{id:'stripcash-affiliate-referral',status:'active'}],existingPaths:new Set(['/stripcash-affiliate-program','/stripchat']),now});assert.equal(r.decision,'UPDATE_EXISTING_HUB');assert.equal(r.offerId,'stripcash-affiliate-referral');assert.equal(r.targetUrl,'https://stripunion.com/stripcash-affiliate-program');assert.notEqual(r.targetUrl,'https://stripunion.com/stripchat/');}});
 test('an active viewer offer cannot substitute for an unverified webmaster landing',()=>{const s=updateHistory(emptyState('US'),[{...row,query:'BongaCams affiliate'}],new Date(now).toISOString());const r=rankCandidate(s.items[0],{...context,offers:[{id:'bongacams',status:'active'}],existingPaths:new Set(['/bongacams']),now});assert.equal(r.decision,'HOLD');assert.equal(r.reason,'NO_VERIFIED_WEBMASTER_TARGET');});
+
+test('stale archived RSS cannot propose timely content even with a recent provider timestamp',()=>{
+ const s=updateHistory(emptyState('US'),[row],new Date(now-91*60000).toISOString());
+ const report=reportFor(s,context,now);
+ assert.equal(report.candidateCount,1);assert.equal(report.eligibleCount,0);assert.equal(report.reviewCandidate,null);
+ assert.equal(report.sourceFreshness.status,'STALE');assert.equal(report.sourceFreshness.ageMinutes,91);
+ assert.equal(report.candidates[0].reason,'STALE_OFFICIAL_RSS_SNAPSHOT');
+ assert.equal(report.candidates[0].providerPublishedAt,row.providerPublishedAt);
+ assert.equal(reportFor(s,context,now-60000).sourceFreshness.status,'FRESH');
+});
+test('unavailable snapshot remains distinct from a fresh zero-candidate feed',()=>{
+ const absent=reportFor(emptyState('US'),context,now);assert.equal(absent.sourceFreshness.status,'UNAVAILABLE');assert.equal(absent.collectedAt,null);
+ const empty=reportFor(updateHistory(emptyState('US'),[],new Date(now).toISOString()),context,now);
+ assert.equal(empty.sourceFreshness.status,'FRESH');assert.equal(empty.candidateCount,0);
+});
