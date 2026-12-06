@@ -47,3 +47,14 @@ test('deployment-day timezone ambiguity and absent data are unknown rather than 
   assert.equal(diagnoseFunnel({ga4:{},attribution:{}}).ga4.sites.main.affiliateClicks,null);
   assert.equal(classifyJoinEvidence({memberId:'bad'},[{memberId:'also-bad',pagePath:'/private'}]).sourcePageAvailable,false);
 });
+test('ambiguous and out-of-window identities do not establish source-page attribution',()=>{
+ for(const [receivedAt,clicks] of [[clicked+1,[click,click]],[clicked-1,[click]],[clicked+31*86400000,[click]],[undefined,[click]]])
+  assert.equal(classifyJoinEvidence({memberId,receivedAt},clicks).sourcePageAvailable,false);
+});
+test('funnel diagnostics hold impossible counters instead of clamping them into an explanation',()=>{
+ const r=diagnoseFunnel({ga4:{},attribution:{totalPostbacks:17,matchedPostbacks:4,unmatchedPostbacks:13,
+  diagnostics:{observedPostbacks:2,joinStatus:{matched:2,click_not_found:3}}}});
+ assert.equal(r.attribution.newWindowUnmatched,null);
+ assert.equal(r.attribution.unmatchedOutsideDiagnosticCoverage,null);
+ assert.equal(r.attribution.counterScopeStatus,'COUNTER_SCOPE_UNKNOWN');
+});

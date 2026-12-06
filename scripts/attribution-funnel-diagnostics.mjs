@@ -1,6 +1,7 @@
 // Offline evidence only: no network, storage repair, provider callbacks or joins.
 import fs from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
+import { unmatchedEvidence } from '../ops/growth/lib/revenue-truth.mjs';
 import { normalizeMemberId } from '../services/live-models-worker/src/index.js';
 
 const DAY = 86_400_000;
@@ -55,7 +56,7 @@ export function classifyJoinEvidence(postback, clicks = [], options = {}) {
   }
   return { classification, currency,
     diagnosticCoverage: when == null || diagnosticsSince == null ? 'UNKNOWN' : when < diagnosticsSince ? 'BEFORE_DIAGNOSTIC_WINDOW' : 'IN_DIAGNOSTIC_WINDOW',
-    sourcePageAvailable: Boolean(memberId) && clicks.some(c => normalizeMemberId(c.memberId) === memberId && typeof c.pagePath === 'string' && c.pagePath.startsWith('/')),
+    sourcePageAvailable: classification === 'MATCHED_EVIDENCE' && clicks.some(c => normalizeMemberId(c.memberId) === memberId && typeof c.pagePath === 'string' && c.pagePath.startsWith('/')),
     transactionIdPresent: Boolean(postback.transactionId ?? postback.transaction_id ?? postback.txid ?? postback.id),
     // Deliberately excludes IDs, raw URL/query, user/device data and payload.
     historicalMutationAllowed: false };
@@ -85,8 +86,9 @@ export function diagnoseFunnel({ ga4, attribution, tagDeployedAt, ga4TimeZone })
     };
   }
   const diagnostics = attribution.diagnostics;
-  const newUnmatched = diagnostics?.joinStatus ? Object.entries(diagnostics.joinStatus)
-    .filter(([key]) => key !== 'matched').reduce((n, [,v]) => n + Number(v || 0), 0) : null;
+  const evidence = unmatchedEvidence(attribution);
+  const newUnmatched = evidence.status === 'COUNTER_SCOPE_UNKNOWN' || !diagnostics?.joinStatus ? null
+    : Object.values(evidence.verifiedCauseCounts).reduce((n,v)=>n+v,0);
   return {
     version: 1, readOnly: true,
     ga4: { collectedAt: ga4.collectedAt, startDate: ga4.startDate, endDate: ga4.endDate,
@@ -97,7 +99,8 @@ export function diagnoseFunnel({ ga4, attribution, tagDeployedAt, ga4TimeZone })
       totalClicks: attribution.totalClicks, totalPostbacks: attribution.totalPostbacks,
       matchedPostbacks: attribution.matchedPostbacks, unmatchedPostbacks: attribution.unmatchedPostbacks,
       diagnosticsSince: diagnostics?.since || null, newWindowUnmatched: newUnmatched,
-      unmatchedOutsideDiagnosticCoverage: newUnmatched == null ? null : Math.max(0, attribution.unmatchedPostbacks - newUnmatched),
+      unmatchedOutsideDiagnosticCoverage: newUnmatched == null ? null : evidence.unexplainedUnmatched,
+      counterScopeStatus: evidence.status,
       legacyUnmatchedCause: 'UNKNOWN_WITHOUT_EVENT_LEVEL_EVIDENCE',
       revenueByCurrency: attribution.revenueByCurrency || {},
       comparableToGa4Period: false, note: 'Cumulative first-party AVCams summary is not period-aligned GA4 affiliate_click data.' },

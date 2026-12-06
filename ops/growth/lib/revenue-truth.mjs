@@ -4,6 +4,7 @@ const count = value => Number.isSafeInteger(value) && value >= 0 ? value : null;
 const sum = values => values.length ? values.reduce((n,v)=>n+v,0) : null;
 const validDate = value => /^\d{4}-\d{2}-\d{2}$/.test(value || '') && Number.isFinite(Date.parse(value)) && new Date(value).toISOString().slice(0,10)===value;
 export const BUSINESS_CURRENCY = { currency:'USD', evidence:'OWNER_CONFIRMED_BUSINESS_SETTLEMENT', source:'https://github.com/heavenskybird/stripunion/issues/174#issuecomment-6880074915', assertedOn:'2026-11-14', changesHistoricalCurrency:false };
+export const OWNER_SETTLEMENT_ATTESTATION = Object.freeze({ status:'OWNER_ATTESTED_HISTORICAL_PAYOUT_RECEIVED', currency:'USD', assertedOn:'2026-12-06', source:'https://github.com/heavenskybird/stripunion/issues/197#issuecomment-7453035119', providerLedgerReconciled:false, historicalPostbacksReclassified:false, amountDisclosed:false });
 export function amountBuckets(input = {}) {
   const currencies = Object.entries(input).filter(([currency,value])=>/^[A-Z]{3,12}$/.test(currency) && numeric(value)!==null);
   return { reportedUsd: currencies.some(([c])=>c==='USD') ? currencies.find(([c])=>c==='USD')[1] : null,
@@ -17,7 +18,13 @@ export function unmatchedEvidence(attribution = {}) {
   const allowed=['missing_member_id','invalid_member_id','click_not_found'];
   const knownCauses=Object.fromEntries(allowed.filter(k=>count(diagnostic?.joinStatus?.[k])!==null).map(k=>[k,diagnostic.joinStatus[k]]));
   const knownTotal=Object.values(knownCauses).reduce((n,v)=>n+v,0);
-  const consistent=unmatched!==null && knownTotal<=unmatched && (count(diagnostic?.observedPostbacks)===null || diagnostic.observedPostbacks<=total);
+  const observed=count(diagnostic?.observedPostbacks), matched=count(attribution.matchedPostbacks);
+  const diagnosticCounts=Object.values(diagnostic?.joinStatus || {});
+  const diagnosticTotal=diagnosticCounts.every(v=>count(v)!==null) ? diagnosticCounts.reduce((n,v)=>n+v,0) : null;
+  const consistent=total!==null && unmatched!==null && matched!==null && matched+unmatched===total &&
+    knownTotal<=unmatched && (observed===null || observed<=total) &&
+    diagnosticTotal!==null && diagnosticTotal<=(observed ?? total) &&
+    (count(diagnostic?.joinStatus?.matched)===null || diagnostic.joinStatus.matched<=matched);
   return {totalPostbacks:total,totalUnmatched:unmatched,diagnosticSince:diagnostic?.since || null,diagnosticObservedPostbacks:count(diagnostic?.observedPostbacks),
     verifiedCauseCounts:knownCauses,unexplainedUnmatched:consistent ? unmatched-knownTotal : null,
     status:!consistent?'COUNTER_SCOPE_UNKNOWN':unmatched===knownTotal?'DIAGNOSTIC_CAUSES_ACCOUNTED_FOR':'HISTORICAL_CAUSES_UNPROVEN',
@@ -46,7 +53,7 @@ export function buildRevenueTruth({attribution=null,partner=null,financialStatem
     confirmedUsdCommission:null,qualifiedUniqueConversions:null,
     limitation:'Page keys are retained verbatim; no fuzzy alias/URL mapping or unique-buyer inference. Event types are not summed into unique conversions. Attribution does not establish provider-qualified or paid commission.'
   }));
-  return {version:1,businessCurrency:BUSINESS_CURRENCY,
+  return {version:1,businessCurrency:BUSINESS_CURRENCY,ownerSettlement:OWNER_SETTLEMENT_ATTESTATION,
     sources:{partner:{collectedAt:partner?.collectedAt || null,freshness:ageStatus(partner,now),scope:partner?.reportScope || 'UNKNOWN',period:null,periodStatus:'UNKNOWN_DEFAULT_SCOPE'},
       attribution:{collectedAt:attribution?.collectedAt || null,updatedAt:attribution?.updatedAt || null,freshness:ageStatus(attribution,now),scope:attribution?.reportScope || 'UNKNOWN',period:null,periodStatus:'CUMULATIVE_NOT_A_DATED_COHORT'}},
     confirmedUsd:{amount:statement?.netCommissionUsd ?? null,status:statement?'REVIEWED_SCOPED_PROVIDER_STATEMENT':'UNKNOWN_NO_SCOPED_STATEMENT',period:statement?{startDate:statement.startDate,endDate:statement.endDate}:null,
