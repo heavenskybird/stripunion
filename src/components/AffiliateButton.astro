@@ -8,14 +8,16 @@ const {
   source,
   label = 'Explore AVCams →',
   className = '',
-  destinationPath = AVCAMS.defaultPath
+  destinationPath = AVCAMS.defaultPath,
+  program = 'viewer'
 } = Astro.props;
 
 const tracking = buildAvcamsUrl({
   pagePath: Astro.url.pathname,
   placement: source,
   label,
-  destinationPath
+  destinationPath,
+  program
 });
 
 const normalizedPath = Astro.url.pathname.replace(/\/$/, '') || '/';

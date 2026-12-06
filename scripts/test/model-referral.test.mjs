@@ -1,33 +1,49 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import fs from 'node:fs/promises';
-import {modelLinks,allowedReferralUrl,traceReferral,urlEvidence}from'../model-referral-audit.mjs';
-const response=(status,location='',html='')=>({status,headers:new Headers(location?{location}:{}),text:async()=>html});
-test('model destination gets a distinct campaign without changing referral account/placement',async()=>{
-  const config=(await fs.readFile('src/config/site.js','utf8')).replace(/^const allowIndexing.*\n/,'const allowIndexing=false;\n');
-  const configUrl='data:text/javascript,'+encodeURIComponent(config);
-  const source=(await fs.readFile('src/lib/affiliate.js','utf8')).replace("'../config/site.js'",JSON.stringify(configUrl));
-  const {buildAvcamsUrl}=await import('data:text/javascript,'+encodeURIComponent(source));
-  const model=buildAvcamsUrl({pagePath:'/become-a-cam-model',placement:'become_model_hero',destinationPath:'/signup/model',label:'Review Signup'});
-  const url=new URL(model.url);assert.equal(model.campaignId,'su_model_referral');assert.equal(model.program,'model-referral');assert.equal(url.searchParams.get('p1'),'become-a-cam-model');assert.equal(url.searchParams.get('p2'),'become_model_hero');assert.equal(url.searchParams.get('path'),'/signup/model');assert(url.searchParams.get('userId'));assert(!url.searchParams.has('memberId'));
-  assert.equal(buildAvcamsUrl({pagePath:'/avcams',placement:'viewer'}).campaignId,'su_livecam_review');
+import { modelLinks, allowedReferralUrl, inspectReferralUrl, urlEvidence } from '../model-referral-audit.mjs';
+
+const expectedUserId = 'public-test';
+const official = 'https://stripchat.com/become-a-model?userId=public-test&sourceId=stripunion';
+
+test('model destination uses the documented main-site route and keeps referral identity', () => {
+  const url = allowedReferralUrl(official, expectedUserId);
+  assert.equal(url.hostname, 'stripchat.com');
+  assert.equal(url.pathname, '/become-a-model');
+  assert.equal(url.searchParams.get('userId'), expectedUserId);
+  assert.equal(url.searchParams.get('sourceId'), 'stripunion');
+  assert.equal(inspectReferralUrl(official, expectedUserId).state, 'OFFICIAL_MAIN_SITE_ROUTE');
+  assert.equal(urlEvidence(official, expectedUserId).expectedReferralIdPresent, true);
 });
-test('unapproved hosts, unsafe protocols and invented click identifiers are refused',()=>{
-  for(const url of ['https://avcams.online/api/click','https://evil.com/signup/model','http://avcams.online/signup/model','https://stripchat.com.evil.com/become-a-model','https://avcams.online/signup/model?memberId=fake','https://avcams.online/signup/model?p3=qa','https://u:p@stripchat.com/become-a-model'])assert.throws(()=>allowedReferralUrl(url));
+
+test('white-label and tracking-host destinations are rejected without following them', () => {
+  for (const url of [
+    'https://avcams.online/signup/model?userId=public-test&sourceId=stripunion',
+    'https://go.whitetrafsa.com/?targetDomain=avcams.online&path=/signup/model&userId=public-test&sourceId=stripunion',
+    'https://evil.com/become-a-model?userId=public-test&sourceId=stripunion'
+  ]) assert.equal(inspectReferralUrl(url, expectedUserId).state, 'MODEL_REFERRAL_MAIN_SITE_REQUIRED');
 });
-test('GET-only trace proves destination/parameter transport, never provider credit',async()=>{
-  let calls=0;
-  const result=await traceReferral('https://avcams.online/signup/model',{expectedUserId:'public-test',fetchImpl:async(url,options)=>{calls++;assert.equal(options.method,'GET');assert.equal(options.redirect,'manual');return calls===1?response(302,'https://stripchat.com/become-a-model?userId=public-test'):response(200,'','<title>Become a Model</title>');}});
-  assert.equal(calls,2);assert.equal(result.state,'OFFICIAL_MODEL_ROUTE_200');assert.equal(result.referralIdInFinalUrl,true);assert.equal(result.attributionCredit,'UNPROVEN');
-  assert(!JSON.stringify(result).includes('public-test'));
+
+test('unapproved hosts, unsafe protocols and synthetic click identifiers are refused', () => {
+  for (const url of [
+    'http://stripchat.com/become-a-model?userId=public-test&sourceId=stripunion',
+    'https://stripchat.com.evil.com/become-a-model?userId=public-test&sourceId=stripunion',
+    'https://u:p@stripchat.com/become-a-model?userId=public-test&sourceId=stripunion',
+    'https://stripchat.com/become-a-model?userId=public-test&sourceId=wrong',
+    'https://stripchat.com/become-a-model?userId=public-test&sourceId=stripunion&memberId=fake',
+    'https://stripchat.com/become-a-model?userId=public-test&sourceId=stripunion&p3=qa'
+  ]) assert.throws(() => allowedReferralUrl(url, expectedUserId));
 });
-test('loop, challenge and redirects off the verified route remain unaccepted',async()=>{
-  assert.equal((await traceReferral('https://avcams.online/signup/model',{fetchImpl:async()=>response(302,'https://avcams.online/signup/model')})).state,'REDIRECT_LOOP');
-  assert.equal((await traceReferral('https://avcams.online/signup/model',{fetchImpl:async()=>response(302,'https://evil.com/')})).state,'UNAPPROVED_REDIRECT_HELD');
-  assert.equal((await traceReferral('https://stripchat.com/become-a-model',{fetchImpl:async()=>response(200,'','<title>Just a moment...</title>')})).state,'PROVIDER_CHALLENGE');
-});
-test('HTML extraction excludes viewer links and keeps sponsorship/source identity',()=>{
-  const links=modelLinks('<a href="https://go.whitetrafsa.com/?path=/signup/model&amp;p2=hero" data-avcams-path="/signup/model" data-affiliate-source="hero" rel="sponsored">Model</a><a href="/girls" data-avcams-path="/girls">Viewer</a>');
-  assert.equal(links.length,1);assert.equal(links[0].source,'hero');assert.equal(new URL(links[0].href).searchParams.get('p2'),'hero');assert.equal(links[0].rel,'sponsored');
-  assert(!JSON.stringify(urlEvidence('https://avcams.online/signup/model?userId=public-id','public-id')).includes('public-id'));
+
+test('HTML extraction selects only model-referral CTAs and never follows their hrefs', () => {
+  const html = '<a href="' + official + '" data-avcams-path="/become-a-model" data-avcams-target-domain="stripchat.com" data-affiliate-mode="model-referral" data-affiliate-source="hero" rel="sponsored nofollow">Model</a>' +
+    '<a href="https://go.whitetrafsa.com/?path=/girls" data-avcams-path="/girls" data-affiliate-mode="avcams-tracked">Viewer</a>';
+  const links = modelLinks(html);
+  assert.equal(links.length, 1);
+  assert.equal(links[0].source, 'hero');
+  assert.equal(links[0].mode, 'model-referral');
+  assert.equal(links[0].targetDomain, 'stripchat.com');
+  assert.equal(links[0].path, '/become-a-model');
+  assert.equal(links[0].rel, 'sponsored nofollow');
+  assert.equal(inspectReferralUrl(links[0].href, expectedUserId).state, 'OFFICIAL_MAIN_SITE_ROUTE');
+  assert(!JSON.stringify(urlEvidence(official, expectedUserId)).includes(expectedUserId));
 });

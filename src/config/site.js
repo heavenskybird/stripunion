@@ -1,4 +1,4 @@
-const allowIndexing = import.meta.env.PUBLIC_ALLOW_INDEXING === 'true';
+const allowIndexing = import.meta.env?.PUBLIC_ALLOW_INDEXING === 'true';
 
 export const SITE = {
   name: 'StripUnion',

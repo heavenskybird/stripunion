@@ -1,74 +1,147 @@
 import fs from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { pathToFileURL } from 'node:url';
+import { STRIPCASH_SOURCE_ID, STRIPCASH_USER_ID } from '../src/config/site.js';
+
 const hash = text => createHash('sha256').update(text).digest('hex');
 const decode = text => text.replaceAll('&amp;', '&').replaceAll('&#38;', '&');
+
 export function modelLinks(html) {
-  return [...html.matchAll(/<a\b[^>]*>/gi)].map(m=>m[0]).filter(tag=>/data-avcams-path=["']\/signup\/model["']/.test(tag)).map(tag=>{
-    const read=name=>decode(tag.match(new RegExp(name+'=["\']([^"\']+)["\']'))?.[1] || '');
-    return { href:read('href'), source:read('data-affiliate-source'), mode:read('data-affiliate-mode'), rel:read('rel') };
-  });
+  return [...html.matchAll(/<a\b[^>]*>/gi)]
+    .map(match => match[0])
+    .filter(tag => /data-affiliate-mode=["']model-referral["']/.test(tag))
+    .map(tag => {
+      const read = name => {
+        const doubleQuoted = tag.match(new RegExp(name + '="([^"]+)"'));
+        const singleQuoted = tag.match(new RegExp(name + "='([^']+)'"));
+        return decode(doubleQuoted?.[1] || singleQuoted?.[1] || '');
+      };
+      return {
+        href: read('href'),
+        source: read('data-affiliate-source'),
+        mode: read('data-affiliate-mode'),
+        rel: read('rel'),
+        targetDomain: read('data-avcams-target-domain'),
+        path: read('data-avcams-path')
+      };
+    });
 }
-export function allowedReferralUrl(raw) {
-  const u=new URL(raw);
-  const allowed=['avcams.online','go.avcams.online','go.whitetrafsa.com','stripchat.com','www.stripchat.com'];
-  if(u.protocol!=='https:' || u.username || u.password || u.port || !allowed.includes(u.hostname))throw Error('REFERRAL_HOST_REFUSED');
-  if (/(?:^|\/)(?:api|go|postback|click)(?:\/|$)/i.test(u.pathname)) throw Error('CLICK_RECEIVER_PATH_REFUSED');
-  if(u.searchParams.has('memberId') || u.searchParams.has('p3'))throw Error('SYNTHETIC_CLICK_ID_REFUSED');
-  return u;
+
+export function allowedReferralUrl(raw, expectedUserId = STRIPCASH_USER_ID) {
+  const url = new URL(raw);
+  if (
+    url.protocol !== 'https:' ||
+    url.username ||
+    url.password ||
+    url.port ||
+    !['stripchat.com', 'www.stripchat.com'].includes(url.hostname) ||
+    url.pathname !== '/become-a-model'
+  ) throw new Error('MODEL_REFERRAL_MAIN_SITE_REQUIRED');
+  if (url.searchParams.get('userId') !== expectedUserId) throw new Error('MODEL_REFERRAL_ID_MISMATCH');
+  if (url.searchParams.get('sourceId') !== STRIPCASH_SOURCE_ID) throw new Error('MODEL_REFERRAL_SOURCE_ID_MISMATCH');
+  if (url.searchParams.has('memberId') || url.searchParams.has('p3')) throw new Error('SYNTHETIC_CLICK_ID_REFUSED');
+  return url;
 }
-export function urlEvidence(raw, expectedUserId) {
-  const u=allowedReferralUrl(raw);
-  return {host:u.hostname,path:u.pathname,queryKeys:[...u.searchParams.keys()].sort(),
-    expectedReferralIdPresent:expectedUserId ? u.searchParams.get('userId')===expectedUserId : null,
-    campaignId:u.searchParams.get('campaignId') || null,sourceId:u.searchParams.get('sourceId') || null,
-    p1:u.searchParams.get('p1') || null,p2:u.searchParams.get('p2') || null};
+
+export function urlEvidence(raw, expectedUserId = STRIPCASH_USER_ID) {
+  const url = new URL(raw);
+  return {
+    host: url.hostname,
+    path: url.pathname,
+    queryKeys: [...url.searchParams.keys()].sort(),
+    expectedReferralIdPresent: url.searchParams.get('userId') === expectedUserId,
+    sourceId: url.searchParams.get('sourceId') || null
+  };
 }
-export async function traceReferral(raw,{fetchImpl=fetch,expectedUserId,maxHops=6}={}) {
-  let current=allowedReferralUrl(raw),chain=[];
-  const seen=new Set();
-  for(let hop=0;hop<maxHops;hop++) {
-    if(seen.has(current.href))return {state:'REDIRECT_LOOP',chain,attributionCredit:'UNPROVEN'};
-    seen.add(current.href);
-    let response;
-    try {response=await fetchImpl(current.href,{method:'GET',redirect:'manual',signal:AbortSignal.timeout(15000),headers:{'user-agent':'StripUnion-Model-Referral-Audit/1.0'}});}
-    catch {return {state:'WEB_FETCH_LIMITATION',chain,attributionCredit:'UNPROVEN'};}
-    const entry={...urlEvidence(current.href,expectedUserId),status:response.status};chain.push(entry);
-    if([301,302,303,307,308].includes(response.status)) {
-      const location=response.headers.get('location');
-      if(!location)return {state:'REDIRECT_WITHOUT_LOCATION',chain,attributionCredit:'UNPROVEN'};
-      try {current=allowedReferralUrl(new URL(location,current).href);}catch{return {state:'UNAPPROVED_REDIRECT_HELD',chain,attributionCredit:'UNPROVEN'};}
-      continue;
-    }
-    const html=await response.text();
-    const challenge=response.headers.get('cf-mitigated')==='challenge' || /<title>\s*(?:Just a moment|Access denied|Attention Required)/i.test(html);
-    const official=current.hostname==='stripchat.com'||current.hostname==='www.stripchat.com';
-    const modelPath=/^\/(?:become-a-model|signup\/model)(?:\/|$)/.test(current.pathname);
-    return {state:challenge?'PROVIDER_CHALLENGE':response.status===200&&official&&modelPath?'OFFICIAL_MODEL_ROUTE_200':'DESTINATION_NOT_VERIFIED',chain,
-      htmlSha256:hash(html),officialModelPath:official&&modelPath,referralIdInFinalUrl:expectedUserId ? current.searchParams.get('userId')===expectedUserId : null,
-      attributionCredit:'UNPROVEN',note:'A GET path/parameter check does not prove signup, country eligibility, provider credit or earned revenue.'};
-  }
-  return {state:'HOP_LIMIT',chain,attributionCredit:'UNPROVEN'};
-}
-async function main() {
-  const output='artifacts/model-referral';await fs.mkdir(output,{recursive:true});
-  const report={checkedAt:new Date().toISOString(),sourceSha:process.env.GITHUB_SHA || 'LOCAL',requests:'GET_ONLY',signupSubmissions:0,clickReceiverRequests:0,externalMessages:0,
-    warning:'Reading an upstream tracking redirect can register a diagnostic partner click; no fabricated memberId, acquisition p3, signup, purchase or referral reward is sent.'};
-  const compiled=await fs.readFile('dist/become-a-cam-model/index.html','utf8');
-  const expected=modelLinks(compiled);report.compiled={modelCtas:expected.length,paidReferral:/Paid referral/.test(compiled),candidateMarker:compiled.includes('data-model-referral-version="2026-11-15"')};
+
+export function inspectReferralUrl(raw, expectedUserId = STRIPCASH_USER_ID) {
   try {
-    const response=await fetch('https://stripunion.com/become-a-cam-model/',{method:'GET',redirect:'follow',signal:AbortSignal.timeout(20000)});
-    const html=await response.text();const links=modelLinks(html);
-    report.production={http:response.status,modelCtas:links.length,htmlSha256:hash(html),candidateDeployed:html.includes('data-model-referral-version="2026-11-15"'),paidReferral:/Paid referral/.test(html),
-      links:links.map(l=>({...urlEvidence(l.href),source:l.source,mode:l.mode,sponsored:l.rel.includes('sponsored')}))};
-    const live=links.find(l=>l.source==='become_model_hero');
-    if(live)report.liveTrackedRoute=await traceReferral(live.href,{expectedUserId:new URL(live.href).searchParams.get('userId')});
-  }catch{report.production={state:'WEB_FETCH_LIMITATION'};}
-  report.whiteLabelModelRoute=await traceReferral('https://avcams.online/signup/model');
-  report.countryEligibility='UNKNOWN_REQUIRES_CURRENT_ACCOUNT_REFERRAL_TERMS';
-  report.partnerCredit='UNPROVEN_NO_SIGNUP_OR_REWARD_TEST';
-  await fs.writeFile(output+'/report.json',JSON.stringify(report,null,2)+'\n');
-  console.log('MODEL_REFERRAL_READ_ONLY '+JSON.stringify(report));
-  if(report.compiled.modelCtas!==3 || !report.compiled.paidReferral || !report.compiled.candidateMarker)throw Error('COMPILED_MODEL_CTA_CONTRACT_FAILED');
+    const url = allowedReferralUrl(raw, expectedUserId);
+    return { state: 'OFFICIAL_MAIN_SITE_ROUTE', ...urlEvidence(url.href, expectedUserId) };
+  } catch (error) {
+    let url = null;
+    try { url = new URL(raw); } catch {}
+    return {
+      state: error.message || 'UNVERIFIED_DESTINATION',
+      host: url?.hostname || null,
+      path: url?.pathname || null,
+      queryKeys: url ? [...url.searchParams.keys()].sort() : []
+    };
+  }
 }
-if(process.argv[1] && import.meta.url===pathToFileURL(process.argv[1]).href)await main();
+
+async function main() {
+  const output = 'artifacts/model-referral';
+  await fs.mkdir(output, { recursive: true });
+  const expectedUserId = process.env.STRIPCASH_USER_ID || STRIPCASH_USER_ID;
+  const report = {
+    checkedAt: new Date().toISOString(),
+    sourceSha: process.env.GITHUB_SHA || 'LOCAL',
+    requests: 'STRIPUNION_PAGE_HTML_GET_ONLY',
+    affiliateRedirectsFollowed: 0,
+    externalAffiliateRequests: 0,
+    memberIdsGenerated: 0,
+    signupSubmissions: 0,
+    clickReceiverRequests: 0,
+    warning: 'This audit inspects link HTML only. It never follows an affiliate URL, appends a click ID, submits a signup, or tests provider credit.'
+  };
+
+  const compiled = await fs.readFile('dist/become-a-cam-model/index.html', 'utf8');
+  const compiledLinks = modelLinks(compiled);
+  report.compiled = {
+    modelCtas: compiledLinks.length,
+    paidReferral: /Paid referral/.test(compiled),
+    candidateMarker: compiled.includes('data-model-referral-version="2026-11-29"'),
+    links: compiledLinks.map(link => ({
+      ...inspectReferralUrl(link.href, expectedUserId),
+      source: link.source,
+      sponsored: link.rel.includes('sponsored'),
+      dataTargetDomain: link.targetDomain,
+      dataPath: link.path
+    }))
+  };
+
+  try {
+    const response = await fetch('https://stripunion.com/become-a-cam-model/', {
+      method: 'GET',
+      redirect: 'follow',
+      signal: AbortSignal.timeout(20000)
+    });
+    const html = await response.text();
+    const links = modelLinks(html);
+    const linkEvidence = links.map(link => ({
+      ...inspectReferralUrl(link.href, expectedUserId),
+      source: link.source,
+      sponsored: link.rel.includes('sponsored'),
+      dataTargetDomain: link.targetDomain,
+      dataPath: link.path
+    }));
+    report.production = {
+      http: response.status,
+      modelCtas: links.length,
+      htmlSha256: hash(html),
+      candidateDeployed: html.includes('data-model-referral-version="2026-11-29"'),
+      paidReferral: /Paid referral/.test(html),
+      links: linkEvidence,
+      modelReferralRoute: linkEvidence.length === 3 && linkEvidence.every(link => link.state === 'OFFICIAL_MAIN_SITE_ROUTE')
+        ? 'OFFICIAL_MAIN_SITE_ROUTE'
+        : 'NEEDS_DEPLOYMENT_OR_FIX'
+    };
+  } catch {
+    report.production = { state: 'WEB_FETCH_LIMITATION' };
+  }
+
+  report.studioReferral = 'NO_REFERRAL_PROGRAM_DO_NOT_PROMOTE';
+  report.partnerCredit = 'UNPROVEN_REQUIRES_PROVIDER_REPORT';
+  await fs.writeFile(output + '/report.json', JSON.stringify(report, null, 2) + '\n');
+  console.log('MODEL_REFERRAL_READ_ONLY ' + JSON.stringify(report));
+
+  if (
+    report.compiled.modelCtas !== 3 ||
+    !report.compiled.paidReferral ||
+    !report.compiled.candidateMarker ||
+    !report.compiled.links.every(link => link.state === 'OFFICIAL_MAIN_SITE_ROUTE')
+  ) throw new Error('COMPILED_MODEL_CTA_CONTRACT_FAILED');
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) await main();

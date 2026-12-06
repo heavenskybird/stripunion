@@ -1,5 +1,5 @@
 ---
-import AffiliateButton from './AffiliateButton.astro';
+import PaidAffiliateButton from './PaidAffiliateButton.astro';
 import {
   STRIPCASH_SOURCE_ID,
   STRIPCASH_TRACKING_URL,
@@ -44,7 +44,7 @@ const endpoint =
 
   <div class="live-models-fallback" data-live-fallback hidden>
     <p>Live previews are temporarily unavailable. You can still browse the current rooms directly on AVCams.</p>
-    <AffiliateButton source={`${source}_fallback`} label="Browse AVCams →" />
+    <PaidAffiliateButton source={`${source}_fallback`} label="Browse AVCams →" />
   </div>
 </section>
 
@@ -115,7 +115,7 @@ const endpoint =
       imageLink.dataset.stripcashP2 = `model_${model.id}`;
       imageLink.dataset.avcamsTargetDomain = root.dataset.targetDomain || 'avcams.online';
       imageLink.dataset.avcamsPath = `/search/magic-search/${model.username}`;
-      imageLink.setAttribute('aria-label', `Open ${model.username} on AVCams`);
+      imageLink.setAttribute('aria-label', `Open ${model.username} on AVCams (paid affiliate link)`);
 
       const image = document.createElement('img');
       image.src = model.snapshotUrl;
@@ -165,7 +165,11 @@ const endpoint =
       cta.dataset.avcamsPath = `/search/magic-search/${model.username}`;
       cta.textContent = 'View live on AVCams →';
 
-      body.append(titleRow, meta, cta);
+      const disclosure = document.createElement('small');
+      disclosure.className = 'paid-link-label live-model-paid-label';
+      disclosure.textContent = 'Paid link';
+
+      body.append(titleRow, meta, cta, disclosure);
       card.append(imageLink, body);
       return card;
     };

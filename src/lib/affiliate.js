@@ -9,23 +9,34 @@ export function buildAvcamsUrl({
   pagePath,
   placement,
   label,
-  destinationPath = AVCAMS.defaultPath
+  destinationPath = AVCAMS.defaultPath,
+  program = 'viewer'
 }) {
-  const url = new URL(STRIPCASH_TRACKING_URL);
   const pageKey = pagePathToKey(pagePath);
   const creativeId = sanitizeTrackingValue(label || 'explore_avcams');
-  const normalizedDestinationPath = normalizeAvcamsPath(destinationPath);
-  const isModelReferral = normalizedDestinationPath === '/signup/model';
+  const requestedDestinationPath = normalizeAvcamsPath(destinationPath);
+  // StripCash's 2026-09-10 white-label guidance requires model registration
+  // to use the main Stripchat site, not the white-label /signup/model route.
+  // Keep the legacy path mapped safely so older callers cannot regress.
+  const isModelReferral = program === 'model-referral' || requestedDestinationPath === '/signup/model';
   const campaignId = isModelReferral ? 'su_model_referral' : classifyCampaign(pageKey);
+  const targetDomain = isModelReferral ? 'stripchat.com' : AVCAMS.domain;
+  const finalDestinationPath = isModelReferral ? '/become-a-model' : requestedDestinationPath;
+  const url = isModelReferral
+    ? new URL('https://stripchat.com/become-a-model')
+    : new URL(STRIPCASH_TRACKING_URL);
 
   url.searchParams.set('userId', STRIPCASH_USER_ID);
-  url.searchParams.set('campaignId', campaignId);
-  url.searchParams.set('creativeId', creativeId);
   url.searchParams.set('sourceId', STRIPCASH_SOURCE_ID);
-  url.searchParams.set('p1', pageKey);
-  url.searchParams.set('p2', sanitizeTrackingValue(placement || 'unknown'));
-  url.searchParams.set('targetDomain', AVCAMS.domain);
-  url.searchParams.set('path', normalizedDestinationPath);
+
+  if (!isModelReferral) {
+    url.searchParams.set('campaignId', campaignId);
+    url.searchParams.set('creativeId', creativeId);
+    url.searchParams.set('p1', pageKey);
+    url.searchParams.set('p2', sanitizeTrackingValue(placement || 'unknown'));
+    url.searchParams.set('targetDomain', targetDomain);
+    url.searchParams.set('path', finalDestinationPath);
+  }
 
   // memberId and p3 are attached in the browser at click time:
   // - memberId is our click identifier for StripCash postback reconciliation.
@@ -37,8 +48,8 @@ export function buildAvcamsUrl({
     creativeId,
     pageKey,
     placement: sanitizeTrackingValue(placement || 'unknown'),
-    targetDomain: AVCAMS.domain,
-    destinationPath: normalizedDestinationPath
+    targetDomain,
+    destinationPath: finalDestinationPath
   };
 }
 
