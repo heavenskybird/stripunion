@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { buildGroupedStatisticsQuery, fetchGroupedStatistics } from '../src/collectors/stripcash-grouped-private.mjs';
+import { buildGroupedStatisticsQuery, fetchGroupedStatistics, writePrivateGroupedSnapshot } from '../src/collectors/stripcash-grouped-private.mjs';
 
 const window = { from: '2026-09-07', to: '2026-12-06' };
 test('matches the UI external query exactly, with no identity or secret in URL', () => {
@@ -14,7 +14,7 @@ test('rejects missing, invalid, reversed and oversized date ranges', () => {
   }
 });
 test('public CI is refused before any request', async () => {
-  for (const env of [{GITHUB_ACTIONS:'true'}, {CI:'true'}]) {
+  for (const env of [{GITHUB_ACTIONS:'true'}, {GITHUB_ACTIONS:'1'}, {CI:'true'}]) {
     await assert.rejects(() => fetchGroupedStatistics({...window, token:'synthetic', env,
       fetchImpl: () => assert.fail('network called')}), /PRIVATE_EXECUTION_ONLY/);
   }
@@ -36,4 +36,22 @@ test('transport and provider failures do not leak provider text', async () => {
   await assert.rejects(() => fetchGroupedStatistics({...window, token:'synthetic', env:{}, fetchImpl: async () => {throw Error('private provider URL');}}), /^Error: STRIPCASH_GROUPED_TRANSPORT_FAILURE$/);
   await assert.rejects(() => fetchGroupedStatistics({...window, token:'synthetic', env:{}, fetchImpl: async () => new Response('private body',{status:401})}), /^Error: STRIPCASH_GROUPED_HTTP_401$/);
   await assert.rejects(() => fetchGroupedStatistics({...window, token:'synthetic', env:{}, fetchImpl: async () => new Response('private invalid JSON')}), /INVALID_JSON/);
+});
+
+test('grouped response remains one unreviewed response, never a complete dated monetary report',async()=>{
+ const r=await fetchGroupedStatistics({...window,token:'synthetic',env:{},fetchImpl:async()=>new Response(JSON.stringify({next:'private-next',statistics:{data:[]}}))});
+ assert.equal(r.responseReview.pagination,'UNKNOWN_SINGLE_RESPONSE');assert.equal(r.responseReview.completeness,'NOT_ESTABLISHED');assert.equal(r.responseReview.currency,'UNKNOWN_PROVIDER_SEMANTICS');assert.equal(r.reportingPeriod,null);
+});
+test('oversized response fails with a fixed error without exposing response bytes',async()=>{
+ await assert.rejects(()=>fetchGroupedStatistics({...window,token:'synthetic',env:{},fetchImpl:async()=>new Response('x'.repeat(16*1024*1024+1))}),/^Error: STRIPCASH_GROUPED_RESPONSE_TOO_LARGE$/);
+});
+test('private grouped writer enforces filesystem permissions and refuses repository roots',async()=>{
+ const fs=await import('node:fs/promises');const path=await import('node:path');
+ const root=await fs.mkdtemp('/tmp/grouped-private-test-');
+ try {
+  const output=await writePrivateGroupedSnapshot({synthetic:true},root);
+  assert.equal((await fs.stat(output)).mode&0o777,0o600);assert.equal((await fs.stat(path.dirname(output))).mode&0o777,0o700);
+  assert.deepEqual(JSON.parse(await fs.readFile(output,'utf8')),{synthetic:true});
+  await assert.rejects(()=>writePrivateGroupedSnapshot({},new URL('../../../',import.meta.url).pathname),/LOCATION_REFUSED/);
+ } finally {await fs.rm(root,{recursive:true,force:true});}
 });
