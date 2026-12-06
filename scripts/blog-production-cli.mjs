@@ -26,7 +26,7 @@ export async function currentBlogInventory({ env = process.env, fetchImpl = fetc
   }
   if (!env.WP_USERNAME || !env.WP_APP_PASSWORD) throw new Error('BLOG_FRESH_PRIVATE_INVENTORY_CREDENTIALS_REQUIRED');
   for (let page = 1; page <= 50; page++) {
-    const url = `https://blog.stripunion.com/wp-json/wp/v2/posts?context=edit&status=any&per_page=100&page=${page}&_fields=id,slug,title,status`;
+    const url = `https://blog.stripunion.com/wp-json/wp/v2/posts?context=edit&status=any&per_page=100&page=${page}&_fields=id,slug,title,status,date_gmt,modified_gmt`;
     const response = await fetchImpl(url, { redirect: 'error', signal: AbortSignal.timeout(20000), headers: {
       authorization: 'Basic ' + Buffer.from(env.WP_USERNAME + ':' + env.WP_APP_PASSWORD.replace(/\s+/g, '')).toString('base64') } });
     if (!response.ok) throw new Error('BLOG_INVENTORY_API_REFUSED_HTTP' + response.status);
@@ -35,7 +35,7 @@ export async function currentBlogInventory({ env = process.env, fetchImpl = fetc
     const posts = await response.json();
     if (!Array.isArray(posts)) throw new Error('BLOG_INVENTORY_INVALID');
     rows.push(...posts.map(post => ({ slug: post.slug, title: post.title?.raw || post.title?.rendered,
-      destination: 'blog', status: post.status, postId: post.id })));
+      destination: 'blog', status: post.status, postId: post.id, publishedAt: post.date_gmt ? post.date_gmt + 'Z' : null })));
     if (page === pages) return { rows, complete: true, checkedAt: new Date().toISOString() };
   }
   throw new Error('BLOG_INVENTORY_INCOMPLETE');

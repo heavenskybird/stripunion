@@ -1,4 +1,6 @@
-# WordPress editorial queue
+# Historical WordPress editorial queue
+
+The automatic queue consumer is retired. Do not add files here to restore cadence or replay these historical publications. Use the reviewed `blog-editorial-preview.yml` chain documented in `docs/FIRST-PARTY-EDITORIAL-PUBLISHING.md`; start with read-only `inspect`, then prepare a distinct artifact for exact review.
 
 Store GitHub-controlled WordPress publication payloads here. These files are source records for the direct WordPress REST publisher and do not use WPWriter generation credits.
 
