@@ -284,6 +284,10 @@ try {
 
 await fs.writeFile(path.join(outputDir, 'visual-report.json'), JSON.stringify(report, null, 2) + '\n', 'utf8');
 
+// Keep warning details inspectable even when the screenshot archive is too
+// large for an incident-review client to download. Preserve their severity.
+for (const warning of report.warnings) console.warn('VISUAL_QA_WARNING ' + JSON.stringify(warning));
+
 if (report.failures.length) {
   console.error(`VISUAL_QA_FAIL failures=${report.failures.length}`);
   for (const failure of report.failures.slice(0, 50)) console.error(JSON.stringify(failure));
