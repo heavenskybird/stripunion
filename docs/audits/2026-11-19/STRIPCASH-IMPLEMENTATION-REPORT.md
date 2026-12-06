@@ -198,3 +198,43 @@ destinations, R1 controls, social sends or WordPress publication changed. Provid
 specific freshness/removal obligations still need current authenticated official
 documentation. After reviewed deployment, run the existing Worker smoke and
 verify real no-store/freshness/CORS/failure behavior before production acceptance.
+
+## December 6 controlled release review
+
+Reconciled the existing PR with the current main recovery work, preserving all
+independent Blog, Trends and reporting changes. No live-inventory policy change:
+browser polling60 seconds, Worker minimum60 seconds, maximum validity90 seconds.
+
+The previously reported one `UNATTRIBUTED_SCROLL_GEOMETRY` warning was not
+reproduced in a fresh42-case responsive run on the reconciled source:42 full-page
+screenshots,0 failures and0 warnings. No CSS was changed to hide or reclassify it.
+The historical warning remains historical evidence; current exact-head hosted
+visual results are required before release, not a claim that the old warning was
+harmless. Synthetic browser fixtures and geometry probes never prove production.
+
+Official-source review on December6:
+- https://help.stripcash.com/hc/en-us/articles/30295774375196-How-do-I-get-complete-model-data-server-side
+  confirms the extended online-model catalog and the need to honor privacy
+  restrictions. Restrictions remain fail-closed in this implementation.
+- https://t.me/s/stripcashnews now states legacy HLS is off and model playback
+  requires Stripcash Player. StripUnion only displays direct preview images;
+  there is no HLS consumer/player to migrate in this change.
+- The linked authenticated API and Player documentation again returned no readable
+  content. No partner approval for the60/90 timing policy or deleted-model API
+  schema is inferred. Owner/account-specific obligations remain unverified.
+
+Deployment remains the existing gated Cloudflare workflow; no infrastructure,
+credentials, DNS, social configuration or runtime receipt is changed. Current
+`LIVE_MODELS_WORKER_DEPLOY_ENABLED` cannot be read by this integration (403), so
+readiness of live credentials/flag is established only by the controlled existing
+release path, not from a historical green deploy.
+
+Rollback: record the actually active pre-release Worker version before deploying.
+Cloudflare's existing `wrangler rollback`/Deployments rollback can restore a
+retained version; connected storage is not reverted. This PR changes no bindings,
+Durable Object class migrations or attribution schema. Verify that the selected
+version is still retained and bindings compatible; do not substitute the historical
+November12 version ID as a current rollback target. Revert frontend source through
+a focused PR and normal site deployment if needed; preserve R1/ledgers and avoid
+receipt resets. Official reference:
+https://developers.cloudflare.com/workers/versions-and-deployments/rollbacks/ .
