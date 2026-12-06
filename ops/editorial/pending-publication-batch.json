@@ -1,37 +1,37 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T10:39:35.287Z",
+  "generatedAt": "2026-12-06T12:50:10.212Z",
   "targetCount": 5,
   "count": 5,
   "carryoverCount": 0,
   "generatedCount": 5,
   "artifactFiles": [
-    "ops/editorial/content-artifacts/premium-video-search-query-privacy-review.json",
-    "ops/editorial/content-artifacts/creator-platform-member-search-findability-audit.json",
-    "ops/editorial/content-artifacts/webmaster-affiliate-link-context-disclosure-fit.json",
-    "ops/editorial/content-artifacts/dating-platform-profile-activity-visibility-tradeoff.json",
-    "ops/editorial/content-artifacts/adult-platform-payment-dispute-preparation-plan.json"
+    "ops/editorial/content-artifacts/vr-adult-platform-signin-method-choice.json",
+    "ops/editorial/content-artifacts/adult-anime-search-sort-date-ambiguity.json",
+    "ops/editorial/content-artifacts/free-video-search-sort-state-verification.json",
+    "ops/editorial/content-artifacts/adult-game-platform-support-route-continuity.json",
+    "ops/editorial/content-artifacts/adult-shop-remedy-options-policy-comparison.json"
   ],
   "guideFiles": [
-    "src/data/guides/premium-video-search-query-privacy-review.js",
-    "src/data/guides/creator-platform-member-search-findability-audit.js",
-    "src/data/guides/webmaster-affiliate-link-context-disclosure-fit.js",
-    "src/data/guides/dating-platform-profile-activity-visibility-tradeoff.js",
-    "src/data/guides/adult-platform-payment-dispute-preparation-plan.js"
+    "src/data/guides/vr-adult-platform-signin-method-choice.js",
+    "src/data/guides/adult-anime-search-sort-date-ambiguity.js",
+    "src/data/guides/free-video-search-sort-state-verification.js",
+    "src/data/guides/adult-game-platform-support-route-continuity.js",
+    "src/data/guides/adult-shop-remedy-options-policy-comparison.js"
   ],
   "categories": [
-    "premium-videos",
-    "creator-platforms",
-    "webmaster-affiliate",
-    "dating-hookups",
-    "privacy-safety-payment"
+    "vr-ar",
+    "hentai-anime",
+    "free-videos",
+    "adult-games",
+    "adult-shops"
   ],
   "backlogIds": [
-    "premium-video-search-query-privacy-review",
-    "creator-platform-member-search-findability-audit",
-    "webmaster-affiliate-link-context-disclosure-fit",
-    "dating-platform-profile-activity-visibility-tradeoff",
-    "adult-platform-payment-dispute-preparation-plan"
+    "vr-adult-platform-signin-method-choice",
+    "adult-anime-search-sort-date-ambiguity",
+    "free-video-search-sort-state-verification",
+    "adult-game-platform-support-route-continuity",
+    "adult-shop-remedy-options-policy-comparison"
   ],
   "skippedCarryover": [],
   "growthIntelligence": {
@@ -43,6 +43,5 @@
     "ctaSignalCount": 0,
     "behaviorSignalCount": 0
   },
-  "r1CycleId": "47639469719",
-  "phase": "closed"
+  "r1CycleId": "47651339367"
 }
