@@ -39,7 +39,7 @@ export async function observeRedirect(url, method, { fetchImpl = fetch } = {}) {
 
 // Manual bounded chains expose Hostinger HTTPS hops without weakening acceptance.
 export async function observeRedirectChain(url, method, { fetchImpl = fetch, maxHops = 5 } = {}) {
-  const expected = new URL(url); expected.protocol = 'https:'; expected.hostname = 'stripunion.com';
+  const expected = new URL(url); expected.protocol = 'https:'; if (expected.hostname === 'www.stripunion.com') expected.hostname = 'stripunion.com';
   const chain = []; const seen = new Set(); let current = url; let failure = null;
   for (let i = 0; i <= maxHops; i++) {
     if (seen.has(current)) { failure = 'REDIRECT_LOOP'; break; } seen.add(current);
@@ -58,6 +58,7 @@ export async function observeRedirectChain(url, method, { fetchImpl = fetch, max
   }
   const redirects = chain.filter(row => [301, 302, 303, 307, 308].includes(row.status));
   const final = chain.at(-1);
-  return { url, method, expectedLocation: expected.href, chain, failure, redirectCount: redirects.length, direct301: chain[0]?.status === 301 && new URL(chain[0]?.location || url, url).href === expected.href,
+  let direct301 = false; try { direct301 = chain[0]?.status === 301 && new URL(chain[0]?.location || url, url).href === expected.href; } catch {}
+  return { url, method, expectedLocation: expected.href, chain, failure, redirectCount: redirects.length, direct301,
     convergedToExpectedUrl: failure ? null : final?.url === expected.href, allRedirectsPermanent: redirects.every(row => row.status === 301), finalStatus: final?.status ?? null };
 }

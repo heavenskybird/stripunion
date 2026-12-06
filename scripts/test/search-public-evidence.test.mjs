@@ -49,3 +49,11 @@ test('chain observation stops on loops and foreign hosts without following them'
   const result = await observeRedirectChain('https://www.stripunion.com/', 'GET', { fetchImpl: async () => { calls++; return new Response(null, { status: 301, headers: { location: 'https://foreign.example/' } }); } });
   assert.equal(result.failure, 'OUT_OF_SCOPE_REDIRECT'); assert.equal(result.convergedToExpectedUrl, null); assert.equal(calls, 1);
 });
+
+test('Blog control preserves its own host and malformed redirects remain bounded evidence', async () => {
+  const { observeRedirectChain } = await import('../lib/search-public-evidence.mjs');
+  const blog = await observeRedirectChain('https://blog.stripunion.com/?x=1', 'HEAD', { fetchImpl: async () => new Response(null) });
+  assert.equal(blog.convergedToExpectedUrl, true); assert.equal(blog.expectedLocation, 'https://blog.stripunion.com/?x=1');
+  const bad = await observeRedirectChain('https://www.stripunion.com/', 'HEAD', { fetchImpl: async () => new Response(null, { status: 301, headers: { location: 'http://[' } }) });
+  assert.equal(bad.direct301, false); assert.equal(bad.convergedToExpectedUrl, null);
+});
