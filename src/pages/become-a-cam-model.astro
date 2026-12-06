@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import AffiliateButton from '../components/AffiliateButton.astro';
+import { AFFILIATE_REL, BONGACASH_MODEL_REFERRAL_URL } from '../config/site.js';
 
 const title = 'Become a Cam Model: Official Stripchat Registration via AVCams';
 const description = 'An independent 18+ guide to the AVCams referral route to official Stripchat model registration, platform verification, privacy and variable earnings.';
@@ -124,6 +125,18 @@ const growthFactors = [
         <span class="kicker">Protect your downside</span>
         <h2>Keep creator privacy and account safety part of the plan</h2>
         <p>Use only the official registration route for identity documents, avoid exposing private contact information to viewers, review the current creator rules, and treat any third party promising guaranteed income with caution.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-soft">
+    <div class="shell narrow">
+      <div class="take-box">
+        <span class="kicker">A separate creator-platform option</span>
+        <h2>Prefer to review BongaCams instead?</h2>
+        <p>This is a separate platform and onboarding route, not a Stripchat or AVCams registration. If BongaCams is a better fit, review its current model requirements, age and identity checks, and country eligibility before applying.</p>
+        <p><a class="button button-secondary" href={BONGACASH_MODEL_REFERRAL_URL} target="_blank" rel={AFFILIATE_REL} data-affiliate-partner="bongacams" data-affiliate-source="become_model_bongacams" data-affiliate-mode="model-referral">Review BongaCams Model Registration →</a> <small>Paid link</small></p>
+        <p><small>Paid referral disclosure: StripUnion may receive a one-time referral bonus only if a new eligible adult model meets BongaCash's country-specific earnings threshold. Public terms list up to $100 per qualifying model; the bonus is paid to StripUnion, not to the model. Previously registered models may not qualify. Eligibility and earnings are not guaranteed. Studio recruitment is not promoted.</small></p>
       </div>
     </div>
   </section>
