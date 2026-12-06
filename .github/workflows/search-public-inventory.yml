@@ -1,0 +1,36 @@
+name: Public search inventory evidence
+on:
+  workflow_dispatch:
+  push:
+    branches: [codex/december-site-integrity-20261206]
+  pull_request:
+    paths:
+      - scripts/search-public-audit.mjs
+      - scripts/lib/search-public-evidence.mjs
+      - scripts/test/search-public-evidence.test.mjs
+      - .github/workflows/search-public-inventory.yml
+permissions:
+  contents: read
+concurrency:
+  group: public-search-inventory-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  observe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node --test scripts/test/search-public-evidence.test.mjs
+      - name: Observe public sitemap and host redirects without provider credentials
+        run: node scripts/search-public-audit.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: public-search-inventory-${{ github.run_id }}
+          path: artifacts/search-growth/public-health.json
+          retention-days: 14
