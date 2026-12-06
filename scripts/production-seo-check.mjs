@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 
 const requiredFiles = [
+  'dist/.htaccess',
   'dist/index.html',
   'dist/robots.txt',
   'dist/sitemap.xml',
@@ -24,7 +25,11 @@ if (!failed) {
   const robots = fs.readFileSync('dist/robots.txt', 'utf8');
   const sitemap = fs.readFileSync('dist/sitemap.xml', 'utf8');
 
+  const redirectSource = fs.readFileSync('public/.htaccess');
+  const redirectArtifact = fs.readFileSync('dist/.htaccess');
+
   const checks = [
+    ['Hostinger redirect file is copied byte-for-byte', redirectArtifact.equals(redirectSource)],
     ['homepage is indexable', home.includes('name="robots" content="index,follow"')],
     ['homepage canonical uses production domain', home.includes('rel="canonical" href="https://stripunion.com/"')],
     ['homepage has no staging URL', !/https:\/\/[^"'<>\s]*hostingersite\.com/i.test(home)],

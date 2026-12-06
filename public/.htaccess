@@ -1,0 +1,6 @@
+# Hostinger static hosting: redirect only the exact www alias.
+RewriteEngine On
+RewriteCond %{HTTP_HOST} ^www\.stripunion\.com(?::\d+)?$ [NC]
+# Capture the original encoded path; REQUEST_URI may have been decoded.
+RewriteCond %{THE_REQUEST} "^[^[:space:]]+[[:space:]]+(/[^?[:space:]]*)"
+RewriteRule ^ https://stripunion.com%1 [R=301,L,NE]
