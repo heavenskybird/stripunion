@@ -169,6 +169,8 @@ const mirrorCheck = mirrorComparison(repoState, dbState);
 
 const result = {
   checkedAt: new Date().toISOString(),
+  authorityPromotionAllowed: false,
+  mirrorConsistency: 'REPEATED_IDENTITY_SCAN_NOT_TRANSACTIONAL',
   currentMode: mode.mode || 'shadow',
   source,
   requiredCycles,
@@ -180,27 +182,8 @@ const result = {
 
 console.log('CONTROL_PLANE_READINESS ' + JSON.stringify(result));
 
-if (result.ready && mode.mode !== 'authoritative' && process.env.AUTO_PROMOTE === 'true') {
-  const next = {
-    ...mode,
-    mode: 'authoritative',
-    promoted_at: result.checkedAt,
-    promotion_evidence: {
-      source,
-      requiredCycles,
-      firstStartedAt: cycleCheck.firstStartedAt,
-      lastStartedAt: cycleCheck.lastStartedAt,
-      mirrorCounts: Object.fromEntries(
-        Object.entries(mirrorCheck.result).map(([key, value]) => [
-          key,
-          { repository: value.repositoryCount, database: value.databaseCount }
-        ])
-      )
-    }
-  };
-  await fs.writeFile(modePath, JSON.stringify(next, null, 2) + '\n');
-  console.log('CONTROL_PLANE_PROMOTED authoritative');
-}
+// Diagnostic evidence cannot authorize a mode change, even if a caller sets AUTO_PROMOTE.
+if(process.env.AUTO_PROMOTE==='true')console.log('CONTROL_PLANE_PROMOTION_BLOCKED diagnostic-only');
 
 if (process.argv.includes('--require-ready') && !result.ready) {
   process.exitCode = 2;

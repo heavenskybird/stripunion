@@ -20,11 +20,11 @@ function fixture(total, cap=1000) {
 }
 test('reads 2885 identities across bounded pages',async()=>{
   const f=fixture(2885); const rows=await selectAllIdentities(config,'content_jobs','job_id',f);
-  assert.equal(rows.length,2885); assert.deepEqual(f.calls,[0,500,1000,1500,2000,2500]);
+  assert.equal(rows.length,2885); assert.deepEqual(f.calls,[0,500,1000,1500,2000,2500,0,500,1000,1500,2000,2500]);
 });
 test('honors a smaller server cap rather than assuming short page means end',async()=>{
   const f=fixture(1100,300); assert.equal((await selectAllIdentities(config,'content_jobs','job_id',f)).length,1100);
-  assert.deepEqual(f.calls,[0,300,600,900]);
+  assert.deepEqual(f.calls,[0,300,600,900,0,300,600,900]);
 });
 test('handles verified empty and exact-multiple results',async()=>{
   for(const total of [0,1000]){const f=fixture(total);assert.equal((await selectAllIdentities(config,'content_jobs','job_id',f)).length,total);}
@@ -39,4 +39,17 @@ test('rejects changed counts, duplicates and premature empty page',async()=>{
 });
 test('rejects non-OK responses without exposing response body',async()=>{
   await assert.rejects(()=>selectAllIdentities(config,'content_jobs','job_id',{fetchImpl:async()=>new Response('private body',{status:403})}),/^Error: Mirror read failed for content_jobs: HTTP 403$/);
+});
+test('same-count identity replacement between complete scans fails closed',async()=>{
+ let calls=0;await assert.rejects(()=>selectAllIdentities(config,'content_jobs','job_id',{fetchImpl:async()=>page([{job_id:++calls===1?'a':'b'}],'0-0/1')}),/changed between scans/);
+});
+test('page budget and transport errors fail closed without exposing request detail',async()=>{
+ const f=fixture(2,1);await assert.rejects(()=>selectAllIdentities(config,'content_jobs','job_id',{...f,maxPages:1}),/budget exceeded/);
+ await assert.rejects(()=>selectAllIdentities(config,'content_jobs','job_id',{fetchImpl:async()=>{throw Error('secret URL and key');}}),/^Error: Mirror transport failed for content_jobs$/);
+});
+test('identity projection excludes unexpected nonidentity response fields',async()=>{
+ const rows=await selectAllIdentities(config,'content_jobs','job_id',{fetchImpl:async()=>page([{job_id:'a',private:'never-retain'}],'0-0/1')});assert.deepEqual(rows,[{job_id:'a'}]);
+});
+test('a response that consumes the scan deadline is rejected',async()=>{
+ await assert.rejects(()=>selectAllIdentities(config,'content_jobs','job_id',{scanTimeoutMs:1,fetchImpl:async()=>{await new Promise(resolve=>setTimeout(resolve,5));return page([{job_id:'a'}],'0-0/1');}}),/budget exceeded/);
 });
