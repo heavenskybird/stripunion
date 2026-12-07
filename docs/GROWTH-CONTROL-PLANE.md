@@ -56,7 +56,7 @@ SUPABASE_SERVICE_ROLE_KEY
 
 the sync prints a structured skip and exits successfully.
 
-`ops/control-plane/mode.json` controls authority. In `shadow` mode, sync/read failures remain non-blocking for publishing. After automatic promotion to `authoritative`, Control Plane reads and writes become required and failures stop the producer rather than allowing stale queue state.
+`ops/control-plane/mode.json` controls authority. In `shadow` mode, sync/read failures remain non-blocking for publishing. After a separately reviewed promotion to `authoritative`, Control Plane reads and writes become required and failures stop the producer rather than allowing stale queue state.
 
 ## Migration gates
 
@@ -76,8 +76,14 @@ The repository now implements these layers before promotion:
 5. opportunity and publication mirrors;
 6. an hourly readiness evaluator.
 
-`.github/workflows/control-plane-authority-promotion.yml` evaluates readiness automatically. Reliability R1 sets `AUTO_PROMOTE=false`: passing readiness does not change `mode.json`. Promotion requires a separately authorized change after R1 acceptance; this sprint retains shadow mode.
+`.github/workflows/control-plane-authority-promotion.yml` evaluates readiness automatically. The workflow has read-only contents permission and no persistence step. Reliability R1 keeps `AUTO_PROMOTE=false`, and the evaluator itself cannot write `mode.json` even if a caller sets it true. Passing readiness is diagnostic only. Promotion requires a separately authorized change after R1 acceptance; this sprint retains shadow mode.
 
 Git should continue to store code, content artifacts and durable reports, not real-time locks or leases.
 
 R1 uses GitHub Actions job concurrency for the Producer lock. A small audit/admission receipt on the isolated `codex/editorial-r1-runtime` branch survives workflow interruption and enforces cadence/retry limits; it does not introduce a database lease or promote Supabase. The canonical five-guide checkpoint remains with content on `main`. See `docs/RELIABILITY-R1.md`.
+
+Mirror diagnostics use primary-key ordered, exact-count/range checked pages and repeat the entire identity scan. Smaller server caps are followed until the exact total; changed counts, duplicate/invalid identities, incomplete ranges, scan-budget exhaustion or changed ordered identity sequences fail closed. Repeated equality detects observed identity churn; separate REST requests and tables are not a transactional snapshot, and changes that occur and reverse between requests cannot be excluded. Only primary-key identities are retained. Cadence acceptance remains independently required; no database backfill or authority change is authorized by mirror completeness.
+
+The bounded branch acceptance job for PR #238 reads only the four mirror primary keys through existing authorized credentials and reports counts plus MD5 of UTF-8 byte-ordered, byte-length-prefixed identities. It logs no identities or credentials, verifies `mode.json` is unchanged and shadow, and performs no database writes. Compare those fingerprints with independent read-only SQL before/after observations from the same fixed repository/source window; MD5 is a diagnostic comparison, not a security or atomicity guarantee. The independent cadence gate is unchanged.
+
+Pagination guidance was checked against the current [Supabase changelog](https://supabase.com/changelog.md), [ordered inclusive ranges](https://supabase.com/docs/reference/javascript/range) and [exact count option](https://supabase.com/docs/reference/javascript/select). The raw fetch client does not inherit SDK automatic retries; transient failures hold diagnostics rather than silently changing the observation window.

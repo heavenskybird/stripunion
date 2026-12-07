@@ -23,9 +23,11 @@ This path:
 
 As of 2026-12-06, `wordpress-editorial-publish.yml` is intentionally retired (`if: false`). Its two legacy queue files are historical payloads, not a new editorial workload. Do not re-enable that consumer or replay it. The current `blog-editorial-preview.yml` supports `prepare`, exact-review `publish`, and zero-POST `reconcile`; it has no scheduled authoring producer. This explains why healthy site checks and Astro guide production do not restore Blog cadence.
 
-The new `inspect` mode performs authenticated GET inventory and journal reads only. Its sanitized artifact reports published/unpublished counts, latest published date, and held journal entries; it excludes draft titles, bodies, credentials and provider error text. Authentication and journal failures remain explicit blockers. This mode does not enable publishing or prove a live publication.
+The new `inspect` mode performs authenticated GET inventory and journal reads only. Its sanitized artifact reports published/unpublished counts, latest published date, and held journal entries; it excludes draft titles, bodies, credentials and provider error text. Authentication and journal failures remain explicit blockers. This mode does not enable publishing or prove a live publication. Authenticated edit-context reads do not prove `publish_posts` capability; the sanitized report explicitly keeps publisher capability UNVERIFIED.
 
 Before a controlled repair, run inspect, supply a fresh complete inventory to prepare, choose a Blog-specific brief distinct from existing Astro/Blog intents, and review the exact resulting artifact. Publication still requires the existing operator allowlist, main-only first attempt, enabled flag, review hash, and durable journal. Do not enable social sends or replay unknown outcomes.
+
+The shared authenticated inventory reader also checks WordPress `X-WP-Total` and `X-WP-TotalPages`, expected page lengths, and unique positive post IDs. Missing/changing totals, duplicate identities and partial pages hold the scan without retries or publication; a genuine zero-count response is valid. This is a consistency check on observed pagination, not an atomic database snapshot: keep the existing fresh-inventory, create-only slug check, review, and durable intent gates authoritative. No reader can infer unpublished-content quality from a count. Official pagination contract: https://developer.wordpress.org/rest-api/using-the-rest-api/pagination/ .
 
 ## Historical first-party WordPress path
 

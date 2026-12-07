@@ -7,7 +7,7 @@ import { githubBlogJournal } from './blog-production-adapters.mjs';
 export async function blogReadonlyReadiness({ inventoryReader = currentBlogInventory,
   journalReader = () => githubBlogJournal({ token: process.env.GH_TOKEN }).read(), now = Date.now() } = {}) {
   const report = { version: 1, checkedAt: new Date(now).toISOString(), mode: 'READ_ONLY',
-    publicationEnabled: false, writes: 0, sends: 0, authentication: 'UNVERIFIED', journal: 'UNVERIFIED' };
+    publicationEnabled: false, publisherCapability: 'UNVERIFIED_READ_ONLY_INSPECTION', writes: 0, sends: 0, authentication: 'UNVERIFIED', journal: 'UNVERIFIED' };
   try {
     const inventory = await inventoryReader();
     if (inventory.complete !== true || !Array.isArray(inventory.rows)) throw Error('INCOMPLETE');

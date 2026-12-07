@@ -6,7 +6,7 @@ export default {
   "description": "Compare adult-shop support options by checking contact channels, response expectations, privacy practices, and how order problems are escalated.",
   "excerpt": "Support matters when an order needs clarification or a problem needs resolving. Use this pre-purchase checklist to assess how a retailer handles questions without assuming every shop offers the same help.",
   "publishedAt": "2026-10-27",
-  "updatedAt": "2026-10-27",
+  "updatedAt": "2026-12-07",
   "keyTakeaways": [
     "Check which support channels are available and whether they are intended for order questions, product questions, or both.",
     "Look for stated service hours and response expectations rather than assuming immediate assistance.",
@@ -84,7 +84,7 @@ export default {
     {
       "heading": "Protect personal information while asking for help",
       "paragraphs": [
-        "Order support may need enough detail to identify a transaction, but that does not mean every channel should receive full payment information or unrelated sensitive details. Use the retailer’s official contact route and provide only the requested identifiers needed to locate the order. Do not send passwords, full card details, or identity documents unless a clearly explained process requires them and you have independently verified that process.",
+        "Order support may need enough detail to identify a transaction, but that does not mean every channel should receive full payment information or unrelated sensitive details. Use the retailer’s official contact route and provide only the requested identifiers needed to locate the order. Never share an account password with a support representative, even if the request appears to come from an official channel. Do not send full payment-card credentials in ordinary support messages. If a separate verification process requests an identity document, independently confirm why it is needed, use only the verified secure route, and ask whether a less revealing alternative will work.",
         "Consider the privacy of the email account or device you use. Order messages can contain names, addresses, and purchase details. If a support request is made from a shared device, sign out when finished and avoid saving sensitive attachments in a public or shared folder. Ask how the retailer handles any unusually sensitive information before submitting it, and consider whether the issue can be resolved with a less revealing detail."
       ],
       "bullets": [
@@ -113,7 +113,7 @@ export default {
     },
     {
       "question": "What information should I include in a support request?",
-      "answer": "Include only what the official process needs to identify the issue, such as a case reference or relevant order detail. Avoid passwords, full card information, and unrelated personal details. Use the retailer’s stated secure process for any information that requires special handling."
+      "answer": "Include only what the official process needs to identify the issue, such as a case reference or relevant order detail. Never share an account password with support. Do not send full payment-card credentials in ordinary messages, and leave out unrelated personal details. Independently verify any separate document-verification process before using its secure route."
     },
     {
       "question": "Does helpful customer support guarantee a refund or replacement?",

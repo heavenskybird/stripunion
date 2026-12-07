@@ -104,3 +104,65 @@ export async function selectRows(config, table, query = '') {
   if (!Array.isArray(payload)) throw new Error('Control-plane read returned a non-array payload for ' + table + '.');
   return payload;
 }
+
+// Complete identity-only reads for mirror diagnostics. Never silently accept a
+// server row cap, changing count, repeated identity or incomplete page.
+export async function selectAllIdentities(config, table, key, { pageSize = 500, maxRows = 100000, maxPages = 1000, scanTimeoutMs = 60000, fetchImpl = fetch } = {}) {
+  assertTable(table);
+  assertTable(key);
+  if (!config?.configured) throw new Error('Control plane is not configured.');
+  if (!Number.isSafeInteger(pageSize) || pageSize < 1 || pageSize > 1000 ||
+      !Number.isSafeInteger(maxRows) || maxRows < 1 || maxRows > 100000 ||
+      !Number.isSafeInteger(maxPages) || maxPages<1 || maxPages>1000 ||
+      !Number.isSafeInteger(scanTimeoutMs) || scanTimeoutMs<1 || scanTimeoutMs>60000) throw new Error('Invalid mirror pagination bounds.');
+  const deadline=Date.now()+scanTimeoutMs;
+  async function scan() {
+    const rows = [];
+    const seen = new Set();
+    let total = null, pages=0;
+    do {
+      if(++pages>maxPages || Date.now()>=deadline) throw Error("Mirror scan budget exceeded for "+table);
+      const offset = rows.length;
+      const params = new URLSearchParams({ select: key, order: key + '.asc', limit: String(pageSize), offset: String(offset) });
+      let response;
+      try { response = await fetchImpl(config.url + '/rest/v1/' + table + '?' + params, {
+        method: 'GET',
+        redirect: 'error',
+        signal: AbortSignal.timeout(Math.max(1,Math.min(15000,deadline-Date.now()))),
+        headers: {
+          apikey: config.secretKey,
+          ...(config.secretKey.startsWith('sb_secret_') ? {} : { Authorization: 'Bearer ' + config.secretKey }),
+          Accept: 'application/json',
+          Prefer: 'count=exact'
+        }
+      });
+      } catch {throw Error('Mirror transport failed for '+table);}
+      if (!response.ok) throw new Error('Mirror read failed for ' + table + ': HTTP ' + response.status);
+      const match = /^(\d+)-(\d+)\/(\d+)$|^\*\/(0)$/.exec(response.headers.get('content-range') || '');
+      if (!match) throw new Error('Missing or invalid mirror range for ' + table);
+      const observed = Number(match[3] ?? match[4]);
+      if (!Number.isSafeInteger(observed) || observed > maxRows || (total !== null && total !== observed)) {
+        throw new Error('Mirror count changed or exceeds bounds for ' + table);
+      }
+      total = observed;
+      let page;try {page=await response.json();}catch {throw Error('Invalid mirror JSON for '+table);}
+      if(Date.now()>=deadline)throw Error('Mirror scan budget exceeded for '+table);
+      if (!Array.isArray(page) || page.length > pageSize ||
+          (total === 0 ? page.length !== 0 || match[4] !== '0' :
+            !page.length || Number(match[1]) !== offset || Number(match[2]) !== offset + page.length - 1 || offset + page.length > total)) {
+        throw new Error('Incomplete mirror page for ' + table);
+      }
+      for (const row of page) {
+        const id = row?.[key];
+        if (typeof id !== 'string' || !id || seen.has(id)) throw new Error('Invalid or repeated mirror identity for ' + table);
+        seen.add(id);
+        rows.push({[key]:id});
+      }
+    } while (rows.length < total);
+    return rows;
+  }
+  const first=await scan(), second=await scan();
+  if(first.length!==second.length || first.some((row,index)=>row[key]!==second[index][key])) throw Error('Mirror identities changed between scans for '+table);
+  // Repeated equality detects observed churn; REST requests are not a transactional snapshot.
+  return second;
+}

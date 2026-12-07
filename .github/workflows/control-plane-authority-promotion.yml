@@ -1,12 +1,14 @@
 name: Control plane authority promotion
 
 on:
+  push:
+    branches: [codex/control-plane-read-pagination-20261207]
   schedule:
     - cron: '47 * * * *'
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: control-plane-authority-promotion
@@ -23,7 +25,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           ref: main
-          fetch-depth: 0
+          persist-credentials: false
 
       - name: Use Node.js 22
         uses: actions/setup-node@v4
@@ -33,7 +35,7 @@ jobs:
       - name: Validate readiness evaluator
         run: node scripts/control-plane-readiness.mjs --self-test
 
-      - name: Evaluate shadow acceptance and promote when ready
+      - name: Evaluate diagnostic readiness without changing shadow authority
         env:
           SUPABASE_URL: ${{ vars.SUPABASE_URL }}
           SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
@@ -42,32 +44,27 @@ jobs:
           AUTO_PROMOTE: 'false'
         run: node scripts/control-plane-readiness.mjs
 
-      - name: Persist authority promotion
+  mirror-readonly-acceptance:
+    if: >-
+      github.repository == 'heavenskybird/stripunion' &&
+      github.ref == 'refs/heads/codex/control-plane-read-pagination-20261207'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Validate identity-only acceptance offline
+        run: node --test scripts/test/control-plane-mirror-pagination.test.mjs scripts/test/control-plane-readonly-acceptance.test.mjs
+      - name: Read four identity sets without logging private identities
         env:
           SUPABASE_URL: ${{ vars.SUPABASE_URL }}
           SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
-        shell: bash
-        run: |
-          set -euo pipefail
-          if git diff --quiet -- ops/control-plane/mode.json; then
-            echo "Control Plane remains in current mode; no promotion commit needed."
-            exit 0
-          fi
-
-          node --check scripts/reconcile-editorial-backlog.mjs
-
-          git config user.name "stripunion-control-plane"
-          git config user.email "actions@users.noreply.github.com"
-          git add ops/control-plane/mode.json
-          git commit -m "ops: promote growth control plane authority"
-
-          for attempt in 1 2 3; do
-            if git push origin HEAD:main; then
-              exit 0
-            fi
-            git pull --rebase origin main
-          done
-
-          echo "Failed to persist Control Plane authority promotion after retries." >&2
-          exit 1
+        run: node scripts/control-plane-mirror-readonly.mjs
+      - name: Verify no tracked state changed
+        if: always()
+        run: git diff --exit-code

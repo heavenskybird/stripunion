@@ -1,0 +1,378 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-06",
+  "baseSha": "3e33de1ba9466b65e2bfc538061a2a2d39bc047a",
+  "method": "Editorial review of excerpts, section headings and section text. Same-intent means the same reader task with overlapping decision criteria, not identical prose or proven ranking cannibalization. Source hashes invalidate this review when text changes.",
+  "clusters": [
+    {
+      "id": "anime-format-choice",
+      "intent": "Choose video, manga or game access by format",
+      "classification": "SAME_INTENT_DISTINCT_PROSE",
+      "rationale": "Both compare format, access, library organization and mobile use; account separation is a supporting check, not a separate reader decision.",
+      "members": [
+        {
+          "slug": "adult-anime-platform-format-fit-comparison",
+          "sourceSha256": "939f7b82e4cd88d705aa6c2efa1c0effd020382bd52c52d774bf1813dd3c6dbf"
+        },
+        {
+          "slug": "adult-anime-platforms-choose-streaming-manga-or-games",
+          "sourceSha256": "8fb50379c9e1bda254c25ceec8358e2998cbe905fb53e323fc2fcdb383b441c6"
+        }
+      ],
+      "nextAction": "EDITORIAL_CONSOLIDATION_REVIEW_NO_AUTOMATIC_URL_CHANGE"
+    },
+    {
+      "id": "dating-first-meeting",
+      "intent": "Plan an initial in-person meeting safely",
+      "classification": "SAME_INTENT_DISTINCT_PROSE",
+      "rationale": "Both cover a public venue, independent transport, boundaries and a trusted check-in; one adds platform tools but serves the same first-meeting task.",
+      "members": [
+        {
+          "slug": "adult-dating-first-meeting-safety-planning",
+          "sourceSha256": "36053c323fed9bdca1210f4ebab740b00358d1ffbe7dc145d15bab3376bfc98b"
+        },
+        {
+          "slug": "adult-dating-first-meetup-planning-checklist",
+          "sourceSha256": "9f586eaa68bf7922d046143143fb3d8df08e8375f917c43b19d2dd163679e0ec"
+        }
+      ],
+      "nextAction": "EDITORIAL_CONSOLIDATION_REVIEW_NO_AUTOMATIC_URL_CHANGE"
+    },
+    {
+      "id": "game-input-accessibility",
+      "intent": "Verify game input and accessibility fit before choosing",
+      "classification": "SAME_INTENT_DISTINCT_PROSE",
+      "rationale": "Both separate operating-system support from input support, then inspect remapping, menus and demos; edition differences are supporting evidence.",
+      "members": [
+        {
+          "slug": "adult-game-input-controls-accessibility-and-device-support-checklist",
+          "sourceSha256": "808c3e30006ec8ff91a75799709cce43e1b0b99c99ed4804761f32dba9c629fb"
+        },
+        {
+          "slug": "adult-games-input-controls-accessibility-audit",
+          "sourceSha256": "48f9e3011b180fd38c372ae6e2e2bd3194654923eec34fa75c0c8f2127b12532"
+        }
+      ],
+      "nextAction": "EDITORIAL_CONSOLIDATION_REVIEW_NO_AUTOMATIC_URL_CHANGE"
+    },
+    {
+      "id": "game-community-dependency",
+      "intent": "Determine whether community participation is required to play",
+      "classification": "SAME_INTENT_DISTINCT_PROSE",
+      "rationale": "Both trace account, launcher and service dependencies and separate optional community features from game access.",
+      "members": [
+        {
+          "slug": "adult-games-community-feature-dependency-preflight",
+          "sourceSha256": "d843fcf0d1a969f5310190a2616db22c3f3339df41dd88f3de9559c6907a5f91"
+        },
+        {
+          "slug": "adult-games-community-required-play-dependency-audit",
+          "sourceSha256": "f89ab16a247dcad13ccc5df520a366f094a03f13426292bad62914cf375dfd26"
+        }
+      ],
+      "nextAction": "EDITORIAL_CONSOLIDATION_REVIEW_NO_AUTOMATIC_URL_CHANGE"
+    },
+    {
+      "id": "game-review-version",
+      "intent": "Determine whether a review describes the offered game build",
+      "classification": "SAME_INTENT_DISTINCT_PROSE",
+      "rationale": "Both check version, platform, demo/full-release and update context before using review evidence.",
+      "members": [
+        {
+          "slug": "adult-games-review-demo-context-workflow",
+          "sourceSha256": "aa33f1a16e41e0ee86314f981f7cc195c37b6581dc12a508b3e2a4ace55eb75f"
+        },
+        {
+          "slug": "adult-games-version-specific-review-context-check",
+          "sourceSha256": "118c241ff0e402f0902f434a6b0c26babf7d942d7c995459ef1fa3487cc25984"
+        }
+      ],
+      "nextAction": "EDITORIAL_CONSOLIDATION_REVIEW_NO_AUTOMATIC_URL_CHANGE"
+    },
+    {
+      "id": "managed-device-privacy",
+      "intent": "Decide whether a work or school device is appropriate for private activity",
+      "classification": "SAME_INTENT_DISTINCT_PROSE",
+      "rationale": "Both establish device ownership/management, limits of private browsing and synchronized accounts; after-use advice supplements the same decision.",
+      "members": [
+        {
+          "slug": "adult-platform-managed-device-privacy-review",
+          "sourceSha256": "7fc13bac93e31f23d875f33b08dec7aacb32a57672f3704864b33ece47ef3e44"
+        },
+        {
+          "slug": "adult-platform-managed-work-device-privacy-check",
+          "sourceSha256": "42f211677d35a7b38ffd24333e78791b35a434ae72d654571fdbcf206d209c4c"
+        }
+      ],
+      "nextAction": "EDITORIAL_CONSOLIDATION_REVIEW_NO_AUTOMATIC_URL_CHANGE"
+    },
+    {
+      "id": "upload-image-identifiers",
+      "intent": "Remove identifying image/file information before upload",
+      "classification": "SAME_INTENT_DISTINCT_PROSE",
+      "rationale": "Both inspect metadata, visible scene, working copies and platform handling; storage cleanup supplements the same upload decision.",
+      "members": [
+        {
+          "slug": "adult-platform-upload-image-metadata-privacy-checklist",
+          "sourceSha256": "cdd42f56d024cb440260be436aadcf9e5f1df660fef1897ccb2d7c878a8d62be"
+        },
+        {
+          "slug": "adult-upload-image-metadata-privacy-check",
+          "sourceSha256": "5573974eab166632c1270fd1581182523e1f164d8fc98429a386d19b905f0cb0"
+        }
+      ],
+      "nextAction": "EDITORIAL_CONSOLIDATION_REVIEW_NO_AUTOMATIC_URL_CHANGE"
+    },
+    {
+      "id": "shop-order-total",
+      "intent": "Compare the complete order total before checkout",
+      "classification": "SAME_INTENT_DISTINCT_PROSE",
+      "rationale": "Both cover item/quantity comparability, fees, discounts, currency and final checkout records.",
+      "members": [
+        {
+          "slug": "adult-shop-checkout-total-cost-transparency-audit",
+          "sourceSha256": "2d83b1a062a3f122a1e8fcf3bb1d019fa0950af4274b83a9aefaf78b377a726a"
+        },
+        {
+          "slug": "adult-shop-order-total-price-transparency-audit",
+          "sourceSha256": "8ccc32e10dbbd526a3291aa4b55853365d8f8708335b94b6f98a5346fdf0cf94"
+        }
+      ],
+      "nextAction": "EDITORIAL_CONSOLIDATION_REVIEW_NO_AUTOMATIC_URL_CHANGE"
+    },
+    {
+      "id": "shop-prepurchase-support",
+      "intent": "Evaluate retailer support before placing an order",
+      "classification": "SAME_INTENT_DISTINCT_PROSE",
+      "rationale": "All five inspect contact routes, useful responses, privacy, policy clarity and escalation before ordering. Escalation appears in the broader guides too; title wording alone does not establish distinct intent.",
+      "members": [
+        {
+          "slug": "adult-shop-customer-support-escalation-prepurchase-check",
+          "sourceSha256": "76e966d6408d9420e57213cc34358f1169f2bf1556f5649a9767219f1874cb6b",
+          "lastReviewedAt": "2026-12-07",
+          "reviewNote": "Removed a credential-sharing exception after primary-source safety review. The pre-purchase support intent and cluster membership are unchanged."
+        },
+        {
+          "slug": "adult-shop-customer-support-preorder-readiness",
+          "sourceSha256": "6de5c7eb0fdf11a8cb9d3b835443dac0dddd3f44f8daaa5f5bb99f2f270dcec1"
+        },
+        {
+          "slug": "adult-shop-prepurchase-customer-support-readiness-audit",
+          "sourceSha256": "7571dffffe0a172db623c1f9b1449b9252e8ea3cabb26675d8ceddc2500391aa"
+        },
+        {
+          "slug": "adult-shop-customer-support-prepurchase-audit",
+          "sourceSha256": "b3c42649cfa52141a444a52e39c8c2b3c1c5ac4ca27d7721c1db5c73e17a6b77"
+        },
+        {
+          "slug": "adult-shop-prepurchase-customer-support-evidence-check",
+          "sourceSha256": "c2e2c74f85743d4fd976c7befb0f5bde2156fbf12142272e62affae03ee4d35f",
+          "lastReviewedAt": "2026-12-07",
+          "reviewNote": "Removed a credential-sharing exception after primary-source safety review. The pre-purchase support intent and cluster membership are unchanged."
+        }
+      ],
+      "nextAction": "EDITORIAL_CONSOLIDATION_REVIEW_NO_AUTOMATIC_URL_CHANGE"
+    },
+    {
+      "id": "shop-end-of-life",
+      "intent": "Verify packaging and product disposal guidance",
+      "classification": "SAME_INTENT_DISTINCT_PROSE",
+      "rationale": "Both distinguish packaging, mixed materials and powered product components, then evaluate the scope of disposal claims.",
+      "members": [
+        {
+          "slug": "adult-shop-packaging-end-of-life-information-check",
+          "sourceSha256": "a31d5f0ef3055f7cfe61c8fd26adaf30722e0f8c3192c3b61feb0c4ce69998e4"
+        },
+        {
+          "slug": "adult-shop-recyclable-packaging-and-disposal-check",
+          "sourceSha256": "e1c720ef19867d5a1f888ae2ca0f9ae08cac0446ef7e005deb775f90e2f5906e"
+        }
+      ],
+      "nextAction": "EDITORIAL_CONSOLIDATION_REVIEW_NO_AUTOMATIC_URL_CHANGE"
+    },
+    {
+      "id": "shop-product-care",
+      "intent": "Compare ongoing cleaning and storage instructions before buying",
+      "classification": "SAME_INTENT_DISTINCT_PROSE",
+      "rationale": "Both require exact-item care guidance, cleaning compatibility, drying/storage and resolving missing instructions; this differs from disposal after use.",
+      "members": [
+        {
+          "slug": "adult-shop-product-care-documentation-review",
+          "sourceSha256": "26cabf64f4afc7a9bb7115b3d64c68286a6750f528d3072300b454eddba95ce3"
+        },
+        {
+          "slug": "adult-shop-product-care-instructions-comparison",
+          "sourceSha256": "98f25176398b5e750f1e5230d2a82b57ecb627e8a176da767b91602bc8812aec"
+        }
+      ],
+      "nextAction": "EDITORIAL_CONSOLIDATION_REVIEW_NO_AUTOMATIC_URL_CHANGE"
+    },
+    {
+      "id": "shop-shipping-returns",
+      "intent": "Compare delivery, discretion and return terms before ordering",
+      "classification": "SAME_INTENT_DISTINCT_PROSE",
+      "rationale": "Both inspect delivery promises, sender/packaging details, return conditions, total cost and order records.",
+      "members": [
+        {
+          "slug": "adult-shop-shipping-returns-and-discretion-checklist",
+          "sourceSha256": "db50b570b2bfa6303d9df98a8a3f6a3b5e2107935e4c1a4b01a33e44aa32516e"
+        },
+        {
+          "slug": "adult-shop-shipping-returns-prepurchase-checklist",
+          "sourceSha256": "1d0eafcf6f62ab970e2fd22b3fb1d1a568417f1d9b36857b6b52ed52fad5df9b"
+        }
+      ],
+      "nextAction": "EDITORIAL_CONSOLIDATION_REVIEW_NO_AUTOMATIC_URL_CHANGE"
+    },
+    {
+      "id": "affiliate-geographic-fit",
+      "intent": "Verify geographic eligibility and visitor routing before promotion",
+      "classification": "SAME_INTENT_DISTINCT_PROSE",
+      "rationale": "Both map audience countries to program rules, destination routing and fallbacks; language/currency checks support the same campaign eligibility decision.",
+      "members": [
+        {
+          "slug": "affiliate-program-geographic-eligibility-and-routing-audit",
+          "sourceSha256": "e8dcb397ef149b1310b3615f6cdf8bab8d06ed94652f8a6bdc1ce254a7d50000"
+        },
+        {
+          "slug": "affiliate-program-geographic-eligibility-review",
+          "sourceSha256": "0105eb3729cef7d48d1b068210d177aeba51c0906a6541c827fda388567e0f19"
+        }
+      ],
+      "nextAction": "EDITORIAL_CONSOLIDATION_REVIEW_NO_AUTOMATIC_URL_CHANGE"
+    },
+    {
+      "id": "dating-message-access",
+      "intent": "Map messaging permissions and membership gates before joining",
+      "classification": "SAME_INTENT_DISTINCT_PROSE",
+      "rationale": "All four map initiation/replies, membership limits, discovery/privacy and account exit. Creating an account versus choosing membership does not establish distinct intent because each covers both access and payment gates.",
+      "members": [
+        {
+          "slug": "dating-platform-message-access-model-comparison",
+          "sourceSha256": "2366abfce10bb01f70d086cf732a4a6e1e587d9ef4742ec1a597b3f45f30a86b"
+        },
+        {
+          "slug": "dating-platforms-compare-messaging-access-before-signing-up",
+          "sourceSha256": "8c74356e936439285da7c06dac119d3c2eaccf08a16bbfbdab3f7f17657d227e"
+        },
+        {
+          "slug": "dating-platform-messaging-access-fit-checklist",
+          "sourceSha256": "4b8739a3b2c256a2b291e4cbf2c38f0d3b5572dead3096bd47275a8ed7e532af"
+        },
+        {
+          "slug": "dating-platform-paid-messaging-access-audit",
+          "sourceSha256": "7c94ce201537308a05f4cdcbd327a44c994431d3102e7e16a1c20e032c0ecf52"
+        }
+      ],
+      "nextAction": "EDITORIAL_CONSOLIDATION_REVIEW_NO_AUTOMATIC_URL_CHANGE"
+    },
+    {
+      "id": "browser-storage-privacy",
+      "intent": "Understand local browser storage and cleanup before browsing",
+      "classification": "SAME_INTENT_DISTINCT_PROSE",
+      "rationale": "Both distinguish cookies/storage, consent choices, browser controls and private-browsing limits.",
+      "members": [
+        {
+          "slug": "free-video-cookie-storage-privacy-audit",
+          "sourceSha256": "87e0f888f479fbdd4c2c2972e9548dd1d9bca207098f70a869c605a8b7baaae4"
+        },
+        {
+          "slug": "free-video-platform-browser-storage-privacy-audit",
+          "sourceSha256": "22d7e29b56d222f51d0b561dfaf015e53a0d2c99f29994b85727a0fbb7c6215f"
+        }
+      ],
+      "nextAction": "EDITORIAL_CONSOLIDATION_REVIEW_NO_AUTOMATIC_URL_CHANGE"
+    },
+    {
+      "id": "cam-unused-credits",
+      "intent": "Check expiration, refund and closure terms for unused credits",
+      "classification": "SAME_INTENT_DISTINCT_PROSE",
+      "rationale": "Both examine credit validity, refund/dispute rules, account closure and purchase records. This is consumer policy guidance, not financial reconciliation.",
+      "members": [
+        {
+          "slug": "live-cam-credits-check-expiration-refund-and-unused-balance-terms",
+          "sourceSha256": "10e531d682d61ec0f72338a18c4f2c5b40ac2486ce07bbc82ac2b72ed94cb091"
+        },
+        {
+          "slug": "live-cam-platform-unused-credit-policy-audit",
+          "sourceSha256": "db6ab23d5b797bff76aa17e954faa452473c0f7cc9875dd86762e47d0cc14a16"
+        }
+      ],
+      "nextAction": "EDITORIAL_CONSOLIDATION_REVIEW_NO_AUTOMATIC_URL_CHANGE"
+    },
+    {
+      "id": "cam-device-permission",
+      "intent": "Match camera/microphone access to intended platform activities",
+      "classification": "SAME_INTENT_DISTINCT_PROSE",
+      "rationale": "Both compare browsing/text with device-based interaction, permission prompts, denial/revocation and browser controls.",
+      "members": [
+        {
+          "slug": "live-cam-platform-audio-video-permission-boundary-check",
+          "sourceSha256": "73b86fb6d766d88ff7bcaf0f016efdb433ffdfe308ba3a84ec96e60da283dd52"
+        },
+        {
+          "slug": "live-cam-platform-device-permission-audit",
+          "sourceSha256": "45117bff037b63f9452e3bd017ef5891d64eb7ee19082c0413054d1e85ed245c"
+        }
+      ],
+      "nextAction": "EDITORIAL_CONSOLIDATION_REVIEW_NO_AUTOMATIC_URL_CHANGE"
+    },
+    {
+      "id": "premium-catalog-filter",
+      "intent": "Assess catalog labels and filters before subscribing",
+      "classification": "SAME_INTENT_DISTINCT_PROSE",
+      "rationale": "Both sample labels, filters across surfaces, missing metadata and preview limits before subscription choice.",
+      "members": [
+        {
+          "slug": "premium-video-content-label-filter-audit",
+          "sourceSha256": "25b8fc71632279f92362d53e748ea9fdb86733d453d734714ad0c7b75024c590"
+        },
+        {
+          "slug": "premium-video-content-labels-filtering-fit",
+          "sourceSha256": "9c54e145d05dbb6473e8282f8441afc66dc0c80d368a756f2f6b6a29c7110f83"
+        }
+      ],
+      "nextAction": "EDITORIAL_CONSOLIDATION_REVIEW_NO_AUTOMATIC_URL_CHANGE"
+    },
+    {
+      "id": "vr-input-workflow",
+      "intent": "Verify VR input alternatives across essential navigation tasks",
+      "classification": "SAME_INTENT_DISTINCT_PROSE",
+      "rationale": "Both test sign-in, browsing, playback/settings/exit and alternative input fallbacks; comfort differences support the same workflow choice.",
+      "members": [
+        {
+          "slug": "vr-adult-platform-controller-input-alternatives-fit",
+          "sourceSha256": "ea3e66ffcec66cc92f2b016cdfce939b47ba924464bf6c12005d3004337ccf78"
+        },
+        {
+          "slug": "vr-platform-controller-input-alternatives-fit",
+          "sourceSha256": "025f924a3c83173080977bd2ccf4b3268b8443a51ef69a68fabc3936631fb5c0"
+        }
+      ],
+      "nextAction": "EDITORIAL_CONSOLIDATION_REVIEW_NO_AUTOMATIC_URL_CHANGE"
+    }
+  ],
+  "distinctIntentControls": [
+    {
+      "ids": [
+        "shop-product-care",
+        "shop-end-of-life"
+      ],
+      "reason": "Cleaning/storage during ownership and disposal at end of use answer different tasks despite shared product/material vocabulary."
+    },
+    {
+      "ids": [
+        "shop-prepurchase-support",
+        "shop-shipping-returns"
+      ],
+      "reason": "Ability to obtain retailer assistance and concrete delivery/return terms are separate purchasing criteria; supporting support mentions do not make every shipping guide a support duplicate."
+    },
+    {
+      "ids": [
+        "cam-device-permission",
+        "browser-storage-privacy"
+      ],
+      "reason": "Camera/microphone access controls differ from local cookies/storage cleanup even when both discuss browser privacy."
+    }
+  ]
+}

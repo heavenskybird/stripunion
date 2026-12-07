@@ -11,7 +11,7 @@ test('read-only acceptance counts scopes without exporting private draft content
   assert.equal(reads,2);assert.equal(result.writes,0);assert.equal(result.sends,0);
   assert.equal(result.inventory.published,1);assert.equal(result.inventory.unpublished,1);
   assert.equal(result.inventory.latestPublishedAt,'2026-10-04T00:00:00Z');assert.equal(result.heldEntries,1);
-  assert.doesNotMatch(JSON.stringify(result),/PRIVATE/);assert.equal(result.publicationEnabled,false);
+  assert.doesNotMatch(JSON.stringify(result),/PRIVATE/);assert.equal(result.publicationEnabled,false);assert.equal(result.publisherCapability,'UNVERIFIED_READ_ONLY_INSPECTION');
 });
 test('unavailable authentication and corrupt journal remain explicit blockers', async () => {
  const report=await blogReadonlyReadiness({inventoryReader:async()=>{throw Error('secret-bearing provider error');},journalReader:async()=>({state:{entries:[]}})});
