@@ -1,7 +1,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { controlPlaneConfig, selectRows } from '../ops/control-plane/client.mjs';
+import { controlPlaneConfig, selectRows, selectAllIdentities } from '../ops/control-plane/client.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const modePath = path.join(root, 'ops/control-plane/mode.json');
@@ -100,10 +100,10 @@ async function repositoryState() {
 
 async function databaseState(config) {
   const [jobs, publications, opportunities, offers] = await Promise.all([
-    selectRows(config, 'content_jobs', 'select=job_id&limit=5000'),
-    selectRows(config, 'publications', 'select=publication_id&limit=5000'),
-    selectRows(config, 'growth_opportunities', 'select=opportunity_id&limit=5000'),
-    selectRows(config, 'affiliate_offers', 'select=offer_id&limit=5000')
+    selectAllIdentities(config, 'content_jobs', 'job_id'),
+    selectAllIdentities(config, 'publications', 'publication_id'),
+    selectAllIdentities(config, 'growth_opportunities', 'opportunity_id'),
+    selectAllIdentities(config, 'affiliate_offers', 'offer_id')
   ]);
   return {
     contentJobs: setOf(jobs.map((item) => item.job_id)),
