@@ -41,8 +41,10 @@ jobs:
           npm run build
           npm run check:prod-seo
           node scripts/search-integrity-diagnostics.mjs
-      - name: Observe public sitemap and host redirects without provider credentials
-        run: node scripts/search-public-audit.mjs
+      - name: Verify only two public corrected guide bodies and publication fingerprints
+        run: |
+          node scripts/support-copy-production-readonly.mjs --self-test
+          node scripts/support-copy-production-readonly.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
