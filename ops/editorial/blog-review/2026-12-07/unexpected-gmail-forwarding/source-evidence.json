@@ -1,0 +1,36 @@
+{
+  "retrievalRun": "https://github.com/heavenskybird/stripunion/actions/runs/47815113947",
+  "sources": [
+    {
+      "name": "gmail-forwarding",
+      "url": "https://support.google.com/mail/answer/10957?hl=en",
+      "finalUrl": "https://support.google.com/mail/answer/10957?hl=en",
+      "checkedAt": "2026-12-07T11:57:16.432714+00:00",
+      "httpStatus": 200,
+      "bodySha256": "632cdb9f8d028a23ca0a9316e96b56e721847b77f4f160603fa36b3567d0f50d",
+      "supportedEditorialClaims": [
+        "Gmail distinguishes general automatic forwarding from filter-selected forwarding.",
+        "The help describes stopping automatic forwarding through Gmail settings.",
+        "For an unfamiliar forwarding notice, Google advises an immediate password change and stopping forwarding."
+      ]
+    },
+    {
+      "name": "google-recovery",
+      "url": "https://support.google.com/accounts/answer/6294825?hl=en",
+      "finalUrl": "https://support.google.com/accounts/answer/6294825?hl=en",
+      "checkedAt": "2026-12-07T11:57:16.823056+00:00",
+      "httpStatus": 200,
+      "bodySha256": "29c033bb7af07932828b541666bc0f838c743d98193293cf5fa2410c9afa84c7",
+      "supportedEditorialClaims": [
+        "Use account recovery when unable to sign in.",
+        "Review security activity and devices through Google Account controls.",
+        "Review unrecognized recovery settings, delegation, forwarding and filters; removing one setting is not a complete security conclusion."
+      ]
+    }
+  ],
+  "limitations": [
+    "Public official references, not evidence about a particular mailbox, past delivery, attacker or account recovery outcome.",
+    "Source text inspected for factual review; no full third-party article is republished.",
+    "Refresh primary sources if stale or changed before exact-content approval/publication."
+  ]
+}

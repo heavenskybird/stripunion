@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "mode": "REVIEW_ONLY_NO_AUTOMATIC_RELEASE",
+  "scope": "Non-explicit original consumer privacy/account-security Blog articles only",
+  "automaticPublication": false,
+  "automaticSchedule": false,
+  "socialSends": false,
+  "phaseOne": {
+    "name": "TWO_INDEPENDENT_REVIEWED_VERIFIED_CYCLES",
+    "requiredVerifiedCycles": 2,
+    "countOnly": "Distinct final artifact hashes and WordPress post IDs, each with its own trusted exact-content approval, durable CAS intent, provider receipt, and verified live acceptance",
+    "acceptance": [
+      "Current primary sources and cross-site novelty review, including fresh complete authenticated Blog inventory",
+      "Actual publisher capability and operator authorization separately verified, never inferred from inventory reads",
+      "Existing main-only first-attempt allowlisted actor and exact artifact review gates",
+      "One provider write per durable intent; uncertain delivery held for read-only reconciliation without replay",
+      "Provider post ID retained, HTTP 200, exact canonical and content, no noindex, sitemap evidence and confirmed ledger",
+      "Independent second cycle; no duplicate slug, artifact or replay counted as another cycle",
+      "Inspect the actual rendered WordPress theme at mobile/desktop sizes for heading order, keyboard access, readable contrast, no horizontal overflow or blocked/blank content; standalone preview is not production theme acceptance"
+    ],
+    "notAcceptance": [
+      "Prepared draft",
+      "Mock test",
+      "Green CI",
+      "Authenticated inventory",
+      "Unpublished post count"
+    ]
+  },
+  "phaseTwo": {
+    "name": "CONSIDER_ONE_REVIEWED_ARTICLE_PER_DAY",
+    "automaticPromotion": false,
+    "requires": "Separate owner/release review after both independent phase-one cycles have actual acceptance evidence and no unresolved delivery incidents",
+    "proposedMaximumPerDay": 1,
+    "timezone": "Asia/Shanghai",
+    "proposedMinimumIntervalHours": 24,
+    "everyArticleStillRequiresExactReview": true,
+    "scheduleCreatedByThisPolicy": false
+  },
+  "stopConditions": [
+    "Missing or expired review, stale/incomplete inventory, unsupported facts or overlapping intent",
+    "Publisher capability or actor authorization unverified/refused",
+    "CAS conflict, unknown provider outcome, failed content/canonical/indexability/sitemap verification",
+    "Any need to activate a new offer or social send outside existing authorization"
+  ],
+  "rollback": "Pause further reviewed writes, retain intent/provider ID/evidence, reconcile read-only; never replay an uncertain delivery or enable the retired publisher",
+  "publicationAuthorizedByThisFile": false
+}

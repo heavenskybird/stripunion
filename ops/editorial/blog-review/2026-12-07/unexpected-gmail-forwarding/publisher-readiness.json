@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "checkedAt": "2026-12-07T11:57:23.653Z",
+  "mode": "READ_ONLY",
+  "publicationEnabled": false,
+  "publisherCapability": "PUBLISH_POSTS_REPORTED_NOT_WRITE_TESTED",
+  "writes": 0,
+  "sends": 0,
+  "authentication": "AUTHENTICATED_COMPLETE_INVENTORY",
+  "journal": "READABLE",
+  "inventory": {
+    "checkedAt": "2026-12-07T11:57:23.652Z",
+    "published": 15,
+    "unpublished": 89,
+    "astroAndArtifactRows": 5855,
+    "latestPublishedAt": "2026-10-04T07:55:25Z"
+  },
+  "journalEntries": 0,
+  "heldEntries": 0,
+  "publisherPrerequisites": {
+    "capability": "PUBLISH_POSTS_REPORTED_NOT_WRITE_TESTED",
+    "publishPosts": true,
+    "editPosts": true,
+    "operatorEnabled": false,
+    "reviewerAllowlistConfigured": false,
+    "currentActorAllowlisted": false,
+    "journalWriteCapability": "UNVERIFIED_NO_WRITE_ATTEMPT",
+    "publicationTested": false
+  },
+  "status": "READS_VERIFIED_PUBLICATION_STILL_REQUIRES_REVIEW"
+}
