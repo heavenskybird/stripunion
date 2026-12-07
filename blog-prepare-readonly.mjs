@@ -1,0 +1,17 @@
+import fs from 'node:fs/promises';
+import {currentBlogInventory} from './scripts/blog-production-cli.mjs';
+import {blogReadonlyReadiness} from './scripts/blog-readonly-readiness.mjs';
+import {produceBlogDraft} from './scripts/blog-production-chain.mjs';
+const prefix='ops/editorial/blog-review/2026-12-07/unexpected-gmail-forwarding/';
+const sources=JSON.parse(await fs.readFile('artifacts/blog-recovery/official-source-evidence.json','utf8'));
+const required=sources.filter(s=>['gmail-forwarding','google-recovery'].includes(s.name));
+const inventory=await currentBlogInventory();
+const readiness=await blogReadonlyReadiness({inventoryReader:async()=>inventory});
+await fs.writeFile('artifacts/blog-recovery/readiness.json',JSON.stringify(readiness,null,2));console.log(JSON.stringify(readiness));
+if(required.length!==2||required.some(s=>s.status!=='READABLE_PUBLIC_SOURCE'))throw Error('PRIMARY_SOURCE_REVIEW_BLOCKED');
+const brief=JSON.parse(await fs.readFile(prefix+'brief.json','utf8'));const draft=JSON.parse(await fs.readFile(prefix+'draft-input.json','utf8'));
+draft.sources=draft.sources.map(s=>({...s,checkedAt:required.find(r=>r.url===s.url)?.checkedAt}));
+const result=await produceBlogDraft({brief,inventory:inventory.rows,inventoryCheckedAt:inventory.checkedAt,provider:{generateDraft:async()=>draft}});
+await fs.writeFile('artifacts/blog-recovery/artifact.json',JSON.stringify(result,null,2));
+await fs.writeFile('artifacts/blog-recovery/novelty-summary.json',JSON.stringify({checkedAt:inventory.checkedAt,complete:inventory.complete,rows:inventory.rows.length,privateInventoryExported:false,artifactHash:result.artifactHash,structuralNovelty:'PASS_REQUIRES_SEMANTIC_REVIEW',published:false},null,2));
+console.log(JSON.stringify({state:'DRAFT_REVIEW_REQUIRED',artifactHash:result.artifactHash,published:false}));
