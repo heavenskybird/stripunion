@@ -15,9 +15,16 @@
       "Existing main-only first-attempt allowlisted actor and exact artifact review gates",
       "One provider write per durable intent; uncertain delivery held for read-only reconciliation without replay",
       "Provider post ID retained, HTTP 200, exact canonical and content, no noindex, sitemap evidence and confirmed ledger",
-      "Independent second cycle; no duplicate slug, artifact or replay counted as another cycle"
+      "Independent second cycle; no duplicate slug, artifact or replay counted as another cycle",
+      "Inspect the actual rendered WordPress theme at mobile/desktop sizes for heading order, keyboard access, readable contrast, no horizontal overflow or blocked/blank content; standalone preview is not production theme acceptance"
     ],
-    "notAcceptance": ["Prepared draft", "Mock test", "Green CI", "Authenticated inventory", "Unpublished post count"]
+    "notAcceptance": [
+      "Prepared draft",
+      "Mock test",
+      "Green CI",
+      "Authenticated inventory",
+      "Unpublished post count"
+    ]
   },
   "phaseTwo": {
     "name": "CONSIDER_ONE_REVIEWED_ARTICLE_PER_DAY",
