@@ -3,35 +3,23 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
-  actions: read
 jobs:
-  existing-artifact:
+  production-heading-acceptance:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 8
     steps:
-      - uses: actions/download-artifact@v4
+      - uses: actions/checkout@v4
         with:
-          github-token: ${{ github.token }}
-          run-id: 47756878908
-          name: visual-qa-local
-          path: original
-      - name: Extract existing report and warning screenshot
-        run: |
-          python - <<'PYCODE'
-          import json,pathlib,shutil
-          r=json.loads(pathlib.Path('original/visual-report.json').read_text())
-          print(json.dumps({'warnings':r['warnings'],'failures':r['failures'],'generated_at':r['generated_at']}))
-          out=pathlib.Path('evidence');out.mkdir()
-          shutil.copy('original/visual-report.json',out/'visual-report.json')
-          for w in r['warnings']:
-            for p in r['pages']:
-              if p['url']==w['url'] and p['viewport']==w['viewport']:
-                print(json.dumps(p))
-                src=pathlib.Path('original')/pathlib.Path(p['screenshot']).name
-                shutil.copy(src,out/src.name)
-          PYCODE
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install
+      - run: npx playwright install --with-deps chromium
+      - run: node scripts/production-heading-closeout.mjs
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
-          name: existing-warning-evidence
+          name: production-heading-evidence
           path: evidence
           retention-days: 14
