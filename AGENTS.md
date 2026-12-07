@@ -7,6 +7,13 @@
 - Do not add unrelated monetization links to noncommercial safety content or imply ordinary unapproved vendor links pay commission. External recruitment and publishing must remain compliant, consent-based and inside existing authorization gates.
 
 
+## Owner operating priorities (2026-12-07)
+- The three-site ecosystem is a commercial operation, not a general encyclopedia or an engineering demonstration. Assess proposed work against actual audience relevance, usefulness, operating cost, reliability, and legitimate business outcomes; do not equate volume, raw clicks, or CI with value.
+- Do not publish unrelated generic IT tutorials or filler just to meet a quota. Keep factual, non-explicit editorial information distinct across sites, protect privacy, age restrictions, transparent commercial disclosures, and independent editorial judgment.
+- Keep financial management lightweight: owner reviews official partner dashboards and settlements. Preserve existing basic diagnostics; defer complex partner-specific integrations and historical transaction reconciliation unless a concrete operational need is approved. Do not disclose private commercial records in this public repository.
+- Treat requested Blog capacity of 20 articles per day as an owner planning preference, not an approved production schedule or a requirement to publish filler. Preserve existing exact-content review, permissions, idempotency, and publication safeguards. A pending draft is not approved by a capacity request. Do not automatically publish the unrelated Gmail pilot.
+- Retain the working HTTPS configuration, blank root README, deferred social restoration, and existing provider/privacy/release safeguards. Keep low-impact engineering issues bounded; do not duplicate completed work.
+
 ## Source of truth and scope
 - Treat the current Git checkout, tracked files, and repository documentation as project truth. Inspect `git status`, the current branch, and recent history before making changes; do not infer state from old chat, generated reports, or stale status notes.
 - Read the relevant material in `docs/` and current source/configuration before changing site behavior. The root README is intentionally minimal; do not restore a promotional overview there. For analytics or automation work, read `docs/SEO-DATA-LAYER.md`, `docs/AUTOMATION-SETUP.md`, the applicable workflow files, and the relevant integration README/source.
