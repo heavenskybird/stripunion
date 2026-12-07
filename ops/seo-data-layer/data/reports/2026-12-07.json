@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T10:00:23.191Z",
+  "generatedAt": "2026-12-07T11:13:55.852Z",
   "sourceDates": {
     "gsc": "2026-12-05",
     "gscBlog": "2026-12-05",
@@ -2459,7 +2459,7 @@
     "crawlEvidence": [
       {
         "site": "stripunion.com",
-        "collectedAt": "2026-12-07T09:56:24.234Z",
+        "collectedAt": "2026-12-07T11:13:47.074Z",
         "providerDataAsOf": "2026-12-06T00:00:00.000Z",
         "ageDays": 1,
         "aggregateCrawlErrors": 2,
@@ -2472,7 +2472,7 @@
       },
       {
         "site": "blog.stripunion.com",
-        "collectedAt": "2026-12-07T09:56:24.234Z",
+        "collectedAt": "2026-12-07T11:13:47.074Z",
         "providerDataAsOf": "2026-12-06T00:00:00.000Z",
         "ageDays": 1,
         "aggregateCrawlErrors": 0,
@@ -2627,6 +2627,13 @@
           "BroadImpressions": 423025,
           "Impressions": 27982,
           "Query": "hamster",
+          "seed": "xhamster review"
+        },
+        {
+          "__type": "Keyword:#Microsoft.Bing.Webmaster.Api",
+          "BroadImpressions": 423025,
+          "Impressions": 27982,
+          "Query": "hamster",
           "seed": "xhamster reviews"
         },
         {
@@ -2652,24 +2659,24 @@
         },
         {
           "__type": "Keyword:#Microsoft.Bing.Webmaster.Api",
-          "BroadImpressions": 299616,
-          "Impressions": 299275,
-          "Query": "xhampster",
-          "seed": "xhamster reviews"
-        },
-        {
-          "__type": "Keyword:#Microsoft.Bing.Webmaster.Api",
-          "BroadImpressions": 254144,
-          "Impressions": 242083,
-          "Query": "xhamster.com",
-          "seed": "xhamster review"
-        },
-        {
-          "__type": "Keyword:#Microsoft.Bing.Webmaster.Api",
           "BroadImpressions": 254144,
           "Impressions": 242083,
           "Query": "xhamster.com",
           "seed": "xhamster site overview"
+        },
+        {
+          "__type": "Keyword:#Microsoft.Bing.Webmaster.Api",
+          "BroadImpressions": 254144,
+          "Impressions": 242083,
+          "Query": "xhamster.com",
+          "seed": "xhamster reviews"
+        },
+        {
+          "__type": "Keyword:#Microsoft.Bing.Webmaster.Api",
+          "BroadImpressions": 242533,
+          "Impressions": 239281,
+          "Query": "chaterbate",
+          "seed": "chaturbate alternatives"
         },
         {
           "__type": "Keyword:#Microsoft.Bing.Webmaster.Api",
@@ -2683,42 +2690,35 @@
           "BroadImpressions": 107786,
           "Impressions": 94525,
           "Query": "hamster porn",
+          "seed": "xhamster review"
+        },
+        {
+          "__type": "Keyword:#Microsoft.Bing.Webmaster.Api",
+          "BroadImpressions": 107786,
+          "Impressions": 94525,
+          "Query": "hamster porn",
           "seed": "xhamster site overview"
         },
         {
           "__type": "Keyword:#Microsoft.Bing.Webmaster.Api",
-          "BroadImpressions": 78829,
-          "Impressions": 75928,
-          "Query": "xham",
-          "seed": "xhamster site overview"
-        },
-        {
-          "__type": "Keyword:#Microsoft.Bing.Webmaster.Api",
-          "BroadImpressions": 78829,
-          "Impressions": 75928,
-          "Query": "xham",
-          "seed": "xhamster reviews"
-        },
-        {
-          "__type": "Keyword:#Microsoft.Bing.Webmaster.Api",
-          "BroadImpressions": 59217,
-          "Impressions": 37745,
-          "Query": "homemade porn",
-          "seed": "xhamster site overview"
-        },
-        {
-          "__type": "Keyword:#Microsoft.Bing.Webmaster.Api",
-          "BroadImpressions": 48939,
-          "Impressions": 26410,
-          "Query": "amazon associates",
+          "BroadImpressions": 88216,
+          "Impressions": 4669,
+          "Query": "affiliate",
           "seed": "adult affiliate program"
         },
         {
           "__type": "Keyword:#Microsoft.Bing.Webmaster.Api",
-          "BroadImpressions": 44197,
-          "Impressions": 41681,
-          "Query": "xhamster live",
+          "BroadImpressions": 78829,
+          "Impressions": 75928,
+          "Query": "xham",
           "seed": "xhamster review"
+        },
+        {
+          "__type": "Keyword:#Microsoft.Bing.Webmaster.Api",
+          "BroadImpressions": 78829,
+          "Impressions": 75928,
+          "Query": "xham",
+          "seed": "xhamster site overview"
         }
       ]
     }
@@ -3023,8 +3023,8 @@
         "status": "available",
         "scope": "editorial backlog entries; not verified live URLs or search-engine index coverage",
         "updatedAt": "2026-12-07",
-        "totalEntries": 2910,
-        "publishedEntries": 2910,
+        "totalEntries": 2915,
+        "publishedEntries": 2915,
         "otherEntries": 0
       },
       "wordpressPublishedPosts": null,
