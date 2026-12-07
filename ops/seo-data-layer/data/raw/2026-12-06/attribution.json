@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-07T05:35:38.075Z",
+  "collectedAt": "2026-12-07T09:56:26.786Z",
   "receiverConnected": true,
   "postbackJoinReady": true,
   "diagnostics": {
@@ -15,7 +15,7 @@
     "missingTransactionId": 6
   },
   "reportScope": "first-party AVCams click/postback attribution",
-  "totalClicks": 141,
+  "totalClicks": 144,
   "totalPostbacks": 21,
   "matchedPostbacks": 4,
   "unmatchedPostbacks": 17,
@@ -53,7 +53,7 @@
       "revenueByCurrency": {}
     },
     "stripchat-vs-chaturbate": {
-      "clicks": 8,
+      "clicks": 9,
       "postbacks": 0,
       "matchedPostbacks": 0,
       "eventCounts": {},
@@ -76,7 +76,7 @@
       "revenueByCurrency": {}
     },
     "stripchat-alternatives": {
-      "clicks": 34,
+      "clicks": 36,
       "postbacks": 2,
       "matchedPostbacks": 2,
       "eventCounts": {
@@ -225,7 +225,7 @@
       "revenueByCurrency": {}
     },
     "stripchat_alternatives_hero": {
-      "clicks": 30,
+      "clicks": 32,
       "postbacks": 2,
       "matchedPostbacks": 2,
       "eventCounts": {
@@ -270,7 +270,7 @@
       "revenueByCurrency": {}
     },
     "comparison_stripchat_chaturbate_hero": {
-      "clicks": 5,
+      "clicks": 6,
       "postbacks": 0,
       "matchedPostbacks": 0,
       "eventCounts": {},
@@ -406,5 +406,5 @@
     }
   },
   "byExperiment": {},
-  "updatedAt": "2026-12-07T03:57:59.196Z"
+  "updatedAt": "2026-12-07T08:01:37.574Z"
 }
