@@ -282,3 +282,34 @@ main's intentionally visually blank README is preserved byte-for-byte. No financ
 social, DNS, credentials, deploy enable flags or R1 receipt changes. Existing PR211
 remains the only candidate. No merge/deploy until applicable provider requirements
 and protected deploy/rollback gates are satisfied; exact-head CI is code evidence.
+
+## December 7 release-readiness reconciliation
+
+Owner explicitly authorized production release of the180/180/300-second timing
+policy in PR211 comment7480961856. No further owner timing approval is required.
+This does not establish current provider freshness/cache/privacy/removal/preview
+permission or authorize skipping the existing protected release gates.
+
+Owner's earlier comment7458359193 confirms the deploy flag is true and the current
+Cloudflare production view has100% traffic, Ready status and retained Ready versions.
+Treat those as owner-attested flag/visible-version evidence; do not reproduce private
+account identifiers or screenshots. They do not prove current CI token deployment
+scope or an actual rollback capability. Do not continue calling the flag unknown
+merely because this integration's variable-read endpoint is403.
+
+Reconciled main03a326f30e6d3fd6ef4778bbba7b32677d278127 without conflicts, including
+independent Blog/control-plane/search/GuideTemplate work. Blank README and prior
+font overflow repair are retained. The180/180/300 constants and immediate failure,
+activity, geoban, consent and no-store rules are unchanged.
+
+Normal read-only documentation requests on December7 could not reach the official
+Models API, privacy guidance or Cloudflare rollback pages in this runtime. This is
+a transport/access limitation, not proof of provider rejection. The previous public
+Help/HLS evidence does not resolve account-specific cache/removal/preview duties.
+No network, authentication or provider restriction was bypassed.
+
+No protected deployment or rollback was executed to probe credentials. Existing
+Worker deploy workflow remains gated and uses existing secrets; there is no new
+read-only provider-acceptance dispatch path. Current provider requirements and CI
+deploy/rollback capability remain the specific release blockers. The previous
+November deploy does not certify today's token scope or rollback compatibility.
