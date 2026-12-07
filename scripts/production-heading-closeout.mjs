@@ -13,7 +13,8 @@ const measure=()=>page.evaluate(()=>{const h=document.querySelector('.editorial-
 const normal=await measure();
 await h.evaluate(e=>{e.style.fontFamily='DejaVu Sans'});
 const fallback=await measure();
-for(const r of [normal,fallback])if(r.documentWidth>320||r.headingScroll>r.headingClient+2||r.canonical!==url)throw new Error('Production geometry/canonical acceptance failed');
+console.log(JSON.stringify({normal,fallback,expectedCanonical:url+'/'}));
+for(const r of [normal,fallback])if(r.documentWidth>320||r.headingScroll>r.headingClient+2||r.canonical!==url+'/')throw new Error('Production geometry/canonical acceptance failed');
 const reject=page.getByRole('button',{name:'Reject analytics',exact:true});
 if(await reject.isVisible())await reject.click();
 await fs.mkdir('evidence',{recursive:true});
