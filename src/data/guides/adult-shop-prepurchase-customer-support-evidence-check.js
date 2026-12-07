@@ -6,7 +6,7 @@ export default {
   "description": "A practical way to assess adult retailer support before checkout: verify contact routes, response expectations, policy clarity, privacy practices, and record-keeping.",
   "excerpt": "Support matters most when an order has a problem. Check how a retailer handles questions, what information it asks you to share, and whether its policies explain the next steps.",
   "publishedAt": "2026-10-31",
-  "updatedAt": "2026-10-31",
+  "updatedAt": "2026-12-07",
   "keyTakeaways": [
     "Verify that a retailer publishes a usable contact route and explains which issues it handles.",
     "Look for clear instructions for order, delivery, product, and account questions.",
@@ -67,7 +67,7 @@ export default {
     {
       "heading": "Protect personal information when asking for help",
       "paragraphs": [
-        "A support request should include enough detail to identify the issue, but not more personal information than necessary. Start with the order number or account reference if the retailer requests it. Do not send payment-card numbers, passwords, identity documents, or unrelated private details through ordinary email unless the retailer provides a specific, justified, and secure process. A legitimate support interaction should not require you to reveal account credentials.",
+        "A support request should include enough detail to identify the issue, but not more personal information than necessary. Start with the order number or account reference if the retailer requests it. Never share an account password with support; a claim that a process is secure does not create an exception. Do not send full payment-card credentials or identity documents through ordinary email. If a separate document-verification process is genuinely needed, independently confirm its purpose and secure route, and ask whether less revealing evidence will work.",
         "Check how the support form handles attachments and whether the retailer explains how submitted information is used. If you need to share a screenshot, inspect it first for visible names, addresses, browser tabs, or payment details. Keep copies of correspondence in a private location and avoid forwarding sensitive order messages to a shared account. These steps help limit unnecessary exposure without assuming that any retailer's system is perfectly secure."
       ],
       "bullets": [
