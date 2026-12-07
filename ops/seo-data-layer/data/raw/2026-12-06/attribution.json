@@ -1,0 +1,410 @@
+{
+  "collectedAt": "2026-12-07T05:35:38.075Z",
+  "receiverConnected": true,
+  "postbackJoinReady": true,
+  "diagnostics": {
+    "version": 1,
+    "since": "2026-11-12T05:23:11.967Z",
+    "observedPostbacks": 8,
+    "joinStatus": {
+      "matched": 3,
+      "missing_member_id": 4,
+      "click_not_found": 1
+    },
+    "unknownCurrency": 8,
+    "missingTransactionId": 6
+  },
+  "reportScope": "first-party AVCams click/postback attribution",
+  "totalClicks": 141,
+  "totalPostbacks": 21,
+  "matchedPostbacks": 4,
+  "unmatchedPostbacks": 17,
+  "duplicatePostbacks": 1,
+  "eventCounts": {
+    "member_registration": 5,
+    "age_verification": 5,
+    "purchase": 8,
+    "first_purchase": 2,
+    "member_verification": 1
+  },
+  "revenueByCurrency": {
+    "UNKNOWN": 267.56000000000006
+  },
+  "byP1": {
+    "avcams": {
+      "clicks": 7,
+      "postbacks": 0,
+      "matchedPostbacks": 0,
+      "eventCounts": {},
+      "revenueByCurrency": {}
+    },
+    "homepage": {
+      "clicks": 12,
+      "postbacks": 0,
+      "matchedPostbacks": 0,
+      "eventCounts": {},
+      "revenueByCurrency": {}
+    },
+    "how-stripchat-tokens-work": {
+      "clicks": 13,
+      "postbacks": 0,
+      "matchedPostbacks": 0,
+      "eventCounts": {},
+      "revenueByCurrency": {}
+    },
+    "stripchat-vs-chaturbate": {
+      "clicks": 8,
+      "postbacks": 0,
+      "matchedPostbacks": 0,
+      "eventCounts": {},
+      "revenueByCurrency": {}
+    },
+    "stripchat_alternatives": {
+      "clicks": 11,
+      "postbacks": 1,
+      "matchedPostbacks": 1,
+      "eventCounts": {
+        "age_verification": 1
+      },
+      "revenueByCurrency": {}
+    },
+    "stripchat_pricing": {
+      "clicks": 6,
+      "postbacks": 0,
+      "matchedPostbacks": 0,
+      "eventCounts": {},
+      "revenueByCurrency": {}
+    },
+    "stripchat-alternatives": {
+      "clicks": 34,
+      "postbacks": 2,
+      "matchedPostbacks": 2,
+      "eventCounts": {
+        "member_registration": 1,
+        "age_verification": 1
+      },
+      "revenueByCurrency": {}
+    },
+    "stripchat-vs-livejasmin": {
+      "clicks": 2,
+      "postbacks": 0,
+      "matchedPostbacks": 0,
+      "eventCounts": {},
+      "revenueByCurrency": {}
+    },
+    "stripchat-app": {
+      "clicks": 11,
+      "postbacks": 0,
+      "matchedPostbacks": 0,
+      "eventCounts": {},
+      "revenueByCurrency": {}
+    },
+    "best_free_live_cam_sites": {
+      "clicks": 1,
+      "postbacks": 0,
+      "matchedPostbacks": 0,
+      "eventCounts": {},
+      "revenueByCurrency": {}
+    },
+    "chaturbate-alternatives": {
+      "clicks": 8,
+      "postbacks": 0,
+      "matchedPostbacks": 0,
+      "eventCounts": {},
+      "revenueByCurrency": {}
+    },
+    "best-live-cam-sites": {
+      "clicks": 5,
+      "postbacks": 0,
+      "matchedPostbacks": 0,
+      "eventCounts": {},
+      "revenueByCurrency": {}
+    },
+    "best_live_cam_sites": {
+      "clicks": 6,
+      "postbacks": 0,
+      "matchedPostbacks": 0,
+      "eventCounts": {},
+      "revenueByCurrency": {}
+    },
+    "avcams_live_now": {
+      "clicks": 1,
+      "postbacks": 0,
+      "matchedPostbacks": 0,
+      "eventCounts": {},
+      "revenueByCurrency": {}
+    },
+    "live-cams": {
+      "clicks": 3,
+      "postbacks": 1,
+      "matchedPostbacks": 1,
+      "eventCounts": {
+        "age_verification": 1
+      },
+      "revenueByCurrency": {}
+    },
+    "stripchat-pricing": {
+      "clicks": 4,
+      "postbacks": 0,
+      "matchedPostbacks": 0,
+      "eventCounts": {},
+      "revenueByCurrency": {}
+    },
+    "best-free-live-cam-sites": {
+      "clicks": 3,
+      "postbacks": 0,
+      "matchedPostbacks": 0,
+      "eventCounts": {},
+      "revenueByCurrency": {}
+    },
+    "stripchat-private-shows": {
+      "clicks": 3,
+      "postbacks": 0,
+      "matchedPostbacks": 0,
+      "eventCounts": {},
+      "revenueByCurrency": {}
+    },
+    "xhamster": {
+      "clicks": 2,
+      "postbacks": 0,
+      "matchedPostbacks": 0,
+      "eventCounts": {},
+      "revenueByCurrency": {}
+    },
+    "become-a-cam-model": {
+      "clicks": 1,
+      "postbacks": 0,
+      "matchedPostbacks": 0,
+      "eventCounts": {},
+      "revenueByCurrency": {}
+    }
+  },
+  "byAffiliateSource": {
+    "avcams_model_signup": {
+      "clicks": 1,
+      "postbacks": 0,
+      "matchedPostbacks": 0,
+      "eventCounts": {},
+      "revenueByCurrency": {}
+    },
+    "homepage_live_now": {
+      "clicks": 6,
+      "postbacks": 0,
+      "matchedPostbacks": 0,
+      "eventCounts": {},
+      "revenueByCurrency": {}
+    },
+    "stripchat_tokens_hero": {
+      "clicks": 12,
+      "postbacks": 0,
+      "matchedPostbacks": 0,
+      "eventCounts": {},
+      "revenueByCurrency": {}
+    },
+    "comparison_stripchat_chaturbate_mid": {
+      "clicks": 2,
+      "postbacks": 0,
+      "matchedPostbacks": 0,
+      "eventCounts": {},
+      "revenueByCurrency": {}
+    },
+    "stripchat_alternatives_live_now": {
+      "clicks": 11,
+      "postbacks": 1,
+      "matchedPostbacks": 1,
+      "eventCounts": {
+        "age_verification": 1
+      },
+      "revenueByCurrency": {}
+    },
+    "stripchat_pricing_live_now": {
+      "clicks": 6,
+      "postbacks": 0,
+      "matchedPostbacks": 0,
+      "eventCounts": {},
+      "revenueByCurrency": {}
+    },
+    "stripchat_alternatives_hero": {
+      "clicks": 30,
+      "postbacks": 2,
+      "matchedPostbacks": 2,
+      "eventCounts": {
+        "member_registration": 1,
+        "age_verification": 1
+      },
+      "revenueByCurrency": {}
+    },
+    "stripchat_vs_livejasmin_hero": {
+      "clicks": 2,
+      "postbacks": 0,
+      "matchedPostbacks": 0,
+      "eventCounts": {},
+      "revenueByCurrency": {}
+    },
+    "stripchat_app_hero": {
+      "clicks": 10,
+      "postbacks": 0,
+      "matchedPostbacks": 0,
+      "eventCounts": {},
+      "revenueByCurrency": {}
+    },
+    "best_free_live_cams_live_now": {
+      "clicks": 1,
+      "postbacks": 0,
+      "matchedPostbacks": 0,
+      "eventCounts": {},
+      "revenueByCurrency": {}
+    },
+    "chaturbate_alternatives_hero": {
+      "clicks": 6,
+      "postbacks": 0,
+      "matchedPostbacks": 0,
+      "eventCounts": {},
+      "revenueByCurrency": {}
+    },
+    "chaturbate_alternatives_mid": {
+      "clicks": 2,
+      "postbacks": 0,
+      "matchedPostbacks": 0,
+      "eventCounts": {},
+      "revenueByCurrency": {}
+    },
+    "comparison_stripchat_chaturbate_hero": {
+      "clicks": 5,
+      "postbacks": 0,
+      "matchedPostbacks": 0,
+      "eventCounts": {},
+      "revenueByCurrency": {}
+    },
+    "best_live_cam_sites_hero": {
+      "clicks": 5,
+      "postbacks": 0,
+      "matchedPostbacks": 0,
+      "eventCounts": {},
+      "revenueByCurrency": {}
+    },
+    "best_live_cam_sites_live_now": {
+      "clicks": 6,
+      "postbacks": 0,
+      "matchedPostbacks": 0,
+      "eventCounts": {},
+      "revenueByCurrency": {}
+    },
+    "avcams_hero": {
+      "clicks": 5,
+      "postbacks": 0,
+      "matchedPostbacks": 0,
+      "eventCounts": {},
+      "revenueByCurrency": {}
+    },
+    "avcams_live_models": {
+      "clicks": 1,
+      "postbacks": 0,
+      "matchedPostbacks": 0,
+      "eventCounts": {},
+      "revenueByCurrency": {}
+    },
+    "stripchat_alternatives_avcams_card": {
+      "clicks": 4,
+      "postbacks": 0,
+      "matchedPostbacks": 0,
+      "eventCounts": {},
+      "revenueByCurrency": {}
+    },
+    "livecams_hero": {
+      "clicks": 3,
+      "postbacks": 1,
+      "matchedPostbacks": 1,
+      "eventCounts": {
+        "age_verification": 1
+      },
+      "revenueByCurrency": {}
+    },
+    "stripchat_pricing_hero": {
+      "clicks": 4,
+      "postbacks": 0,
+      "matchedPostbacks": 0,
+      "eventCounts": {},
+      "revenueByCurrency": {}
+    },
+    "homepage_hero": {
+      "clicks": 6,
+      "postbacks": 0,
+      "matchedPostbacks": 0,
+      "eventCounts": {},
+      "revenueByCurrency": {}
+    },
+    "best_free_live_cams_hero": {
+      "clicks": 3,
+      "postbacks": 0,
+      "matchedPostbacks": 0,
+      "eventCounts": {},
+      "revenueByCurrency": {}
+    },
+    "comparison_stripchat_chaturbate_bottom": {
+      "clicks": 1,
+      "postbacks": 0,
+      "matchedPostbacks": 0,
+      "eventCounts": {},
+      "revenueByCurrency": {}
+    },
+    "stripchat_private_shows_bottom": {
+      "clicks": 2,
+      "postbacks": 0,
+      "matchedPostbacks": 0,
+      "eventCounts": {},
+      "revenueByCurrency": {}
+    },
+    "xhamster_alternative_top": {
+      "clicks": 1,
+      "postbacks": 0,
+      "matchedPostbacks": 0,
+      "eventCounts": {},
+      "revenueByCurrency": {}
+    },
+    "stripchat_tokens_mid": {
+      "clicks": 1,
+      "postbacks": 0,
+      "matchedPostbacks": 0,
+      "eventCounts": {},
+      "revenueByCurrency": {}
+    },
+    "stripchat_private_shows_hero": {
+      "clicks": 1,
+      "postbacks": 0,
+      "matchedPostbacks": 0,
+      "eventCounts": {},
+      "revenueByCurrency": {}
+    },
+    "xhamster_alternative_mid": {
+      "clicks": 1,
+      "postbacks": 0,
+      "matchedPostbacks": 0,
+      "eventCounts": {},
+      "revenueByCurrency": {}
+    },
+    "avcams_search_gaming": {
+      "clicks": 1,
+      "postbacks": 0,
+      "matchedPostbacks": 0,
+      "eventCounts": {},
+      "revenueByCurrency": {}
+    },
+    "become_model_hero": {
+      "clicks": 1,
+      "postbacks": 0,
+      "matchedPostbacks": 0,
+      "eventCounts": {},
+      "revenueByCurrency": {}
+    },
+    "stripchat_app_mid": {
+      "clicks": 1,
+      "postbacks": 0,
+      "matchedPostbacks": 0,
+      "eventCounts": {},
+      "revenueByCurrency": {}
+    }
+  },
+  "byExperiment": {},
+  "updatedAt": "2026-12-07T03:57:59.196Z"
+}
