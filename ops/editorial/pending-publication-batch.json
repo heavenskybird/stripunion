@@ -1,37 +1,37 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T00:41:40.679Z",
+  "generatedAt": "2026-12-07T02:31:25.930Z",
   "targetCount": 5,
   "count": 5,
   "carryoverCount": 0,
   "generatedCount": 5,
   "artifactFiles": [
-    "ops/editorial/content-artifacts/dating-platform-profile-visit-trace-visibility-review.json",
-    "ops/editorial/content-artifacts/adult-platform-email-magic-link-session-boundary-review.json",
-    "ops/editorial/content-artifacts/creator-platform-member-self-service-account-controls-fit.json",
-    "ops/editorial/content-artifacts/vr-platform-library-ownership-and-license-scope-decision.json",
-    "ops/editorial/content-artifacts/adult-anime-game-version-and-save-continuity-choice.json"
+    "ops/editorial/content-artifacts/free-video-content-removal-process-clarity.json",
+    "ops/editorial/content-artifacts/adult-games-project-roadmap-scope-check.json",
+    "ops/editorial/content-artifacts/adult-shop-post-purchase-document-access.json",
+    "ops/editorial/content-artifacts/premium-video-account-access-without-viewing-device.json",
+    "ops/editorial/content-artifacts/adult-platform-security-notice-channel-fit.json"
   ],
   "guideFiles": [
-    "src/data/guides/dating-platform-profile-visit-trace-visibility-review.js",
-    "src/data/guides/adult-platform-email-magic-link-session-boundary-review.js",
-    "src/data/guides/creator-platform-member-self-service-account-controls-fit.js",
-    "src/data/guides/vr-platform-library-ownership-and-license-scope-decision.js",
-    "src/data/guides/adult-anime-game-version-and-save-continuity-choice.js"
+    "src/data/guides/free-video-platform-content-removal-process-clarity.js",
+    "src/data/guides/adult-games-project-roadmap-scope-check.js",
+    "src/data/guides/adult-shop-post-purchase-document-access.js",
+    "src/data/guides/premium-video-account-access-without-viewing-device.js",
+    "src/data/guides/adult-platform-security-notice-channel-fit.js"
   ],
   "categories": [
-    "dating-hookups",
-    "privacy-safety-payment",
-    "creator-platforms",
-    "vr-ar",
-    "hentai-anime"
+    "free-videos",
+    "adult-games",
+    "adult-shops",
+    "premium-videos",
+    "privacy-safety-payment"
   ],
   "backlogIds": [
-    "dating-platform-profile-visit-trace-visibility-review",
-    "adult-platform-email-magic-link-session-boundary-review",
-    "creator-platform-member-self-service-account-controls-fit",
-    "vr-platform-library-ownership-and-license-scope-decision",
-    "adult-anime-game-version-and-save-continuity-choice"
+    "free-video-content-removal-process-clarity",
+    "adult-games-project-roadmap-scope-check",
+    "adult-shop-post-purchase-document-access",
+    "premium-video-account-access-without-viewing-device",
+    "adult-platform-security-notice-channel-fit"
   ],
   "skippedCarryover": [],
   "growthIntelligence": {
@@ -43,6 +43,5 @@
     "ctaSignalCount": 0,
     "behaviorSignalCount": 0
   },
-  "r1CycleId": "47723885781",
-  "phase": "closed"
+  "r1CycleId": "47735968599"
 }
