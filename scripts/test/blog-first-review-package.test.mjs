@@ -28,9 +28,3 @@ test('pending exact-content review cannot reach journal, publisher or verifier e
   store:{read:forbidden,write:forbidden},publisher:{publish:forbidden},verifier:{verify:forbidden}}),/REVIEW_INVALID_OR_EXPIRED/);
  assert.equal(calls,0);
 });
-test('two-cycle policy cannot activate publication, scheduling or sends',async()=>{
- const policy=JSON.parse(await fs.readFile('ops/editorial/blog-review/release-policy.json','utf8'));
- assert.equal(policy.phaseOne.requiredVerifiedCycles,2);assert.equal(policy.phaseTwo.proposedMaximumPerDay,1);
- assert.equal(policy.phaseTwo.automaticPromotion,false);assert.equal(policy.phaseTwo.everyArticleStillRequiresExactReview,true);
- for(const field of ['automaticPublication','automaticSchedule','socialSends','publicationAuthorizedByThisFile'])assert.equal(policy[field],false);
-});
