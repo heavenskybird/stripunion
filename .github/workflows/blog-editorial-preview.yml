@@ -47,6 +47,8 @@ jobs:
           WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
           GH_TOKEN: ${{ github.token }}
           BLOG_PUBLISH_ENABLED: 'false'
+          BLOG_OPERATOR_PUBLISH_ENABLED: ${{ vars.BLOG_PUBLISH_ENABLED || 'false' }}
+          BLOG_AUTHORIZED_REVIEWERS: ${{ vars.BLOG_AUTHORIZED_REVIEWERS || '' }}
         run: node scripts/blog-readonly-readiness.mjs
       - uses: actions/upload-artifact@v4
         if: always()
