@@ -148,7 +148,9 @@
       "members": [
         {
           "slug": "adult-shop-customer-support-escalation-prepurchase-check",
-          "sourceSha256": "eeb5e24b3fdf9c8ea9f95fb64cb6f555c5f44f37b022969e2107cb279b5adbe4"
+          "sourceSha256": "76e966d6408d9420e57213cc34358f1169f2bf1556f5649a9767219f1874cb6b",
+          "lastReviewedAt": "2026-12-07",
+          "reviewNote": "Removed a credential-sharing exception after primary-source safety review. The pre-purchase support intent and cluster membership are unchanged."
         },
         {
           "slug": "adult-shop-customer-support-preorder-readiness",
@@ -164,7 +166,9 @@
         },
         {
           "slug": "adult-shop-prepurchase-customer-support-evidence-check",
-          "sourceSha256": "86ba8d7e4a270c13032722895d9bf6bcc1527116789753f699e1048e6ee734c7"
+          "sourceSha256": "c2e2c74f85743d4fd976c7befb0f5bde2156fbf12142272e62affae03ee4d35f",
+          "lastReviewedAt": "2026-12-07",
+          "reviewNote": "Removed a credential-sharing exception after primary-source safety review. The pre-purchase support intent and cluster membership are unchanged."
         }
       ],
       "nextAction": "EDITORIAL_CONSOLIDATION_REVIEW_NO_AUTOMATIC_URL_CHANGE"
