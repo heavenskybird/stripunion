@@ -1,37 +1,37 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-08T20:24:13.851Z",
+  "generatedAt": "2026-12-08T22:31:50.688Z",
   "targetCount": 5,
   "count": 5,
   "carryoverCount": 0,
   "generatedCount": 5,
   "artifactFiles": [
-    "ops/editorial/content-artifacts/dating-platform-membership-use-pattern-decision.json",
-    "ops/editorial/content-artifacts/webmaster-affiliate-program-decision-scenario-matrix.json",
-    "ops/editorial/content-artifacts/adult-anime-platform-post-signup-data-boundary-audit.json",
-    "ops/editorial/content-artifacts/free-video-platform-session-transition-workflow.json",
-    "ops/editorial/content-artifacts/adult-games-storefront-content-access-boundary-workbook.json"
+    "ops/editorial/content-artifacts/adult-shop-warranty-registration-planning.json",
+    "ops/editorial/content-artifacts/vr-platform-library-metadata-comparison.json",
+    "ops/editorial/content-artifacts/affiliate-team-reporting-access-boundaries.json",
+    "ops/editorial/content-artifacts/dating-profile-verification-claim-scope-review.json",
+    "ops/editorial/content-artifacts/adult-platform-wallet-transaction-record-boundaries.json"
   ],
   "guideFiles": [
-    "src/data/guides/dating-platform-membership-use-pattern-decision.js",
-    "src/data/guides/webmaster-affiliate-program-decision-scenario-matrix.js",
-    "src/data/guides/adult-anime-platform-post-signup-data-boundary-audit.js",
-    "src/data/guides/free-video-platform-session-transition-workflow.js",
-    "src/data/guides/adult-games-storefront-content-access-boundary-workbook.js"
+    "src/data/guides/adult-shop-warranty-registration-planning.js",
+    "src/data/guides/vr-platform-library-metadata-comparison.js",
+    "src/data/guides/affiliate-team-reporting-access-boundaries.js",
+    "src/data/guides/dating-profile-verification-claim-scope-review.js",
+    "src/data/guides/adult-platform-wallet-transaction-record-boundaries.js"
   ],
   "categories": [
-    "dating-hookups",
+    "adult-shops",
+    "vr-ar",
     "webmaster-affiliate",
-    "hentai-anime",
-    "free-videos",
-    "adult-games"
+    "dating-hookups",
+    "privacy-safety-payment"
   ],
   "backlogIds": [
-    "dating-platform-membership-use-pattern-decision",
-    "webmaster-affiliate-program-decision-scenario-matrix",
-    "adult-anime-platform-post-signup-data-boundary-audit",
-    "free-video-platform-session-transition-workflow",
-    "adult-games-storefront-content-access-boundary-workbook"
+    "adult-shop-warranty-registration-planning",
+    "vr-platform-library-metadata-comparison",
+    "affiliate-team-reporting-access-boundaries",
+    "dating-profile-verification-claim-scope-review",
+    "adult-platform-wallet-transaction-record-boundaries"
   ],
   "skippedCarryover": [],
   "growthIntelligence": {
@@ -43,6 +43,5 @@
     "ctaSignalCount": 0,
     "behaviorSignalCount": 0
   },
-  "r1CycleId": "48152919386",
-  "phase": "closed"
+  "r1CycleId": "48176990157"
 }
