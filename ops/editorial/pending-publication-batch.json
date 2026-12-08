@@ -1,37 +1,37 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-08T13:41:02.689Z",
+  "generatedAt": "2026-12-08T16:41:29.900Z",
   "targetCount": 5,
   "count": 5,
   "carryoverCount": 0,
   "generatedCount": 5,
   "artifactFiles": [
-    "ops/editorial/content-artifacts/premium-video-ad-free-plan-scope-audit.json",
-    "ops/editorial/content-artifacts/vr-adult-platform-app-update-dependency-audit.json",
-    "ops/editorial/content-artifacts/free-video-embedded-host-responsibility-check.json",
-    "ops/editorial/content-artifacts/adult-games-optional-network-dependency-comparison.json",
-    "ops/editorial/content-artifacts/adult-shop-variant-stock-claim-comparison.json"
+    "ops/editorial/content-artifacts/hentai-anime-official-release-records-check.json",
+    "ops/editorial/content-artifacts/premium-video-membership-plan-switch-evidence-log.json",
+    "ops/editorial/content-artifacts/live-cam-platform-listing-context-comparison.json",
+    "ops/editorial/content-artifacts/creator-platform-business-record-reconciliation-routine.json",
+    "ops/editorial/content-artifacts/adult-platform-password-recovery-channel-loss-plan.json"
   ],
   "guideFiles": [
-    "src/data/guides/premium-video-ad-free-plan-scope-audit.js",
-    "src/data/guides/vr-adult-platform-app-update-dependency-audit.js",
-    "src/data/guides/free-video-embedded-host-responsibility-check.js",
-    "src/data/guides/adult-games-optional-network-dependency-comparison.js",
-    "src/data/guides/adult-shop-variant-stock-claim-comparison.js"
+    "src/data/guides/hentai-anime-official-release-records-check.js",
+    "src/data/guides/premium-video-membership-plan-switch-evidence-log.js",
+    "src/data/guides/live-cam-platform-listing-context-comparison.js",
+    "src/data/guides/creator-platform-business-record-reconciliation-routine.js",
+    "src/data/guides/adult-platform-password-recovery-channel-loss-plan.js"
   ],
   "categories": [
+    "hentai-anime",
     "premium-videos",
-    "vr-ar",
-    "free-videos",
-    "adult-games",
-    "adult-shops"
+    "live-cams",
+    "creator-platforms",
+    "privacy-safety-payment"
   ],
   "backlogIds": [
-    "premium-video-ad-free-plan-scope-audit",
-    "vr-adult-platform-app-update-dependency-audit",
-    "free-video-embedded-host-responsibility-check",
-    "adult-games-optional-network-dependency-comparison",
-    "adult-shop-variant-stock-claim-comparison"
+    "hentai-anime-official-release-records-check",
+    "premium-video-membership-plan-switch-evidence-log",
+    "live-cam-platform-listing-context-comparison",
+    "creator-platform-business-record-reconciliation-routine",
+    "adult-platform-password-recovery-channel-loss-plan"
   ],
   "skippedCarryover": [],
   "growthIntelligence": {
@@ -43,6 +43,5 @@
     "ctaSignalCount": 0,
     "behaviorSignalCount": 0
   },
-  "r1CycleId": "48072433571",
-  "phase": "closed"
+  "r1CycleId": "48108639880"
 }
