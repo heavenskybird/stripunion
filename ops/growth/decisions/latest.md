@@ -1,6 +1,6 @@
 # Growth Brain v2 — Decision Plan
 
-Generated: 2026-12-07T14:53:25.618Z
+Generated: 2026-12-08T11:58:37.602Z
 
 Governor: {"authorityMode":"shadow","publicationTargetPerHour":5,"publicationHardMaxPerHour":5,"minimumAcceptedPublicationsPerHour":1,"maxConcurrentExperiments":1,"minimumEditorialWords":700,"duplicateSimilarityBlockThreshold":0.42,"highRiskActionsAutoImplemented":false,"fillerContentAllowed":false,"qualityGateCanReduceOutput":true,"rule":"Targets are ceilings/objectives, never permission to ship thin, duplicative, unsupported or cannibalizing content."}
 
@@ -13,38 +13,38 @@ Revenue: business reporting USD (owner confirmed); confirmed scoped USD commissi
 - **CREATE** · 100 · sexlike real · eligible=true · risk=low · confidence=low · evaluate a new on-site guide against the content inventory
 - **UPDATE** · 100 · Stripchat mobile experience · eligible=true · risk=low · confidence=medium · refresh existing /stripchat-app landing page using clustered search evidence
 - **CREATE** · 100 · adult anime game · eligible=true · risk=low · confidence=low · evaluate a new on-site guide against the content inventory
-- **CREATE** · 100 · anime sex game · eligible=true · risk=low · confidence=low · evaluate a new on-site guide against the content inventory
+- **UPDATE** · 100 · Chaturbate review · eligible=true · risk=low · confidence=medium · refresh existing /chaturbate landing page using clustered search evidence
 - **CREATE** · 100 · hentai play · eligible=true · risk=low · confidence=low · evaluate a new on-site guide against the content inventory
 - **UPDATE** · 100 · LiveJasmin review · eligible=true · risk=low · confidence=medium · refresh existing /livejasmin landing page using clustered search evidence
 - **UPDATE** · 100 · Stripchat alternatives · eligible=true · risk=low · confidence=medium · refresh existing /stripchat-alternatives landing page using clustered search evidence
-- **CREATE** · 94 · adult anime apps · eligible=true · risk=low · confidence=low · evaluate a new on-site guide against the content inventory
-- **CREATE** · 91 · anime adult game · eligible=true · risk=low · confidence=low · evaluate a new on-site guide against the content inventory
-- **CREATE** · 88 · hentai websites · eligible=true · risk=low · confidence=low · evaluate a new on-site guide against the content inventory
-- **CREATE** · 85 · adult anime app · eligible=true · risk=low · confidence=low · evaluate a new on-site guide against the content inventory
+- **CREATE** · 97 · anime sex game · eligible=true · risk=low · confidence=low · evaluate a new on-site guide against the content inventory
+- **CREATE** · 92 · adult anime apps · eligible=true · risk=low · confidence=low · evaluate a new on-site guide against the content inventory
+- **CREATE** · 88 · anime adult game · eligible=true · risk=low · confidence=low · evaluate a new on-site guide against the content inventory
+- **CREATE** · 85 · hentai websites · eligible=true · risk=low · confidence=low · evaluate a new on-site guide against the content inventory
 - **HOLD** · 84 · confirmed USD affiliate commission · eligible=false · risk=medium · confidence=source-observed · Reconcile authenticated provider periods and commission semantics before revenue-based expansion; do not optimize fabricated EPC.
-- **CREATE** · 81 · anime nude game · eligible=true · risk=low · confidence=low · evaluate a new on-site guide against the content inventory
+- **CREATE** · 82 · adult anime app · eligible=true · risk=low · confidence=low · evaluate a new on-site guide against the content inventory
 - **HOLD** · 80 · unexplained historical postbacks · eligible=false · risk=medium · confidence=observed-unknown · Retain unmatched history and request source evidence; deployed diagnostics do not explain uncovered historical events.
-- **CREATE** · 80 · anime adult games · eligible=true · risk=low · confidence=low · evaluate a new on-site guide against the content inventory
-- **CREATE** · 76 · anime sex games · eligible=true · risk=low · confidence=low · evaluate a new on-site guide against the content inventory
+- **CREATE** · 78 · anime nude game · eligible=true · risk=low · confidence=low · evaluate a new on-site guide against the content inventory
+- **CREATE** · 77 · anime adult games · eligible=true · risk=low · confidence=low · evaluate a new on-site guide against the content inventory
 - **CREATE** · 75 · freelivecam · eligible=true · risk=low · confidence=medium · evaluate a new on-site guide against the content inventory
 - **UPDATE** · 74 · stripchat-alternatives · eligible=true · risk=low · confidence=joined-event-observed · Preserve and review this existing page-key funnel with joined partner events; do not create a duplicate page or claim paid revenue. URL mapping and commercial fit require review.
-- **CREATE** · 72 · vr adult · eligible=true · risk=low · confidence=low · evaluate a new on-site guide against the content inventory
-- **UPDATE** · 69 · SexLikeReal review · eligible=true · risk=low · confidence=low · refresh existing /sexlikereal landing page using clustered search evidence
-- **UPDATE** · 68 · Chaturbate review · eligible=true · risk=low · confidence=medium · refresh existing /chaturbate landing page using clustered search evidence
+- **CREATE** · 73 · anime sex games · eligible=true · risk=low · confidence=low · evaluate a new on-site guide against the content inventory
+- **CREATE** · 69 · vr adult · eligible=true · risk=low · confidence=low · evaluate a new on-site guide against the content inventory
+- **UPDATE** · 66 · SexLikeReal review · eligible=true · risk=low · confidence=low · refresh existing /sexlikereal landing page using clustered search evidence
 - **BUILD_AUTHORITY** · 62 · blog.stripunion.com · eligible=true · risk=low · confidence=medium · Create link-worthy research/comparison assets and pursue legitimate partner/editorial citations; do not use paid link farms or bulk directory spam.
 - **BUILD_AUTHORITY** · 62 · stripunion.com · eligible=true · risk=low · confidence=medium · Create link-worthy research/comparison assets and pursue legitimate partner/editorial citations; do not use paid link farms or bulk directory spam.
-- **CREATE** · 60 · hentai sites · eligible=true · risk=low · confidence=medium · evaluate a new on-site guide against the content inventory
 - **CREATE** · 59 · avcams · eligible=true · risk=low · confidence=low · evaluate an AVCams-conversion guide against the current content inventory
-- **CREATE** · 57 · hentai streaming sites · eligible=true · risk=low · confidence=low · evaluate a new on-site guide against the content inventory
-- **CREATE** · 55 · anime 18 + game · eligible=true · risk=low · confidence=low · evaluate a new on-site guide against the content inventory
+- **CREATE** · 57 · hentai sites · eligible=true · risk=low · confidence=medium · evaluate a new on-site guide against the content inventory
+- **CREATE** · 55 · hentai streaming sites · eligible=true · risk=low · confidence=low · evaluate a new on-site guide against the content inventory
+- **CREATE** · 55 · nude anime game · eligible=true · risk=low · confidence=low · evaluate a new on-site guide against the content inventory
 - **UPDATE** · 54 · xHamster review · eligible=true · risk=low · confidence=low · refresh existing /xhamster landing page using clustered search evidence
+- **CREATE** · 51 · anime 18 + game · eligible=true · risk=low · confidence=low · evaluate a new on-site guide against the content inventory
 - **OBSERVE** · 45 · blog.stripunion.com · eligible=false · risk=low · confidence=observed · Official consent-respecting GA4 host stages; no invented user join or automatic publishing authority.
 - **OBSERVE** · 45 · stripunion.com · eligible=false · risk=low · confidence=observed · Official consent-respecting GA4 host stages; no invented user join or automatic publishing authority.
-- **CREATE** · 45 · swxlikereal · eligible=true · risk=low · confidence=low · evaluate a new on-site guide against the content inventory
-- **CREATE** · 45 · adult anime games · eligible=true · risk=low · confidence=low · evaluate a new on-site guide against the content inventory
 - **HOLD** · 42 · avcams · eligible=false · risk=low · confidence=insufficient · Clicks alone are not a qualified conversion or revenue winner; preserve the page key and collect same-window evidence.
 - **HOLD** · 42 · avcams_live_now · eligible=false · risk=low · confidence=insufficient · Clicks alone are not a qualified conversion or revenue winner; preserve the page key and collect same-window evidence.
 - **HOLD** · 42 · become-a-cam-model · eligible=false · risk=low · confidence=insufficient · Clicks alone are not a qualified conversion or revenue winner; preserve the page key and collect same-window evidence.
 - **HOLD** · 42 · best_free_live_cam_sites · eligible=false · risk=low · confidence=insufficient · Clicks alone are not a qualified conversion or revenue winner; preserve the page key and collect same-window evidence.
 - **HOLD** · 42 · best_live_cam_sites · eligible=false · risk=low · confidence=insufficient · Clicks alone are not a qualified conversion or revenue winner; preserve the page key and collect same-window evidence.
 - **HOLD** · 42 · best-free-live-cam-sites · eligible=false · risk=low · confidence=insufficient · Clicks alone are not a qualified conversion or revenue winner; preserve the page key and collect same-window evidence.
+- **HOLD** · 42 · best-live-cam-sites · eligible=false · risk=low · confidence=insufficient · Clicks alone are not a qualified conversion or revenue winner; preserve the page key and collect same-window evidence.
