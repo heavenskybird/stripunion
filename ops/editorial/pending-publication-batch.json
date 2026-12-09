@@ -1,37 +1,37 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T21:46:09.666Z",
+  "generatedAt": "2026-12-09T22:40:41.066Z",
   "targetCount": 5,
   "count": 5,
   "carryoverCount": 0,
   "generatedCount": 5,
   "artifactFiles": [
-    "ops/editorial/content-artifacts/adult-platform-payment-records-by-purpose-plan.json",
-    "ops/editorial/content-artifacts/live-cam-platform-spend-prompt-clarity-test.json",
-    "ops/editorial/content-artifacts/dating-platform-external-share-profile-boundary-review.json",
-    "ops/editorial/content-artifacts/creator-platform-net-earnings-line-item-audit.json",
-    "ops/editorial/content-artifacts/premium-video-preview-playback-evaluation-workflow.json"
+    "ops/editorial/content-artifacts/affiliate-rate-metric-denominator-audit.json",
+    "ops/editorial/content-artifacts/free-video-catalog-sampling-workbook.json",
+    "ops/editorial/content-artifacts/adult-games-interaction-evidence-shortlist.json",
+    "ops/editorial/content-artifacts/adult-shop-product-supply-continuity-planner.json",
+    "ops/editorial/content-artifacts/vr-platform-discovery-off-headset-evidence-check.json"
   ],
   "guideFiles": [
-    "src/data/guides/adult-platform-payment-records-by-purpose-plan.js",
-    "src/data/guides/live-cam-platform-spend-prompt-clarity-test.js",
-    "src/data/guides/dating-platform-external-share-profile-boundary-review.js",
-    "src/data/guides/creator-platform-net-earnings-line-item-audit.js",
-    "src/data/guides/premium-video-preview-playback-evaluation-workflow.js"
+    "src/data/guides/affiliate-rate-metric-denominator-audit.js",
+    "src/data/guides/free-video-catalog-sampling-workbook.js",
+    "src/data/guides/adult-games-interaction-evidence-shortlist.js",
+    "src/data/guides/adult-shop-product-supply-continuity-planner.js",
+    "src/data/guides/vr-platform-discovery-off-headset-evidence-check.js"
   ],
   "categories": [
-    "privacy-safety-payment",
-    "live-cams",
-    "dating-hookups",
-    "creator-platforms",
-    "premium-videos"
+    "webmaster-affiliate",
+    "free-videos",
+    "adult-games",
+    "adult-shops",
+    "vr-ar"
   ],
   "backlogIds": [
-    "adult-platform-payment-records-by-purpose-plan",
-    "live-cam-platform-spend-prompt-clarity-test",
-    "dating-platform-external-share-profile-boundary-review",
-    "creator-platform-net-earnings-line-item-audit",
-    "premium-video-preview-playback-evaluation-workflow"
+    "affiliate-rate-metric-denominator-audit",
+    "free-video-catalog-sampling-workbook",
+    "adult-games-interaction-evidence-shortlist",
+    "adult-shop-product-supply-continuity-planner",
+    "vr-platform-discovery-off-headset-evidence-check"
   ],
   "skippedCarryover": [],
   "growthIntelligence": {
@@ -43,6 +43,5 @@
     "ctaSignalCount": 0,
     "behaviorSignalCount": 0
   },
-  "r1CycleId": "48412519264",
-  "phase": "closed"
+  "r1CycleId": "48422400858"
 }
