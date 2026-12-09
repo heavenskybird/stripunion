@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-08T11:58:37.286Z",
+  "generatedAt": "2026-12-09T12:58:51.668Z",
   "scope": "tracked Astro pages plus indexable data-driven reviews; WordPress draft inventory remains separate",
   "sources": {
-    "gsc": "2026-12-08T11:55:09.264Z",
-    "bing": "2026-12-08T11:55:30.785Z",
+    "gsc": "2026-12-09T12:55:34.530Z",
+    "bing": "2026-12-09T12:55:54.594Z",
     "wordpressDrafts": {
       "status": "unavailable",
       "reason": "No authenticated WordPress draft-listing connector or repository export is available."
@@ -37,7 +37,7 @@
         "wordCount": 716,
         "headings": 10,
         "links": 9,
-        "queryImpressions": 2141
+        "queryImpressions": 2255
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready",
@@ -63,7 +63,7 @@
         "wordCount": 748,
         "headings": 8,
         "links": 9,
-        "queryImpressions": 4874
+        "queryImpressions": 5064
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready",
@@ -89,7 +89,7 @@
         "wordCount": 341,
         "headings": 5,
         "links": 9,
-        "queryImpressions": 2012
+        "queryImpressions": 2093
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready",
@@ -115,7 +115,7 @@
         "wordCount": 437,
         "headings": 5,
         "links": 7,
-        "queryImpressions": 377
+        "queryImpressions": 397
       },
       "candidateType": "update data-driven review",
       "qualityGate": "review-ready",
@@ -167,7 +167,7 @@
         "wordCount": 336,
         "headings": 6,
         "links": 6,
-        "queryImpressions": 2526
+        "queryImpressions": 2677
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready",
@@ -193,7 +193,7 @@
         "wordCount": 751,
         "headings": 7,
         "links": 5,
-        "queryImpressions": 628
+        "queryImpressions": 685
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready",
@@ -219,7 +219,7 @@
         "wordCount": 516,
         "headings": 7,
         "links": 3,
-        "queryImpressions": 954
+        "queryImpressions": 1031
       },
       "candidateType": "update data-driven review",
       "qualityGate": "review-ready",
@@ -245,7 +245,7 @@
         "wordCount": 434,
         "headings": 7,
         "links": 3,
-        "queryImpressions": 1099
+        "queryImpressions": 1139
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready",
@@ -271,7 +271,7 @@
         "wordCount": 725,
         "headings": 7,
         "links": 3,
-        "queryImpressions": 705
+        "queryImpressions": 717
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready",
@@ -297,7 +297,7 @@
         "wordCount": 283,
         "headings": 5,
         "links": 3,
-        "queryImpressions": 270
+        "queryImpressions": 278
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "needs editorial review",
@@ -323,7 +323,7 @@
         "wordCount": 229,
         "headings": 4,
         "links": 2,
-        "queryImpressions": 401
+        "queryImpressions": 443
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "needs editorial review",
@@ -349,7 +349,7 @@
         "wordCount": 293,
         "headings": 4,
         "links": 3,
-        "queryImpressions": 645
+        "queryImpressions": 667
       },
       "candidateType": "update data-driven review",
       "qualityGate": "needs editorial review",
@@ -375,7 +375,7 @@
         "wordCount": 364,
         "headings": 5,
         "links": 0,
-        "queryImpressions": 519
+        "queryImpressions": 529
       },
       "candidateType": "update data-driven review",
       "qualityGate": "review-ready",
@@ -401,11 +401,37 @@
         "wordCount": 352,
         "headings": 4,
         "links": 3,
-        "queryImpressions": 124
+        "queryImpressions": 128
       },
       "candidateType": "update data-driven review",
       "qualityGate": "review-ready",
       "rank": 15
+    },
+    {
+      "route": "/about",
+      "title": "StripUnion helps adults compare platforms before clicking out.",
+      "cluster": "guides",
+      "score": 70,
+      "contentSource": "astro-page",
+      "scorecard": {
+        "commercialIntent": 5,
+        "keywordOpportunity": 3,
+        "uniqueness": 5,
+        "freshnessSignal": 2,
+        "overlapRisk": 0,
+        "internalLinkPotential": 0,
+        "affiliateRelevance": 2,
+        "contentCompleteness": 2
+      },
+      "signals": {
+        "wordCount": 150,
+        "headings": 3,
+        "links": 0,
+        "queryImpressions": 25
+      },
+      "candidateType": "update existing Astro page",
+      "qualityGate": "needs editorial review",
+      "rank": 16
     },
     {
       "route": "/become-a-cam-model",
@@ -427,11 +453,11 @@
         "wordCount": 929,
         "headings": 7,
         "links": 3,
-        "queryImpressions": 156
+        "queryImpressions": 165
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready",
-      "rank": 16
+      "rank": 17
     },
     {
       "route": "/stripchat-app",
@@ -453,11 +479,11 @@
         "wordCount": 555,
         "headings": 7,
         "links": 3,
-        "queryImpressions": 2777
+        "queryImpressions": 2882
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready",
-      "rank": 17
+      "rank": 18
     },
     {
       "route": "/live-cams",
@@ -479,11 +505,11 @@
         "wordCount": 197,
         "headings": 3,
         "links": 6,
-        "queryImpressions": 193
+        "queryImpressions": 197
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "needs editorial review",
-      "rank": 18
+      "rank": 19
     },
     {
       "route": "/stripcash-affiliate-program",
@@ -505,36 +531,10 @@
         "wordCount": 491,
         "headings": 8,
         "links": 5,
-        "queryImpressions": 323
+        "queryImpressions": 352
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready",
-      "rank": 19
-    },
-    {
-      "route": "/about",
-      "title": "StripUnion helps adults compare platforms before clicking out.",
-      "cluster": "guides",
-      "score": 66,
-      "contentSource": "astro-page",
-      "scorecard": {
-        "commercialIntent": 5,
-        "keywordOpportunity": 2,
-        "uniqueness": 5,
-        "freshnessSignal": 2,
-        "overlapRisk": 0,
-        "internalLinkPotential": 0,
-        "affiliateRelevance": 2,
-        "contentCompleteness": 2
-      },
-      "signals": {
-        "wordCount": 150,
-        "headings": 3,
-        "links": 0,
-        "queryImpressions": 23
-      },
-      "candidateType": "update existing Astro page",
-      "qualityGate": "needs editorial review",
       "rank": 20
     },
     {
@@ -741,7 +741,7 @@
         "wordCount": 716,
         "headings": 10,
         "links": 9,
-        "queryImpressions": 2141
+        "queryImpressions": 2255
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready"
@@ -766,7 +766,7 @@
         "wordCount": 748,
         "headings": 8,
         "links": 9,
-        "queryImpressions": 4874
+        "queryImpressions": 5064
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready"
@@ -791,7 +791,7 @@
         "wordCount": 341,
         "headings": 5,
         "links": 9,
-        "queryImpressions": 2012
+        "queryImpressions": 2093
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready"
@@ -816,7 +816,7 @@
         "wordCount": 437,
         "headings": 5,
         "links": 7,
-        "queryImpressions": 377
+        "queryImpressions": 397
       },
       "candidateType": "update data-driven review",
       "qualityGate": "review-ready"
@@ -866,7 +866,7 @@
         "wordCount": 336,
         "headings": 6,
         "links": 6,
-        "queryImpressions": 2526
+        "queryImpressions": 2677
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready"
@@ -891,7 +891,7 @@
         "wordCount": 751,
         "headings": 7,
         "links": 5,
-        "queryImpressions": 628
+        "queryImpressions": 685
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready"
@@ -916,7 +916,7 @@
         "wordCount": 516,
         "headings": 7,
         "links": 3,
-        "queryImpressions": 954
+        "queryImpressions": 1031
       },
       "candidateType": "update data-driven review",
       "qualityGate": "review-ready"
@@ -941,7 +941,7 @@
         "wordCount": 434,
         "headings": 7,
         "links": 3,
-        "queryImpressions": 1099
+        "queryImpressions": 1139
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready"
@@ -966,7 +966,7 @@
         "wordCount": 725,
         "headings": 7,
         "links": 3,
-        "queryImpressions": 705
+        "queryImpressions": 717
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready"
@@ -991,7 +991,7 @@
         "wordCount": 283,
         "headings": 5,
         "links": 3,
-        "queryImpressions": 270
+        "queryImpressions": 278
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "needs editorial review"
@@ -1016,7 +1016,7 @@
         "wordCount": 229,
         "headings": 4,
         "links": 2,
-        "queryImpressions": 401
+        "queryImpressions": 443
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "needs editorial review"
@@ -1041,7 +1041,7 @@
         "wordCount": 293,
         "headings": 4,
         "links": 3,
-        "queryImpressions": 645
+        "queryImpressions": 667
       },
       "candidateType": "update data-driven review",
       "qualityGate": "needs editorial review"
@@ -1066,7 +1066,7 @@
         "wordCount": 364,
         "headings": 5,
         "links": 0,
-        "queryImpressions": 519
+        "queryImpressions": 529
       },
       "candidateType": "update data-driven review",
       "qualityGate": "review-ready"
@@ -1091,10 +1091,35 @@
         "wordCount": 352,
         "headings": 4,
         "links": 3,
-        "queryImpressions": 124
+        "queryImpressions": 128
       },
       "candidateType": "update data-driven review",
       "qualityGate": "review-ready"
+    },
+    {
+      "route": "/about",
+      "title": "StripUnion helps adults compare platforms before clicking out.",
+      "cluster": "guides",
+      "score": 70,
+      "contentSource": "astro-page",
+      "scorecard": {
+        "commercialIntent": 5,
+        "keywordOpportunity": 3,
+        "uniqueness": 5,
+        "freshnessSignal": 2,
+        "overlapRisk": 0,
+        "internalLinkPotential": 0,
+        "affiliateRelevance": 2,
+        "contentCompleteness": 2
+      },
+      "signals": {
+        "wordCount": 150,
+        "headings": 3,
+        "links": 0,
+        "queryImpressions": 25
+      },
+      "candidateType": "update existing Astro page",
+      "qualityGate": "needs editorial review"
     },
     {
       "route": "/become-a-cam-model",
@@ -1116,7 +1141,7 @@
         "wordCount": 929,
         "headings": 7,
         "links": 3,
-        "queryImpressions": 156
+        "queryImpressions": 165
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready"
@@ -1141,7 +1166,7 @@
         "wordCount": 555,
         "headings": 7,
         "links": 3,
-        "queryImpressions": 2777
+        "queryImpressions": 2882
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready"
@@ -1166,7 +1191,7 @@
         "wordCount": 197,
         "headings": 3,
         "links": 6,
-        "queryImpressions": 193
+        "queryImpressions": 197
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "needs editorial review"
@@ -1191,35 +1216,10 @@
         "wordCount": 491,
         "headings": 8,
         "links": 5,
-        "queryImpressions": 323
+        "queryImpressions": 352
       },
       "candidateType": "update existing Astro page",
       "qualityGate": "review-ready"
-    },
-    {
-      "route": "/about",
-      "title": "StripUnion helps adults compare platforms before clicking out.",
-      "cluster": "guides",
-      "score": 66,
-      "contentSource": "astro-page",
-      "scorecard": {
-        "commercialIntent": 5,
-        "keywordOpportunity": 2,
-        "uniqueness": 5,
-        "freshnessSignal": 2,
-        "overlapRisk": 0,
-        "internalLinkPotential": 0,
-        "affiliateRelevance": 2,
-        "contentCompleteness": 2
-      },
-      "signals": {
-        "wordCount": 150,
-        "headings": 3,
-        "links": 0,
-        "queryImpressions": 23
-      },
-      "candidateType": "update existing Astro page",
-      "qualityGate": "needs editorial review"
     },
     {
       "route": "/avcams",
