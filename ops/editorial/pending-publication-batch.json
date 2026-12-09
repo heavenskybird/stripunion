@@ -1,37 +1,37 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T22:40:41.066Z",
+  "generatedAt": "2026-12-09T23:35:47.806Z",
   "targetCount": 5,
   "count": 5,
   "carryoverCount": 0,
   "generatedCount": 5,
   "artifactFiles": [
-    "ops/editorial/content-artifacts/affiliate-rate-metric-denominator-audit.json",
-    "ops/editorial/content-artifacts/free-video-catalog-sampling-workbook.json",
-    "ops/editorial/content-artifacts/adult-games-interaction-evidence-shortlist.json",
-    "ops/editorial/content-artifacts/adult-shop-product-supply-continuity-planner.json",
-    "ops/editorial/content-artifacts/vr-platform-discovery-off-headset-evidence-check.json"
+    "ops/editorial/content-artifacts/adult-anime-game-mod-patch-compatibility-check.json",
+    "ops/editorial/content-artifacts/adult-platform-screen-reader-output-privacy-planner.json",
+    "ops/editorial/content-artifacts/webmaster-affiliate-reporting-decision-latency-check.json",
+    "ops/editorial/content-artifacts/dating-platform-search-filter-defaults-fit-audit.json",
+    "ops/editorial/content-artifacts/creator-platform-logged-out-profile-discovery-audit.json"
   ],
   "guideFiles": [
-    "src/data/guides/affiliate-rate-metric-denominator-audit.js",
-    "src/data/guides/free-video-catalog-sampling-workbook.js",
-    "src/data/guides/adult-games-interaction-evidence-shortlist.js",
-    "src/data/guides/adult-shop-product-supply-continuity-planner.js",
-    "src/data/guides/vr-platform-discovery-off-headset-evidence-check.js"
+    "src/data/guides/adult-anime-game-mod-patch-compatibility-check.js",
+    "src/data/guides/adult-platform-screen-reader-output-privacy-planner.js",
+    "src/data/guides/webmaster-affiliate-reporting-decision-latency-check.js",
+    "src/data/guides/dating-platform-search-filter-defaults-fit-audit.js",
+    "src/data/guides/creator-platform-logged-out-profile-discovery-audit.js"
   ],
   "categories": [
+    "hentai-anime",
+    "privacy-safety-payment",
     "webmaster-affiliate",
-    "free-videos",
-    "adult-games",
-    "adult-shops",
-    "vr-ar"
+    "dating-hookups",
+    "creator-platforms"
   ],
   "backlogIds": [
-    "affiliate-rate-metric-denominator-audit",
-    "free-video-catalog-sampling-workbook",
-    "adult-games-interaction-evidence-shortlist",
-    "adult-shop-product-supply-continuity-planner",
-    "vr-platform-discovery-off-headset-evidence-check"
+    "adult-anime-game-mod-patch-compatibility-check",
+    "adult-platform-screen-reader-output-privacy-planner",
+    "webmaster-affiliate-reporting-decision-latency-check",
+    "dating-platform-search-filter-defaults-fit-audit",
+    "creator-platform-logged-out-profile-discovery-audit"
   ],
   "skippedCarryover": [],
   "growthIntelligence": {
@@ -43,6 +43,5 @@
     "ctaSignalCount": 0,
     "behaviorSignalCount": 0
   },
-  "r1CycleId": "48422400858",
-  "phase": "closed"
+  "r1CycleId": "48431641538"
 }
