@@ -1,37 +1,37 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-08T22:31:50.688Z",
+  "generatedAt": "2026-12-09T00:22:47.020Z",
   "targetCount": 5,
   "count": 5,
   "carryoverCount": 0,
   "generatedCount": 5,
   "artifactFiles": [
-    "ops/editorial/content-artifacts/adult-shop-warranty-registration-planning.json",
-    "ops/editorial/content-artifacts/vr-platform-library-metadata-comparison.json",
-    "ops/editorial/content-artifacts/affiliate-team-reporting-access-boundaries.json",
-    "ops/editorial/content-artifacts/dating-profile-verification-claim-scope-review.json",
-    "ops/editorial/content-artifacts/adult-platform-wallet-transaction-record-boundaries.json"
+    "ops/editorial/content-artifacts/creator-platform-launch-commitment-capacity-review.json",
+    "ops/editorial/content-artifacts/premium-video-collection-navigation-decision-workbook.json",
+    "ops/editorial/content-artifacts/live-cam-room-rule-interpretation-workbook.json",
+    "ops/editorial/content-artifacts/vr-platform-format-switching-headset-workflow-check.json",
+    "ops/editorial/content-artifacts/free-video-platform-playback-error-message-comparison.json"
   ],
   "guideFiles": [
-    "src/data/guides/adult-shop-warranty-registration-planning.js",
-    "src/data/guides/vr-platform-library-metadata-comparison.js",
-    "src/data/guides/affiliate-team-reporting-access-boundaries.js",
-    "src/data/guides/dating-profile-verification-claim-scope-review.js",
-    "src/data/guides/adult-platform-wallet-transaction-record-boundaries.js"
+    "src/data/guides/creator-platform-launch-commitment-capacity-review.js",
+    "src/data/guides/premium-video-collection-navigation-decision-workbook.js",
+    "src/data/guides/live-cam-room-rule-interpretation-workbook.js",
+    "src/data/guides/vr-platform-format-switching-headset-workflow-check.js",
+    "src/data/guides/free-video-platform-playback-error-message-comparison.js"
   ],
   "categories": [
-    "adult-shops",
+    "creator-platforms",
+    "premium-videos",
+    "live-cams",
     "vr-ar",
-    "webmaster-affiliate",
-    "dating-hookups",
-    "privacy-safety-payment"
+    "free-videos"
   ],
   "backlogIds": [
-    "adult-shop-warranty-registration-planning",
-    "vr-platform-library-metadata-comparison",
-    "affiliate-team-reporting-access-boundaries",
-    "dating-profile-verification-claim-scope-review",
-    "adult-platform-wallet-transaction-record-boundaries"
+    "creator-platform-launch-commitment-capacity-review",
+    "premium-video-collection-navigation-decision-workbook",
+    "live-cam-room-rule-interpretation-workbook",
+    "vr-platform-format-switching-headset-workflow-check",
+    "free-video-platform-playback-error-message-comparison"
   ],
   "skippedCarryover": [],
   "growthIntelligence": {
@@ -43,6 +43,5 @@
     "ctaSignalCount": 0,
     "behaviorSignalCount": 0
   },
-  "r1CycleId": "48176990157",
-  "phase": "closed"
+  "r1CycleId": "48195227268"
 }
