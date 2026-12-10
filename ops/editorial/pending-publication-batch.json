@@ -1,37 +1,37 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T02:01:14.966Z",
+  "generatedAt": "2026-12-10T06:17:32.957Z",
   "targetCount": 5,
   "count": 5,
   "carryoverCount": 0,
   "generatedCount": 5,
   "artifactFiles": [
-    "ops/editorial/content-artifacts/live-cam-multi-platform-wallet-fragmentation-planner.json",
-    "ops/editorial/content-artifacts/premium-video-finite-title-list-purchase-versus-membership-decision.json",
-    "ops/editorial/content-artifacts/vr-ar-headset-upgrade-library-continuity-plan.json",
-    "ops/editorial/content-artifacts/adult-anime-game-demo-scope-and-expectation-planner.json",
-    "ops/editorial/content-artifacts/free-video-search-result-source-confidence-workbook.json"
+    "ops/editorial/content-artifacts/adult-games-reading-load-text-control-fit.json",
+    "ops/editorial/content-artifacts/adult-shop-catalog-selection-by-purchase-constraints.json",
+    "ops/editorial/content-artifacts/premium-video-public-promotion-label-evaluation.json",
+    "ops/editorial/content-artifacts/creator-platform-promotion-claim-review-workflow.json",
+    "ops/editorial/content-artifacts/live-cam-platform-time-limit-control-evaluation.json"
   ],
   "guideFiles": [
-    "src/data/guides/live-cam-multi-platform-wallet-fragmentation-planner.js",
-    "src/data/guides/premium-video-finite-title-list-purchase-versus-membership-decision.js",
-    "src/data/guides/vr-ar-headset-upgrade-library-continuity-plan.js",
-    "src/data/guides/adult-anime-game-demo-scope-and-expectation-planner.js",
-    "src/data/guides/free-video-search-result-source-confidence-workbook.js"
+    "src/data/guides/adult-games-reading-load-text-control-fit.js",
+    "src/data/guides/adult-shop-catalog-selection-by-purchase-constraints.js",
+    "src/data/guides/premium-video-public-promotion-label-evaluation.js",
+    "src/data/guides/creator-platform-promotion-claim-review-workflow.js",
+    "src/data/guides/live-cam-platform-time-limit-control-evaluation.js"
   ],
   "categories": [
-    "live-cams",
+    "adult-games",
+    "adult-shops",
     "premium-videos",
-    "vr-ar",
-    "hentai-anime",
-    "free-videos"
+    "creator-platforms",
+    "live-cams"
   ],
   "backlogIds": [
-    "live-cam-multi-platform-wallet-fragmentation-planner",
-    "premium-video-finite-title-list-purchase-versus-membership-decision",
-    "vr-ar-headset-upgrade-library-continuity-plan",
-    "adult-anime-game-demo-scope-and-expectation-planner",
-    "free-video-search-result-source-confidence-workbook"
+    "adult-games-reading-load-text-control-fit",
+    "adult-shop-catalog-selection-by-purchase-constraints",
+    "premium-video-public-promotion-label-evaluation",
+    "creator-platform-promotion-claim-review-workflow",
+    "live-cam-platform-time-limit-control-evaluation"
   ],
   "skippedCarryover": [],
   "growthIntelligence": {
@@ -43,6 +43,5 @@
     "ctaSignalCount": 0,
     "behaviorSignalCount": 0
   },
-  "r1CycleId": "48452844708",
-  "phase": "closed"
+  "r1CycleId": "48485928157"
 }
