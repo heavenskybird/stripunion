@@ -1,37 +1,37 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T10:01:29.213Z",
+  "generatedAt": "2026-12-10T14:27:04.307Z",
   "targetCount": 5,
   "count": 5,
   "carryoverCount": 0,
-  "generatedCount": 0,
+  "generatedCount": 5,
   "artifactFiles": [
-    "ops/editorial/content-artifacts/dating-platform-relationship-field-audience-review.json",
-    "ops/editorial/content-artifacts/adult-platform-payment-processor-accountability-map.json",
-    "ops/editorial/content-artifacts/webmaster-affiliate-embedded-placement-permission-review.json",
-    "ops/editorial/content-artifacts/free-video-guest-session-return-state-review.json",
-    "ops/editorial/content-artifacts/adult-games-storefront-tag-filter-interpretation.json"
+    "ops/editorial/content-artifacts/vr-adult-platform-headset-library-session-recovery-check.json",
+    "ops/editorial/content-artifacts/adult-shop-product-listing-revision-evidence-check.json",
+    "ops/editorial/content-artifacts/adult-anime-game-online-feature-scope-check.json",
+    "ops/editorial/content-artifacts/affiliate-payment-hold-trigger-and-release-terms-map.json",
+    "ops/editorial/content-artifacts/live-cam-public-chat-searchability-and-retention-check.json"
   ],
   "guideFiles": [
-    "src/data/guides/dating-platform-relationship-field-audience-review.js",
-    "src/data/guides/adult-platform-payment-processor-accountability-map.js",
-    "src/data/guides/webmaster-affiliate-embedded-placement-permission-review.js",
-    "src/data/guides/free-video-guest-session-return-state-review.js",
-    "src/data/guides/adult-games-storefront-tag-filter-interpretation.js"
+    "src/data/guides/vr-adult-platform-headset-library-session-recovery-check.js",
+    "src/data/guides/adult-shop-product-listing-revision-evidence-check.js",
+    "src/data/guides/adult-anime-game-online-feature-scope-check.js",
+    "src/data/guides/affiliate-payment-hold-trigger-and-release-terms-map.js",
+    "src/data/guides/live-cam-public-chat-searchability-and-retention-check.js"
   ],
   "categories": [
-    "dating-hookups",
-    "privacy-safety-payment",
+    "vr-ar",
+    "adult-shops",
+    "hentai-anime",
     "webmaster-affiliate",
-    "free-videos",
-    "adult-games"
+    "live-cams"
   ],
   "backlogIds": [
-    "dating-platform-relationship-field-audience-review",
-    "adult-platform-payment-processor-accountability-map",
-    "webmaster-affiliate-embedded-placement-permission-review",
-    "free-video-guest-session-return-state-review",
-    "adult-games-storefront-tag-filter-interpretation"
+    "vr-adult-platform-headset-library-session-recovery-check",
+    "adult-shop-product-listing-revision-evidence-check",
+    "adult-anime-game-online-feature-scope-check",
+    "affiliate-payment-hold-trigger-and-release-terms-map",
+    "live-cam-public-chat-searchability-and-retention-check"
   ],
   "skippedCarryover": [],
   "growthIntelligence": {
@@ -43,8 +43,5 @@
     "ctaSignalCount": 0,
     "behaviorSignalCount": 0
   },
-  "r1CycleId": "48520079629",
-  "mode": "recovery",
-  "recoveryCount": 5,
-  "phase": "closed"
+  "r1CycleId": "48567489304"
 }
