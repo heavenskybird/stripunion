@@ -4,7 +4,7 @@
   "targetCount": 5,
   "count": 5,
   "carryoverCount": 0,
-  "generatedCount": 5,
+  "generatedCount": 0,
   "artifactFiles": [
     "ops/editorial/content-artifacts/dating-platform-relationship-field-audience-review.json",
     "ops/editorial/content-artifacts/adult-platform-payment-processor-accountability-map.json",
@@ -43,5 +43,7 @@
     "ctaSignalCount": 0,
     "behaviorSignalCount": 0
   },
-  "r1CycleId": "48520079629"
+  "r1CycleId": "48520079629",
+  "mode": "recovery",
+  "recoveryCount": 5
 }
