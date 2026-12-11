@@ -1,37 +1,37 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T20:37:10.998Z",
+  "generatedAt": "2026-12-11T22:31:12.046Z",
   "targetCount": 5,
   "count": 5,
   "carryoverCount": 0,
   "generatedCount": 5,
   "artifactFiles": [
-    "ops/editorial/content-artifacts/adult-platform-optional-profile-fields-decision.json",
-    "ops/editorial/content-artifacts/free-video-platform-first-account-gate-decision.json",
-    "ops/editorial/content-artifacts/adult-anime-game-art-style-and-gameplay-check.json",
-    "ops/editorial/content-artifacts/adult-shop-product-manual-and-support-access-check.json",
-    "ops/editorial/content-artifacts/vr-adult-platform-streaming-route-compatibility-check.json"
+    "ops/editorial/content-artifacts/hentai-anime-streaming-audio-defaults-fit.json",
+    "ops/editorial/content-artifacts/live-cam-platform-public-to-private-transition-signals.json",
+    "ops/editorial/content-artifacts/premium-video-video-player-resume-state-comparison.json",
+    "ops/editorial/content-artifacts/adult-platform-sensitive-search-autocomplete-privacy-check.json",
+    "ops/editorial/content-artifacts/creator-platform-fan-facing-outage-communication-plan.json"
   ],
   "guideFiles": [
-    "src/data/guides/adult-platform-optional-profile-fields-decision.js",
-    "src/data/guides/free-video-platform-first-account-gate-decision.js",
-    "src/data/guides/adult-anime-game-art-style-and-gameplay-check.js",
-    "src/data/guides/adult-shop-product-manual-and-support-access-check.js",
-    "src/data/guides/vr-adult-platform-streaming-route-compatibility-check.js"
+    "src/data/guides/hentai-anime-streaming-audio-defaults-fit.js",
+    "src/data/guides/live-cam-platform-public-to-private-transition-signals.js",
+    "src/data/guides/premium-video-video-player-resume-state-comparison.js",
+    "src/data/guides/adult-platform-sensitive-search-autocomplete-privacy-check.js",
+    "src/data/guides/creator-platform-fan-facing-outage-communication-plan.js"
   ],
   "categories": [
+    "hentai-anime",
+    "live-cams",
+    "premium-videos",
     "privacy-safety-payment",
-    "free-videos",
-    "adult-games",
-    "adult-shops",
-    "vr-ar"
+    "creator-platforms"
   ],
   "backlogIds": [
-    "adult-platform-optional-profile-fields-decision",
-    "free-video-platform-first-account-gate-decision",
-    "adult-anime-game-art-style-and-gameplay-check",
-    "adult-shop-product-manual-and-support-access-check",
-    "vr-adult-platform-streaming-route-compatibility-check"
+    "hentai-anime-streaming-audio-defaults-fit",
+    "live-cam-platform-public-to-private-transition-signals",
+    "premium-video-video-player-resume-state-comparison",
+    "adult-platform-sensitive-search-autocomplete-privacy-check",
+    "creator-platform-fan-facing-outage-communication-plan"
   ],
   "skippedCarryover": [],
   "growthIntelligence": {
@@ -43,6 +43,5 @@
     "ctaSignalCount": 1,
     "behaviorSignalCount": 0
   },
-  "r1CycleId": "48870414782",
-  "phase": "closed"
+  "r1CycleId": "48889291322"
 }
