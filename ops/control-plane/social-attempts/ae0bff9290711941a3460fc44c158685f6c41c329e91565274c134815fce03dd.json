@@ -1,7 +1,7 @@
 {
   "version": 1,
   "idempotency_key": "telegram-autonomy:38586aa45898eaff483e6fa57ceeaa8057efd89574c59edc2acc4aaa7c296a84",
-  "status": "reconcile_required",
+  "status": "delivered",
   "attempted_at": "2026-12-11T07:48:50.195Z",
   "evidence": {
     "content_hash": "8c1337e3618bc835c38cfc18fe640b5b74f24401c47f2d0ddf5319edf04dc2e6",
@@ -9,6 +9,9 @@
     "canonical_url": "https://stripunion.com/stripcash-affiliate-program",
     "utm_url": "https://stripunion.com/stripcash-affiliate-program/?utm_source=telegram&utm_medium=social&utm_campaign=social_outbox&utm_content=stripcash-affiliate-program",
     "topic_key": "stripcash-affiliate-program",
-    "channel": "@StripUnion"
-  }
+    "channel": "@StripUnion",
+    "provider_message_url": "https://t.me/StripUnion/1607"
+  },
+  "provider_message_id": "1607",
+  "provider_due_at": null
 }
