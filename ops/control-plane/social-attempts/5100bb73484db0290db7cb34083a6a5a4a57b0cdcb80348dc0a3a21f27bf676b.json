@@ -1,7 +1,7 @@
 {
   "version": 1,
   "idempotency_key": "telegram-autonomy:27c46eac0fd8a5b72c24e2caf30b9bc654a4e3a391222e77c3dfd27d99272bed",
-  "status": "reconcile_required",
+  "status": "delivered",
   "attempted_at": "2026-12-11T01:37:12.879Z",
   "evidence": {
     "content_hash": "08fa476088c43298ab30204506e2c2399b9e6d3f7c90be4de215a18163a6aa9d",
@@ -9,6 +9,9 @@
     "canonical_url": "https://stripunion.com/livejasmin",
     "utm_url": "https://stripunion.com/livejasmin/?utm_source=telegram&utm_medium=social&utm_campaign=social_outbox&utm_content=livejasmin",
     "topic_key": "livejasmin",
-    "channel": "@StripUnion"
-  }
+    "channel": "@StripUnion",
+    "provider_message_url": "https://t.me/StripUnion/1606"
+  },
+  "provider_message_id": "1606",
+  "provider_due_at": null
 }
