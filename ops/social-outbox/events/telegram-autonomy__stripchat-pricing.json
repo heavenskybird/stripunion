@@ -11,18 +11,40 @@
   "topic_key": "stripchat-pricing",
   "channel": "telegram",
   "provider": "telegram",
-  "state": "pending",
-  "attempt_count": 0,
+  "state": "delivered",
+  "attempt_count": 1,
   "desired_at": "2026-12-11T07:49:30.517Z",
   "created_at": "2026-12-11T07:49:30.517Z",
-  "updated_at": "2026-12-11T07:49:30.517Z",
+  "updated_at": "2026-12-11T20:35:25.128Z",
   "selection_source": "official-search-demand",
-  "selection_checked_at": "2026-12-10T15:27:48.635Z",
+  "selection_checked_at": "2026-12-11T16:32:56.557Z",
   "selection_evidence": {
     "impressions": 315,
     "clicks": 3,
     "measuredSessions": 14,
     "analyticsStatus": "OBSERVED",
     "window": "2026-12-08"
-  }
+  },
+  "last_attempt_at": "2026-12-11T20:35:17.585Z",
+  "last_error": null,
+  "expected_delivery_evidence": {
+    "content_hash": "b21fa9c7e30a4b5145f90108bd092706441408fe66afc7ae8e58f7e08a80049e",
+    "message_text_sha256": "14c0c482227964c393addb8b6cadd2bca369bacb22d5fc357c21933131a79728",
+    "canonical_url": "https://stripunion.com/stripchat-pricing",
+    "utm_url": "https://stripunion.com/stripchat-pricing/?utm_source=telegram&utm_medium=social&utm_campaign=social_outbox&utm_content=stripchat-pricing",
+    "topic_key": "stripchat-pricing",
+    "channel": "@StripUnion"
+  },
+  "provider_message_id": "1608",
+  "delivery_evidence": {
+    "content_hash": "b21fa9c7e30a4b5145f90108bd092706441408fe66afc7ae8e58f7e08a80049e",
+    "message_text_sha256": "14c0c482227964c393addb8b6cadd2bca369bacb22d5fc357c21933131a79728",
+    "canonical_url": "https://stripunion.com/stripchat-pricing",
+    "utm_url": "https://stripunion.com/stripchat-pricing/?utm_source=telegram&utm_medium=social&utm_campaign=social_outbox&utm_content=stripchat-pricing",
+    "topic_key": "stripchat-pricing",
+    "channel": "@StripUnion",
+    "provider_message_url": "https://t.me/StripUnion/1608"
+  },
+  "provider_due_at": null,
+  "next_attempt_at": null
 }
