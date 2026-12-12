@@ -1,37 +1,37 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-12T10:46:14.774Z",
+  "generatedAt": "2026-12-12T14:46:00.653Z",
   "targetCount": 5,
   "count": 5,
   "carryoverCount": 0,
-  "generatedCount": 0,
+  "generatedCount": 5,
   "artifactFiles": [
-    "ops/editorial/content-artifacts/live-cam-platform-charge-record-reconciliation.json",
-    "ops/editorial/content-artifacts/premium-video-membership-renewal-authorization-check.json",
-    "ops/editorial/content-artifacts/webmaster-affiliate-restricted-traffic-scenario-matrix.json",
-    "ops/editorial/content-artifacts/vr-platform-pc-tethered-standalone-access-fit.json",
-    "ops/editorial/content-artifacts/free-video-player-origin-boundary-check.json"
+    "ops/editorial/content-artifacts/adult-games-checkout-payment-privacy.json",
+    "ops/editorial/content-artifacts/adult-shop-personalization-data-controls.json",
+    "ops/editorial/content-artifacts/hentai-anime-browser-profile-isolation.json",
+    "ops/editorial/content-artifacts/live-cam-session-connection-interruption-readiness.json",
+    "ops/editorial/content-artifacts/affiliate-program-commission-document-precedence.json"
   ],
   "guideFiles": [
-    "src/data/guides/live-cam-platform-charge-record-reconciliation.js",
-    "src/data/guides/premium-video-membership-renewal-authorization-check.js",
-    "src/data/guides/webmaster-affiliate-restricted-traffic-scenario-matrix.js",
-    "src/data/guides/vr-platform-pc-tethered-standalone-access-fit.js",
-    "src/data/guides/free-video-player-origin-boundary-check.js"
+    "src/data/guides/adult-games-payment-method-and-account-privacy-review.js",
+    "src/data/guides/adult-shops-personalization-and-browsing-data-controls.js",
+    "src/data/guides/adult-anime-browser-profile-privacy-and-session-separation.js",
+    "src/data/guides/live-cam-platform-connection-interruption-and-session-readiness.js",
+    "src/data/guides/affiliate-program-commission-document-precedence-and-change-order.js"
   ],
   "categories": [
+    "adult-games",
+    "adult-shops",
+    "hentai-anime",
     "live-cams",
-    "premium-videos",
-    "webmaster-affiliate",
-    "vr-ar",
-    "free-videos"
+    "webmaster-affiliate"
   ],
   "backlogIds": [
-    "live-cam-platform-charge-record-reconciliation",
-    "premium-video-membership-renewal-authorization-check",
-    "webmaster-affiliate-restricted-traffic-scenario-matrix",
-    "vr-platform-pc-tethered-standalone-access-fit",
-    "free-video-player-origin-boundary-check"
+    "adult-games-checkout-payment-privacy",
+    "adult-shop-personalization-data-controls",
+    "hentai-anime-browser-profile-isolation",
+    "live-cam-session-connection-interruption-readiness",
+    "affiliate-program-commission-document-precedence"
   ],
   "skippedCarryover": [],
   "growthIntelligence": {
@@ -43,8 +43,5 @@
     "ctaSignalCount": 1,
     "behaviorSignalCount": 0
   },
-  "r1CycleId": "48964763041",
-  "mode": "recovery",
-  "recoveryCount": 5,
-  "phase": "closed"
+  "r1CycleId": "48987163725"
 }
