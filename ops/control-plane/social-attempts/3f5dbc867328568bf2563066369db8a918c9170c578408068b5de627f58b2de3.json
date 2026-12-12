@@ -1,7 +1,7 @@
 {
   "version": 1,
   "idempotency_key": "telegram-autonomy:8395945eea84cf9ab0444cca0f1a0a9a18c5c6ba2be3edfca777909a4e347691",
-  "status": "reconcile_required",
+  "status": "delivered",
   "attempted_at": "2026-12-12T07:47:02.606Z",
   "evidence": {
     "content_hash": "15c630111f2677447820f8cdcac37a61eab335d61a04578c11e181742aa6eb76",
@@ -9,6 +9,9 @@
     "canonical_url": "https://stripunion.com/guides/live-cam-off-platform-payment-request-safety-check",
     "utm_url": "https://stripunion.com/guides/live-cam-off-platform-payment-request-safety-check/?utm_source=telegram&utm_medium=social&utm_campaign=social_outbox&utm_content=guides-live-cam-off-platform-payment-request-safety-check",
     "topic_key": "guides-live-cam-off-platform-payment-request-safety-check",
-    "channel": "@StripUnion"
-  }
+    "channel": "@StripUnion",
+    "provider_message_url": "https://t.me/StripUnion/1610"
+  },
+  "provider_message_id": "1610",
+  "provider_due_at": null
 }
