@@ -1,7 +1,7 @@
 {
   "version": 1,
   "idempotency_key": "telegram-autonomy:3cce1beaf1585681f77415eea3e198d3265d15a99f1f30ae01234a7ed3a6cae2",
-  "status": "reconcile_required",
+  "status": "delivered",
   "attempted_at": "2026-12-12T01:46:48.210Z",
   "evidence": {
     "content_hash": "953a285c1b6992e3d373bfe1267be296c8515944a77f6c6bec5c391f6314120f",
@@ -9,6 +9,9 @@
     "canonical_url": "https://stripunion.com/stripchat-vs-chaturbate",
     "utm_url": "https://stripunion.com/stripchat-vs-chaturbate/?utm_source=telegram&utm_medium=social&utm_campaign=social_outbox&utm_content=stripchat-vs-chaturbate",
     "topic_key": "stripchat-vs-chaturbate",
-    "channel": "@StripUnion"
-  }
+    "channel": "@StripUnion",
+    "provider_message_url": "https://t.me/StripUnion/1609"
+  },
+  "provider_message_id": "1609",
+  "provider_due_at": null
 }
