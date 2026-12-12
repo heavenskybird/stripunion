@@ -1,37 +1,37 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-12T16:07:52.362Z",
+  "generatedAt": "2026-12-12T17:05:45.689Z",
   "targetCount": 5,
   "count": 5,
   "carryoverCount": 0,
   "generatedCount": 5,
   "artifactFiles": [
-    "ops/editorial/content-artifacts/premium-video-account-sharing-permission-boundary.json",
-    "ops/editorial/content-artifacts/creator-platform-account-role-transition-planner.json",
-    "ops/editorial/content-artifacts/dating-platform-event-location-disclosure-review.json",
-    "ops/editorial/content-artifacts/adult-platform-wearable-notification-boundary-plan.json",
-    "ops/editorial/content-artifacts/adult-anime-platform-transparency-and-curation-review.json"
+    "ops/editorial/content-artifacts/free-video-moderation-evidence-interpretation-workbook.json",
+    "ops/editorial/content-artifacts/adult-games-completion-time-evidence-planner.json",
+    "ops/editorial/content-artifacts/adult-shop-product-review-context-workflow.json",
+    "ops/editorial/content-artifacts/vr-adult-platform-device-fit-evidence-matrix.json",
+    "ops/editorial/content-artifacts/premium-video-membership-value-evidence-ledger.json"
   ],
   "guideFiles": [
-    "src/data/guides/premium-video-account-sharing-permission-boundary.js",
-    "src/data/guides/creator-platform-account-role-transition-planner.js",
-    "src/data/guides/dating-platform-event-location-disclosure-review.js",
-    "src/data/guides/adult-platform-wearable-notification-boundary-plan.js",
-    "src/data/guides/adult-anime-platform-transparency-and-curation-review.js"
+    "src/data/guides/free-video-moderation-evidence-interpretation-workbook.js",
+    "src/data/guides/adult-games-completion-time-evidence-planner.js",
+    "src/data/guides/adult-shop-product-review-context-workflow.js",
+    "src/data/guides/vr-adult-platform-device-fit-evidence-matrix.js",
+    "src/data/guides/premium-video-membership-value-evidence-ledger.js"
   ],
   "categories": [
-    "premium-videos",
-    "creator-platforms",
-    "dating-hookups",
-    "privacy-safety-payment",
-    "hentai-anime"
+    "free-videos",
+    "adult-games",
+    "adult-shops",
+    "vr-ar",
+    "premium-videos"
   ],
   "backlogIds": [
-    "premium-video-account-sharing-permission-boundary",
-    "creator-platform-account-role-transition-planner",
-    "dating-platform-event-location-disclosure-review",
-    "adult-platform-wearable-notification-boundary-plan",
-    "adult-anime-platform-transparency-and-curation-review"
+    "free-video-moderation-evidence-interpretation-workbook",
+    "adult-games-completion-time-evidence-planner",
+    "adult-shop-product-review-context-workflow",
+    "vr-adult-platform-device-fit-evidence-matrix",
+    "premium-video-membership-value-evidence-ledger"
   ],
   "skippedCarryover": [],
   "growthIntelligence": {
@@ -43,6 +43,5 @@
     "ctaSignalCount": 1,
     "behaviorSignalCount": 0
   },
-  "r1CycleId": "48995455448",
-  "phase": "closed"
+  "r1CycleId": "49001411203"
 }
