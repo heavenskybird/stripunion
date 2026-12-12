@@ -1,37 +1,37 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-12T07:42:47.392Z",
+  "generatedAt": "2026-12-12T10:46:14.774Z",
   "targetCount": 5,
   "count": 5,
   "carryoverCount": 0,
   "generatedCount": 5,
   "artifactFiles": [
-    "ops/editorial/content-artifacts/adult-games-external-launcher-dependency-prepurchase-map.json",
-    "ops/editorial/content-artifacts/adult-shop-warranty-after-discontinuation-route-check.json",
-    "ops/editorial/content-artifacts/creator-platform-audience-measurement-definition-audit.json",
-    "ops/editorial/content-artifacts/dating-platform-inactive-profile-search-freshness-audit.json",
-    "ops/editorial/content-artifacts/adult-platform-payment-account-balance-control-fit.json"
+    "ops/editorial/content-artifacts/live-cam-platform-charge-record-reconciliation.json",
+    "ops/editorial/content-artifacts/premium-video-membership-renewal-authorization-check.json",
+    "ops/editorial/content-artifacts/webmaster-affiliate-restricted-traffic-scenario-matrix.json",
+    "ops/editorial/content-artifacts/vr-platform-pc-tethered-standalone-access-fit.json",
+    "ops/editorial/content-artifacts/free-video-player-origin-boundary-check.json"
   ],
   "guideFiles": [
-    "src/data/guides/adult-games-external-launcher-dependency-prepurchase-map.js",
-    "src/data/guides/adult-shop-warranty-after-discontinuation-route-check.js",
-    "src/data/guides/creator-platform-audience-measurement-definition-audit.js",
-    "src/data/guides/dating-platform-inactive-profile-search-freshness-audit.js",
-    "src/data/guides/adult-platform-payment-account-balance-control-fit.js"
+    "src/data/guides/live-cam-platform-charge-record-reconciliation.js",
+    "src/data/guides/premium-video-membership-renewal-authorization-check.js",
+    "src/data/guides/webmaster-affiliate-restricted-traffic-scenario-matrix.js",
+    "src/data/guides/vr-platform-pc-tethered-standalone-access-fit.js",
+    "src/data/guides/free-video-player-origin-boundary-check.js"
   ],
   "categories": [
-    "adult-games",
-    "adult-shops",
-    "creator-platforms",
-    "dating-hookups",
-    "privacy-safety-payment"
+    "live-cams",
+    "premium-videos",
+    "webmaster-affiliate",
+    "vr-ar",
+    "free-videos"
   ],
   "backlogIds": [
-    "adult-games-external-launcher-dependency-prepurchase-map",
-    "adult-shop-warranty-after-discontinuation-route-check",
-    "creator-platform-audience-measurement-definition-audit",
-    "dating-platform-inactive-profile-search-freshness-audit",
-    "adult-platform-payment-account-balance-control-fit"
+    "live-cam-platform-charge-record-reconciliation",
+    "premium-video-membership-renewal-authorization-check",
+    "webmaster-affiliate-restricted-traffic-scenario-matrix",
+    "vr-platform-pc-tethered-standalone-access-fit",
+    "free-video-player-origin-boundary-check"
   ],
   "skippedCarryover": [],
   "growthIntelligence": {
@@ -43,6 +43,5 @@
     "ctaSignalCount": 1,
     "behaviorSignalCount": 0
   },
-  "r1CycleId": "48948259847",
-  "phase": "closed"
+  "r1CycleId": "48964763041"
 }
