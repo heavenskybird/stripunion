@@ -4,7 +4,7 @@
   "targetCount": 5,
   "count": 5,
   "carryoverCount": 0,
-  "generatedCount": 5,
+  "generatedCount": 0,
   "artifactFiles": [
     "ops/editorial/content-artifacts/webmaster-affiliate-payout-threshold-aggregation-planner.json",
     "ops/editorial/content-artifacts/dating-platform-public-profile-indexing-check.json",
@@ -43,5 +43,7 @@
     "ctaSignalCount": 1,
     "behaviorSignalCount": 0
   },
-  "r1CycleId": "48913015048"
+  "r1CycleId": "48913015048",
+  "mode": "recovery",
+  "recoveryCount": 5
 }
