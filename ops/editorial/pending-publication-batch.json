@@ -1,37 +1,37 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T22:31:12.046Z",
+  "generatedAt": "2026-12-12T01:30:12.705Z",
   "targetCount": 5,
   "count": 5,
   "carryoverCount": 0,
   "generatedCount": 5,
   "artifactFiles": [
-    "ops/editorial/content-artifacts/hentai-anime-streaming-audio-defaults-fit.json",
-    "ops/editorial/content-artifacts/live-cam-platform-public-to-private-transition-signals.json",
-    "ops/editorial/content-artifacts/premium-video-video-player-resume-state-comparison.json",
-    "ops/editorial/content-artifacts/adult-platform-sensitive-search-autocomplete-privacy-check.json",
-    "ops/editorial/content-artifacts/creator-platform-fan-facing-outage-communication-plan.json"
+    "ops/editorial/content-artifacts/webmaster-affiliate-payout-threshold-aggregation-planner.json",
+    "ops/editorial/content-artifacts/dating-platform-public-profile-indexing-check.json",
+    "ops/editorial/content-artifacts/vr-platform-preview-session-control-audit.json",
+    "ops/editorial/content-artifacts/adult-anime-format-entitlement-boundary-workbook.json",
+    "ops/editorial/content-artifacts/free-video-platform-ad-comment-boundary-check.json"
   ],
   "guideFiles": [
-    "src/data/guides/hentai-anime-streaming-audio-defaults-fit.js",
-    "src/data/guides/live-cam-platform-public-to-private-transition-signals.js",
-    "src/data/guides/premium-video-video-player-resume-state-comparison.js",
-    "src/data/guides/adult-platform-sensitive-search-autocomplete-privacy-check.js",
-    "src/data/guides/creator-platform-fan-facing-outage-communication-plan.js"
+    "src/data/guides/webmaster-affiliate-payout-threshold-aggregation-planner.js",
+    "src/data/guides/dating-platform-public-profile-indexing-check.js",
+    "src/data/guides/vr-platform-preview-session-control-audit.js",
+    "src/data/guides/adult-anime-format-entitlement-boundary-workbook.js",
+    "src/data/guides/free-video-platform-ad-comment-boundary-check.js"
   ],
   "categories": [
+    "webmaster-affiliate",
+    "dating-hookups",
+    "vr-ar",
     "hentai-anime",
-    "live-cams",
-    "premium-videos",
-    "privacy-safety-payment",
-    "creator-platforms"
+    "free-videos"
   ],
   "backlogIds": [
-    "hentai-anime-streaming-audio-defaults-fit",
-    "live-cam-platform-public-to-private-transition-signals",
-    "premium-video-video-player-resume-state-comparison",
-    "adult-platform-sensitive-search-autocomplete-privacy-check",
-    "creator-platform-fan-facing-outage-communication-plan"
+    "webmaster-affiliate-payout-threshold-aggregation-planner",
+    "dating-platform-public-profile-indexing-check",
+    "vr-platform-preview-session-control-audit",
+    "adult-anime-format-entitlement-boundary-workbook",
+    "free-video-platform-ad-comment-boundary-check"
   ],
   "skippedCarryover": [],
   "growthIntelligence": {
@@ -43,6 +43,5 @@
     "ctaSignalCount": 1,
     "behaviorSignalCount": 0
   },
-  "r1CycleId": "48889291322",
-  "phase": "closed"
+  "r1CycleId": "48913015048"
 }
