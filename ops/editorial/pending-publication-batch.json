@@ -1,37 +1,37 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-13T02:23:45.940Z",
+  "generatedAt": "2026-12-13T04:58:58.500Z",
   "targetCount": 5,
   "count": 5,
   "carryoverCount": 0,
   "generatedCount": 5,
   "artifactFiles": [
-    "ops/editorial/content-artifacts/affiliate-program-audience-boundary-preflight.json",
-    "ops/editorial/content-artifacts/adult-platform-calendar-reminder-boundaries.json",
-    "ops/editorial/content-artifacts/dating-platform-translation-feature-evaluation.json",
-    "ops/editorial/content-artifacts/creator-platform-free-to-paid-transition-planner.json",
-    "ops/editorial/content-artifacts/live-cam-platform-first-use-content-breadth-workbook.json"
+    "ops/editorial/content-artifacts/free-video-platform-consistency-check.json",
+    "ops/editorial/content-artifacts/adult-games-patch-recovery-plan.json",
+    "ops/editorial/content-artifacts/adult-shop-product-compatibility-evidence-check.json",
+    "ops/editorial/content-artifacts/hentai-anime-release-status-verification.json",
+    "ops/editorial/content-artifacts/vr-platform-preview-evaluation-context.json"
   ],
   "guideFiles": [
-    "src/data/guides/affiliate-program-audience-boundary-preflight.js",
-    "src/data/guides/adult-platform-calendar-reminder-boundaries.js",
-    "src/data/guides/dating-platform-translation-feature-evaluation.js",
-    "src/data/guides/creator-platform-free-to-paid-transition-planner.js",
-    "src/data/guides/live-cam-platform-first-use-content-breadth-workbook.js"
+    "src/data/guides/free-video-platform-consistency-check.js",
+    "src/data/guides/adult-games-patch-recovery-plan.js",
+    "src/data/guides/adult-shop-product-compatibility-evidence-check.js",
+    "src/data/guides/hentai-anime-release-status-verification.js",
+    "src/data/guides/vr-platform-preview-evaluation-context.js"
   ],
   "categories": [
-    "webmaster-affiliate",
-    "privacy-safety-payment",
-    "dating-hookups",
-    "creator-platforms",
-    "live-cams"
+    "free-videos",
+    "adult-games",
+    "adult-shops",
+    "hentai-anime",
+    "vr-ar"
   ],
   "backlogIds": [
-    "affiliate-program-audience-boundary-preflight",
-    "adult-platform-calendar-reminder-boundaries",
-    "dating-platform-translation-feature-evaluation",
-    "creator-platform-free-to-paid-transition-planner",
-    "live-cam-platform-first-use-content-breadth-workbook"
+    "free-video-platform-consistency-check",
+    "adult-games-patch-recovery-plan",
+    "adult-shop-product-compatibility-evidence-check",
+    "hentai-anime-release-status-verification",
+    "vr-platform-preview-evaluation-context"
   ],
   "skippedCarryover": [],
   "growthIntelligence": {
@@ -43,6 +43,5 @@
     "ctaSignalCount": 1,
     "behaviorSignalCount": 0
   },
-  "r1CycleId": "49055957488",
-  "phase": "closed"
+  "r1CycleId": "49060844236"
 }
