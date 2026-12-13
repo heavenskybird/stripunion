@@ -4,7 +4,7 @@
   "targetCount": 5,
   "count": 5,
   "carryoverCount": 0,
-  "generatedCount": 5,
+  "generatedCount": 0,
   "artifactFiles": [
     "ops/editorial/content-artifacts/free-video-moderation-evidence-interpretation-workbook.json",
     "ops/editorial/content-artifacts/adult-games-completion-time-evidence-planner.json",
@@ -43,5 +43,7 @@
     "ctaSignalCount": 1,
     "behaviorSignalCount": 0
   },
-  "r1CycleId": "49001411203"
+  "r1CycleId": "49001411203",
+  "mode": "recovery",
+  "recoveryCount": 5
 }
