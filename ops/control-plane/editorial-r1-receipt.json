@@ -2,7 +2,7 @@
   "version": 1,
   "runId": "49060844236",
   "startedAt": "2026-12-13T03:18:49.965Z",
-  "status": "running",
+  "status": "failure",
   "cycleId": "49060844236",
   "attempts": 1,
   "recentRunIds": [
@@ -206,5 +206,6 @@
     "49043365039",
     "49055957488",
     "49060844236"
-  ]
+  ],
+  "finishedAt": "2026-12-13T03:22:54.023Z"
 }
