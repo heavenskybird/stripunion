@@ -1,37 +1,37 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-14T05:04:58.044Z",
+  "generatedAt": "2026-12-14T06:30:25.984Z",
   "targetCount": 5,
   "count": 5,
   "carryoverCount": 0,
   "generatedCount": 5,
   "artifactFiles": [
-    "ops/editorial/content-artifacts/live-cam-visit-plan-and-exit-workflow.json",
-    "ops/editorial/content-artifacts/premium-video-library-access-path-audit.json",
-    "ops/editorial/content-artifacts/affiliate-program-policy-scenario-translation.json",
-    "ops/editorial/content-artifacts/adult-platform-notification-boundary-by-purpose.json",
-    "ops/editorial/content-artifacts/free-video-external-player-handoff-check.json"
+    "ops/editorial/content-artifacts/adult-games-shared-device-play-planning.json",
+    "ops/editorial/content-artifacts/adult-shop-return-label-data-minimization.json",
+    "ops/editorial/content-artifacts/vr-adult-platform-preview-accessibility-preflight.json",
+    "ops/editorial/content-artifacts/hentai-anime-search-result-destination-check.json",
+    "ops/editorial/content-artifacts/premium-video-access-device-household-preflight.json"
   ],
   "guideFiles": [
-    "src/data/guides/live-cam-platform-visit-plan-and-exit-workflow.js",
-    "src/data/guides/premium-video-platform-library-access-path-audit.js",
-    "src/data/guides/affiliate-program-terms-to-webmaster-workflow-crosswalk.js",
-    "src/data/guides/adult-platform-notification-boundary-by-purpose.js",
-    "src/data/guides/free-video-platform-external-player-handoff-check.js"
+    "src/data/guides/adult-games-shared-device-play-planning.js",
+    "src/data/guides/adult-shop-return-label-data-minimization.js",
+    "src/data/guides/vr-adult-platform-preview-accessibility-preflight.js",
+    "src/data/guides/hentai-anime-search-result-destination-check.js",
+    "src/data/guides/premium-video-access-device-household-preflight.js"
   ],
   "categories": [
-    "live-cams",
-    "premium-videos",
-    "webmaster-affiliate",
-    "privacy-safety-payment",
-    "free-videos"
+    "adult-games",
+    "adult-shops",
+    "vr-ar",
+    "hentai-anime",
+    "premium-videos"
   ],
   "backlogIds": [
-    "live-cam-visit-plan-and-exit-workflow",
-    "premium-video-library-access-path-audit",
-    "affiliate-program-policy-scenario-translation",
-    "adult-platform-notification-boundary-by-purpose",
-    "free-video-external-player-handoff-check"
+    "adult-games-shared-device-play-planning",
+    "adult-shop-return-label-data-minimization",
+    "vr-adult-platform-preview-accessibility-preflight",
+    "hentai-anime-search-result-destination-check",
+    "premium-video-access-device-household-preflight"
   ],
   "skippedCarryover": [],
   "growthIntelligence": {
@@ -43,6 +43,5 @@
     "ctaSignalCount": 1,
     "behaviorSignalCount": 0
   },
-  "r1CycleId": "49216545035",
-  "phase": "closed"
+  "r1CycleId": "49226973570"
 }
