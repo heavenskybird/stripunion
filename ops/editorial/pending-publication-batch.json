@@ -1,37 +1,37 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-13T23:01:27.338Z",
+  "generatedAt": "2026-12-14T05:04:58.044Z",
   "targetCount": 5,
   "count": 5,
   "carryoverCount": 0,
   "generatedCount": 5,
   "artifactFiles": [
-    "ops/editorial/content-artifacts/adult-games-accessible-storefront-discovery-audit.json",
-    "ops/editorial/content-artifacts/adult-shop-stock-alert-marketing-boundary-check.json",
-    "ops/editorial/content-artifacts/hentai-anime-streaming-player-embedded-source-check.json",
-    "ops/editorial/content-artifacts/dating-platform-email-identity-change-continuity-check.json",
-    "ops/editorial/content-artifacts/creator-platform-collaborator-rights-exit-clarity-workflow.json"
+    "ops/editorial/content-artifacts/live-cam-visit-plan-and-exit-workflow.json",
+    "ops/editorial/content-artifacts/premium-video-library-access-path-audit.json",
+    "ops/editorial/content-artifacts/affiliate-program-policy-scenario-translation.json",
+    "ops/editorial/content-artifacts/adult-platform-notification-boundary-by-purpose.json",
+    "ops/editorial/content-artifacts/free-video-external-player-handoff-check.json"
   ],
   "guideFiles": [
-    "src/data/guides/adult-games-accessible-storefront-discovery-audit.js",
-    "src/data/guides/adult-shop-stock-alert-marketing-boundary-check.js",
-    "src/data/guides/hentai-anime-streaming-player-embedded-source-check.js",
-    "src/data/guides/dating-platform-email-identity-change-continuity-check.js",
-    "src/data/guides/creator-platform-collaborator-rights-exit-clarity-workflow.js"
+    "src/data/guides/live-cam-platform-visit-plan-and-exit-workflow.js",
+    "src/data/guides/premium-video-platform-library-access-path-audit.js",
+    "src/data/guides/affiliate-program-terms-to-webmaster-workflow-crosswalk.js",
+    "src/data/guides/adult-platform-notification-boundary-by-purpose.js",
+    "src/data/guides/free-video-platform-external-player-handoff-check.js"
   ],
   "categories": [
-    "adult-games",
-    "adult-shops",
-    "hentai-anime",
-    "dating-hookups",
-    "creator-platforms"
+    "live-cams",
+    "premium-videos",
+    "webmaster-affiliate",
+    "privacy-safety-payment",
+    "free-videos"
   ],
   "backlogIds": [
-    "adult-games-accessible-storefront-discovery-audit",
-    "adult-shop-stock-alert-marketing-boundary-check",
-    "hentai-anime-streaming-player-embedded-source-check",
-    "dating-platform-email-identity-change-continuity-check",
-    "creator-platform-collaborator-rights-exit-clarity-workflow"
+    "live-cam-visit-plan-and-exit-workflow",
+    "premium-video-library-access-path-audit",
+    "affiliate-program-policy-scenario-translation",
+    "adult-platform-notification-boundary-by-purpose",
+    "free-video-external-player-handoff-check"
   ],
   "skippedCarryover": [],
   "growthIntelligence": {
@@ -43,6 +43,5 @@
     "ctaSignalCount": 1,
     "behaviorSignalCount": 0
   },
-  "r1CycleId": "49175730596",
-  "phase": "closed"
+  "r1CycleId": "49216545035"
 }
