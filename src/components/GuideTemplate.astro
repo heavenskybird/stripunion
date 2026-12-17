@@ -39,24 +39,45 @@ const showStripCashReferralTrial = commercialOffer === 'stripcash-affiliate-refe
 // One compact contextual exit roughly half way through longer guides; the closing card stays.
 const midCtaAfter = guide.sections.length >= 4 ? Math.floor(guide.sections.length / 2) - 1 : -1;
 
-// Copy for the AVCams viewer exit. The live-cams wording is the original, production-verified
-// pilot copy (scripts/commercial-live-readonly.mjs checks it); catalog guides get wording that
-// does not imply the guide topic is connected to the offer.
-const viewerCopy = commercialVariant === 'live-cams'
-  ? {
-      kicker: 'Optional next step · Adults 18+',
-      heading: 'Compare a live-cam browsing option',
-      body: 'AVCams is StripUnion\'s Stripchat-powered browsing destination. Review the room labels, current charges and access conditions before choosing whether to participate. A private-room label is not a promise of anonymity, safety or recording prevention.',
-      inline: 'Comparing live-cam options? See which rooms are live right now.',
-      inlineLabel: 'See live rooms on AVCams →'
-    }
-  : {
-      kicker: 'Optional next step · Adults 18+',
-      heading: 'Prefer live interaction? Compare live-cam rooms',
-      body: 'If you also enjoy live, interactive adult entertainment, AVCams is StripUnion\'s Stripchat-powered browsing destination. Review the room labels, current charges and access conditions before choosing whether to participate. Nothing in this guide depends on it.',
-      inline: 'Want live interaction instead of a catalog? See which rooms are live right now.',
-      inlineLabel: 'See live rooms on AVCams →'
-    };
+// Copy for the AVCams exit. The live-cams wording is the original, production-verified pilot copy
+// (scripts/commercial-live-readonly.mjs checks it); catalog guides get wording that does not imply
+// the guide topic is connected to the offer; creator guides use the model-referral route and the
+// same disclosures as /become-a-cam-model (18+, no income claim, not a job offer).
+const viewerDisclosure = 'StripUnion may earn a commission from eligible activity. Browsing this guide does not require a purchase. This is a viewer link, not model registration.';
+const viewerCopyByVariant = {
+  'live-cams': {
+    kicker: 'Optional next step · Adults 18+',
+    heading: 'Compare a live-cam browsing option',
+    body: 'AVCams is StripUnion\'s Stripchat-powered browsing destination. Review the room labels, current charges and access conditions before choosing whether to participate. A private-room label is not a promise of anonymity, safety or recording prevention.',
+    inline: 'Comparing live-cam options? See which rooms are live right now.',
+    inlineLabel: 'See live rooms on AVCams →',
+    closingLabel: 'Compare rooms on AVCams →',
+    disclosure: viewerDisclosure
+  },
+  catalog: {
+    kicker: 'Optional next step · Adults 18+',
+    heading: 'Prefer live interaction? Compare live-cam rooms',
+    body: 'If you also enjoy live, interactive adult entertainment, AVCams is StripUnion\'s Stripchat-powered browsing destination. Review the room labels, current charges and access conditions before choosing whether to participate. Nothing in this guide depends on it.',
+    inline: 'Want live interaction instead of a catalog? See which rooms are live right now.',
+    inlineLabel: 'See live rooms on AVCams →',
+    closingLabel: 'Compare rooms on AVCams →',
+    disclosure: viewerDisclosure
+  },
+  creator: {
+    kicker: 'Creator referral · Adults 18+',
+    heading: 'Considering broadcasting? Review the model registration route',
+    body: 'If you are 18+ and thinking about becoming a creator, this referral route leads to official Stripchat model registration. AVCams does not register models itself: onboarding, age and identity checks, creator terms and payouts are handled by Stripchat. Earnings are variable and never guaranteed.',
+    inline: 'Thinking about broadcasting yourself? Review the official model registration route. Earnings are never guaranteed.',
+    inlineLabel: 'Review model registration →',
+    closingLabel: 'Review Model Registration →',
+    disclosure: 'Paid referral: StripUnion may receive a qualifying referral commission if you register through this link. This is not a job offer or a guaranteed payment to you. Age and identity verification apply, and eligibility varies by country.'
+  }
+};
+const viewerCopy = viewerCopyByVariant[commercialVariant] || viewerCopyByVariant.catalog;
+// Creator guides send readers to the model-registration route; every other AVCams exit is a viewer link.
+const isCreatorExit = commercialVariant === 'creator';
+const exitDestinationPath = isCreatorExit ? '/signup/model' : undefined;
+const exitSourcePrefix = isCreatorExit ? 'guide_model_' : 'guide_viewer_';
 ---
 <BaseLayout
   title={guide.title}
@@ -117,7 +138,7 @@ const viewerCopy = commercialVariant === 'live-cams'
           <aside class="money-card guide-inline-cta" aria-label="Sponsored link">
             <p>{viewerCopy.inline}</p>
             <div class="card-actions">
-              <AffiliateButton source={'guide_viewer_mid_' + guide.slug} label={viewerCopy.inlineLabel} />
+              <AffiliateButton source={exitSourcePrefix + 'mid_' + guide.slug} label={viewerCopy.inlineLabel} destinationPath={exitDestinationPath} />
               <span class="paid-link-label">Paid link</span>
             </div>
           </aside>
@@ -165,11 +186,10 @@ const viewerCopy = commercialVariant === 'live-cams'
           <h2>{viewerCopy.heading}</h2>
           <p>{viewerCopy.body}</p>
           <div class="hero-actions">
-            <AffiliateButton source={'guide_viewer_' + guide.slug} label="Compare rooms on AVCams →" />
+            <AffiliateButton source={exitSourcePrefix + guide.slug} label={viewerCopy.closingLabel} destinationPath={exitDestinationPath} />
             <span class="paid-link-label">Paid link</span>
           </div>
-          <p class="commercial-disclosure">StripUnion may earn a commission from eligible activity.
-            Browsing this guide does not require a purchase. This is a viewer link, not model registration.</p>
+          <p class="commercial-disclosure">{viewerCopy.disclosure}</p>
         </section>
       )}
 

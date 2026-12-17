@@ -18,13 +18,15 @@ export const GUIDE_OFFER_RULES = Object.freeze({
   'live-cams': Object.freeze({ offer: 'avcams', variant: 'live-cams' }),
   'hentai-anime': Object.freeze({ offer: 'avcams', variant: 'catalog' }),
   'adult-games': Object.freeze({ offer: 'avcams', variant: 'catalog' }),
+  // Owner approved 2026-12-17: referral to official Stripchat model registration through the existing
+  // AVCams /signup/model route. Referral only; never an income claim, job offer or studio route.
+  'creator-platforms': Object.freeze({ offer: 'avcams', variant: 'creator' }),
   'webmaster-affiliate': Object.freeze({ offer: 'stripcash-affiliate-referral', variant: 'webmaster' })
 });
 
 // Categories deliberately outside the current rollout, with the reason on record.
 export const GUIDE_CATEGORIES_NOT_ROUTED = Object.freeze({
   'privacy-safety-payment': 'trust-sensitive safety content: no sponsored exits',
-  'creator-platforms': 'needs model-referral copy review (no earnings claims) before routing',
   'adult-shops': 'second wave: route after the first rollout has measured clicks',
   'vr-ar': 'second wave: route after the first rollout has measured clicks',
   'free-videos': 'second wave: route after the first rollout has measured clicks',

@@ -1,6 +1,6 @@
 import fs from 'node:fs/promises';
 import { execFileSync } from 'node:child_process';
-import { guideCommercialOffer } from '../src/config/guide-commercial-policy.mjs';
+import { guideCommercialOffer, guideCommercialVariant } from '../src/config/guide-commercial-policy.mjs';
 import { pathToFileURL } from 'node:url';
 export function coveragePriorities(audit, search) {
   if (audit.source !== 'compiled_article_html' || !Array.isArray(audit.rows)) throw Error('COMPILED_DETAILED_AUDIT_REQUIRED');
@@ -14,7 +14,7 @@ export function coveragePriorities(audit, search) {
       return {window:w.name,startDate:w.startDate,endDate:w.endDate,clicks:cells.reduce((n,r)=>n+r.clicks,0),impressions:cells.reduce((n,r)=>n+r.impressions,0),observedUrls:[...new Set(cells.map(r=>r.page))],aggregation:'OBSERVED_QUERY_PAGE_CELLS_NOT_PROPERTY_TOTALS'};
     });
     const offer=guideCommercialOffer({slug:row.slug,categorySlug:row.category});
-    const intent=offer==='stripcash-affiliate-referral'?'AFFILIATE_PROGRAM_REVIEW':row.category==='live-cams'?'CAM_AUDIENCE_FIT_REVIEW':offer==='avcams'?'CAM_CROSS_SELL_ROUTED':'NO_ROUTED_OFFER_FOR_CATEGORY';
+    const intent=offer==='stripcash-affiliate-referral'?'AFFILIATE_PROGRAM_REVIEW':row.category==='live-cams'?'CAM_AUDIENCE_FIT_REVIEW':guideCommercialVariant({slug:row.slug,categorySlug:row.category})==='creator'?'MODEL_REFERRAL_ROUTED':offer==='avcams'?'CAM_CROSS_SELL_ROUTED':'NO_ROUTED_OFFER_FOR_CATEGORY';
     const action=row.state==='contextual_affiliate_present'?'MEASURE_EXISTING_PILOT':intent==='NO_ROUTED_OFFER_FOR_CATEGORY'?'HOLD_NO_RELEVANT_APPROVED_OFFER':'REVIEW_CONTEXTUAL_EXIT';
     const current28=signals.find(w=>w.window==='current28');
     return {...row,path,intent,action,signals,priority:(current28?.clicks||0)*100+(current28?.impressions||0)};

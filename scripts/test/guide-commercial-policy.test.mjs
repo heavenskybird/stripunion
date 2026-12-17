@@ -23,10 +23,12 @@ test('routed categories send every guide to the category offer', () => {
     assert.equal(guideCommercialOffer({ slug, categorySlug: 'live-cams' }), 'avcams');
     assert.equal(guideCommercialOffer({ slug, categorySlug: 'hentai-anime' }), 'avcams');
     assert.equal(guideCommercialOffer({ slug, categorySlug: 'adult-games' }), 'avcams');
+    assert.equal(guideCommercialOffer({ slug, categorySlug: 'creator-platforms' }), 'avcams');
     assert.equal(guideCommercialOffer({ slug, categorySlug: 'webmaster-affiliate' }), 'stripcash-affiliate-referral');
   }
   assert.equal(guideCommercialVariant({ categorySlug: 'live-cams' }), 'live-cams');
   assert.equal(guideCommercialVariant({ categorySlug: 'adult-games' }), 'catalog');
+  assert.equal(guideCommercialVariant({ categorySlug: 'creator-platforms' }), 'creator');
   assert.equal(guideCommercialVariant({ categorySlug: 'webmaster-affiliate' }), 'webmaster');
 });
 
@@ -80,4 +82,14 @@ test('targets and non-cash rewards never become approved commercial products', (
     assert.notEqual(offers.find((o) => o.id === id).approval_status, 'approved_active');
   }
   assert.equal(offers.find((o) => o.id === 'erolabs').status, 'ineligible_non_cash');
+});
+
+test('creator exits keep the model-referral guardrails in the shared template', () => {
+  const template = fs.readFileSync('src/components/GuideTemplate.astro', 'utf8');
+  const creator = template.slice(template.indexOf('creator: {'), template.indexOf('const viewerCopy ='));
+  assert.ok(creator.includes('never guaranteed'), 'creator copy must state earnings are never guaranteed');
+  assert.ok(creator.includes('not a job offer'), 'creator disclosure must say this is not a job offer');
+  assert.ok(creator.includes('Age and identity verification apply'), 'creator disclosure must mention age and identity verification');
+  assert.ok(!/\$\s?\d|per (day|week|month)|earn up to|guaranteed income/i.test(creator.replace(/never guaranteed/g, '')), 'creator copy must not state income figures');
+  assert.ok(template.includes("'/signup/model'"), 'creator exits must use the existing model signup route');
 });
