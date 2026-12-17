@@ -6,6 +6,8 @@ on:
       - 'scripts/affiliate-coverage-audit.mjs'
       - 'scripts/test/affiliate-coverage-audit.test.mjs'
       - 'src/components/GuideTemplate.astro'
+      - 'src/config/guide-commercial-policy.mjs'
+      - 'scripts/test/guide-commercial-policy.test.mjs'
       - 'src/data/guides/**'
   workflow_dispatch:
 permissions:
@@ -22,17 +24,19 @@ jobs:
       - name: Install existing dependencies
         run: npm install --no-audit --no-fund
       - name: Offline read-only affiliate coverage audit tests
-        run: node --test scripts/test/affiliate-coverage-audit.test.mjs
+        run: node --test scripts/test/affiliate-coverage-audit.test.mjs scripts/test/guide-commercial-policy.test.mjs
       - name: Build real indexable HTML for accurate article scope
         env:
           PUBLIC_ALLOW_INDEXING: 'true'
         run: npm run build
-      - name: Inventory contextual affiliate exits, no provider calls
-        run: node scripts/affiliate-coverage-audit.mjs > affiliate-coverage.json
+      - name: Inventory contextual affiliate exits and enforce policy coverage, no provider calls
+        run: node scripts/affiliate-coverage-audit.mjs --check > affiliate-coverage.json
       - name: Show business coverage summary without sensitive partner identifiers
+        if: always()
         run: |
-          node -e 'const r=require("./affiliate-coverage.json"); console.log("AFFILIATE_COVERAGE_SUMMARY " + JSON.stringify({source:r.source,sourceGuideFiles:r.sourceGuideFiles,compiledGuidePages:r.compiledGuidePages,contextualAffiliatePresent:r.contextualAffiliatePresent,missingOrUnknown:r.missingOrUnknown,byCategory:r.byCategory}));'
+          node -e 'const r=require("./affiliate-coverage.json"); console.log("AFFILIATE_COVERAGE_SUMMARY " + JSON.stringify({source:r.source,sourceGuideFiles:r.sourceGuideFiles,compiledGuidePages:r.compiledGuidePages,contextualAffiliatePresent:r.contextualAffiliatePresent,missingOrUnknown:r.missingOrUnknown,policy:r.policy,check:r.check,byCategory:r.byCategory}));'
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: affiliate-coverage-${{ github.run_id }}
           path: affiliate-coverage.json
