@@ -3,7 +3,7 @@
   "propertyId": "530171093",
   "startDate": "2026-11-16",
   "endDate": "2026-12-16",
-  "collectedAt": "2026-12-17T06:57:02.388Z",
+  "collectedAt": "2026-12-17T07:23:29.533Z",
   "propertyTimeZone": "Asia/Singapore",
   "rowCount": 485,
   "marketRowCount": 419,
@@ -40627,25 +40627,25 @@
     "windows": [
       {
         "days": 7,
-        "startDate": "2026-12-08",
-        "endDate": "2026-12-14",
+        "startDate": "2026-12-09",
+        "endDate": "2026-12-15",
         "google": {
           "scope": "PROPERTY_TOTAL_BY_DATE",
           "observedDays": 7,
-          "clicks": 444,
-          "impressions": 12805
+          "clicks": 460,
+          "impressions": 13088
         },
         "ga4": [
           {
             "host": "stripunion.com",
             "observedDays": 7,
-            "sessions": 106,
-            "affiliateClickEvents": 41
+            "sessions": 119,
+            "affiliateClickEvents": 43
           },
           {
             "host": "blog.stripunion.com",
-            "observedDays": 5,
-            "sessions": 16,
+            "observedDays": 6,
+            "sessions": 35,
             "affiliateClickEvents": 0
           }
         ],
@@ -40654,25 +40654,25 @@
       },
       {
         "days": 28,
-        "startDate": "2026-11-17",
-        "endDate": "2026-12-14",
+        "startDate": "2026-11-18",
+        "endDate": "2026-12-15",
         "google": {
           "scope": "PROPERTY_TOTAL_BY_DATE",
           "observedDays": 28,
-          "clicks": 1348,
-          "impressions": 41985
+          "clicks": 1402,
+          "impressions": 43130
         },
         "ga4": [
           {
             "host": "stripunion.com",
             "observedDays": 28,
-            "sessions": 392,
-            "affiliateClickEvents": 108
+            "sessions": 402,
+            "affiliateClickEvents": 111
           },
           {
             "host": "blog.stripunion.com",
-            "observedDays": 16,
-            "sessions": 37,
+            "observedDays": 17,
+            "sessions": 56,
             "affiliateClickEvents": 1
           }
         ],
@@ -40686,8 +40686,8 @@
     },
     "partner": {
       "scope": "first-party AVCams click/postback attribution",
-      "collectedAt": "2026-12-16T12:33:08.101Z",
-      "totalClicks": 208,
+      "collectedAt": "2026-12-17T06:57:22.040Z",
+      "totalClicks": 218,
       "totalPostbacks": 27,
       "matchedPostbacks": 5,
       "unmatchedPostbacks": 22,
