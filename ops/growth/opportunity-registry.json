@@ -4,7 +4,7 @@
   "opportunities": [
     {
       "id": "guide-contextual-commission-coverage",
-      "status": "EVALUATED",
+      "status": "DEPLOYED",
       "origin": {
         "issue": 198,
         "url": "https://github.com/heavenskybird/stripunion/issues/198",
@@ -21,10 +21,22 @@
           "url": "https://github.com/heavenskybird/stripunion/issues/198",
           "asOf": "2026-11-15",
           "kind": "issue_and_source_audit"
+        },
+        {
+          "url": "https://github.com/heavenskybird/stripunion/pull/243",
+          "asOf": "2026-12-17T06:56:29Z",
+          "kind": "merged_pr_ci_green",
+          "proof": "Squash-merged after green checks. Compiled-HTML audit: 1,450 of 3,190 guides carry a paid exit, 0 mismatches against the policy (was 5 of 3,190)."
+        },
+        {
+          "url": "https://stripunion.com/guides/hentai-anime-streaming-manga-games-guide/",
+          "asOf": "2026-12-17T10:42:34Z",
+          "kind": "production_http",
+          "proof": "Live fetch of 4 sample guides: a hentai-anime page and a live-cams page show a mid-article and a closing exit, each with a Paid link label and approved AVCams tracking (p1 page, p2 placement); dating and privacy-payment control pages show none. Hostinger build 01a282e5-ec67-7a51-a5a3-e1efef45739a completed 2026-12-17T07:28:13Z from main. NOT yet fetched live: creator-platforms, webmaster-affiliate, adult-games. No clicks or commission measured."
         }
       ],
-      "lastEvidenceAt": "2026-11-15T03:14:54.961824Z",
-      "nextAction": "Owner decision 2026-12-16 widens routing by category (live-cams, hentai-anime, adult-games to AVCams; webmaster-affiliate to StripCash referral). After merge and deployment, verify served exits on a sample per category with `affiliate-coverage-audit.mjs --check`, then measure exact page/placement cohorts over matched 7/28 days; route second-wave categories once first clicks are measured.",
+      "lastEvidenceAt": "2026-12-17T10:42:34Z",
+      "nextAction": "Measure matched 7/28-day cohorts by category and by exact placement (guide_viewer_mid_, guide_viewer_, guide_model_, guide_webmaster_) against the 2026-12-12 baseline of 5 monetized guides; only partner-confirmed USD counts. First fetch one live creator-platforms and one webmaster-affiliate page. Route second-wave categories (vr-ar, free-videos, dating-hookups, premium-videos, adult-shops) only after first clicks are measured.",
       "ownerAction": null,
       "history": [
         {
@@ -39,6 +51,25 @@
           "at": "2026-11-15T03:14:54.961824Z",
           "evidenceUrl": "https://github.com/heavenskybird/stripunion/issues/198",
           "backfillObservedAt": "2026-11-15T03:14:54.961824Z"
+        },
+        {
+          "from": "EVALUATED",
+          "to": "APPROVED",
+          "at": "2026-12-16",
+          "evidenceUrl": "https://github.com/heavenskybird/stripunion/pull/243",
+          "note": "Owner approved category routing 2026-12-16 and creator-platforms 2026-12-17 in chat; recorded here, not independently verifiable from the repository."
+        },
+        {
+          "from": "APPROVED",
+          "to": "IMPLEMENTED",
+          "at": "2026-12-17T06:56:29Z",
+          "evidenceUrl": "https://github.com/heavenskybird/stripunion/pull/243"
+        },
+        {
+          "from": "IMPLEMENTED",
+          "to": "DEPLOYED",
+          "at": "2026-12-17T07:28:13Z",
+          "evidenceUrl": "https://stripunion.com/guides/hentai-anime-streaming-manga-games-guide/"
         }
       ],
       "evaluation": {
@@ -50,9 +81,16 @@
           "qualified_affiliate_clicks",
           "partner_confirmed_USD_earnings"
         ],
-        "status": "NOT_YET_MEASURED"
+        "status": "NOT_YET_MEASURED",
+        "windowStart": "2026-12-17",
+        "dueAt": "2026-12-27T07:28:13Z",
+        "settlingLagDays": 3
       },
-      "historyInterpretation": "Initial discovery uses issue creation time. Later backfill entries record when existing source states were observed; they do not invent original approval/deployment times."
+      "historyInterpretation": "Initial discovery uses issue creation time. Later backfill entries record when existing source states were observed; they do not invent original approval/deployment times.",
+      "productionUrls": [
+        "https://stripunion.com/guides/hentai-anime-streaming-manga-games-guide/",
+        "https://stripunion.com/guides/live-cam-low-bandwidth-session-fit-planner/"
+      ]
     },
     {
       "id": "webmaster-referral-three-page-pilot",
