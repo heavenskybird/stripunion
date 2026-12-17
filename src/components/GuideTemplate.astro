@@ -3,7 +3,7 @@ import { searchCanonical } from '../config/search-canonical.mjs';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import StripCashReferralButton from './StripCashReferralButton.astro';
 import AffiliateButton from './AffiliateButton.astro';
-import { guideCommercialOffer } from '../config/guide-commercial-policy.mjs';
+import { guideCommercialOffer, guideCommercialVariant } from '../config/guide-commercial-policy.mjs';
 
 const { guide } = Astro.props;
 const cover = '/editorial-covers/' + guide.categorySlug + '.svg';
@@ -33,7 +33,30 @@ const faqSchema = guide.faqs?.length ? {
 
 const schemas = faqSchema ? [articleSchema, faqSchema] : [articleSchema];
 const commercialOffer = guideCommercialOffer(guide);
+const commercialVariant = guideCommercialVariant(guide);
 const showStripCashReferralTrial = commercialOffer === 'stripcash-affiliate-referral';
+
+// One compact contextual exit roughly half way through longer guides; the closing card stays.
+const midCtaAfter = guide.sections.length >= 4 ? Math.floor(guide.sections.length / 2) - 1 : -1;
+
+// Copy for the AVCams viewer exit. The live-cams wording is the original, production-verified
+// pilot copy (scripts/commercial-live-readonly.mjs checks it); catalog guides get wording that
+// does not imply the guide topic is connected to the offer.
+const viewerCopy = commercialVariant === 'live-cams'
+  ? {
+      kicker: 'Optional next step · Adults 18+',
+      heading: 'Compare a live-cam browsing option',
+      body: 'AVCams is StripUnion\'s Stripchat-powered browsing destination. Review the room labels, current charges and access conditions before choosing whether to participate. A private-room label is not a promise of anonymity, safety or recording prevention.',
+      inline: 'Comparing live-cam options? See which rooms are live right now.',
+      inlineLabel: 'See live rooms on AVCams →'
+    }
+  : {
+      kicker: 'Optional next step · Adults 18+',
+      heading: 'Prefer live interaction? Compare live-cam rooms',
+      body: 'If you also enjoy live, interactive adult entertainment, AVCams is StripUnion\'s Stripchat-powered browsing destination. Review the room labels, current charges and access conditions before choosing whether to participate. Nothing in this guide depends on it.',
+      inline: 'Want live interaction instead of a catalog? See which rooms are live right now.',
+      inlineLabel: 'See live rooms on AVCams →'
+    };
 ---
 <BaseLayout
   title={guide.title}
@@ -69,6 +92,7 @@ const showStripCashReferralTrial = commercialOffer === 'stripcash-affiliate-refe
 
     <article class="article-body guide-body">
       {guide.sections.map((section, index) => (
+        <Fragment>
         <section id={'section-' + (index + 1)}>
           <h2>{section.heading}</h2>
           {section.paragraphs?.map((paragraph) => <p>{paragraph}</p>)}
@@ -89,6 +113,28 @@ const showStripCashReferralTrial = commercialOffer === 'stripcash-affiliate-refe
             </div>
           )}
         </section>
+        {index === midCtaAfter && commercialOffer === 'avcams' && (
+          <aside class="money-card guide-inline-cta" aria-label="Sponsored link">
+            <p>{viewerCopy.inline}</p>
+            <div class="card-actions">
+              <AffiliateButton source={'guide_viewer_mid_' + guide.slug} label={viewerCopy.inlineLabel} />
+              <span class="paid-link-label">Paid link</span>
+            </div>
+          </aside>
+        )}
+        {index === midCtaAfter && commercialOffer === 'stripcash-affiliate-referral' && (
+          <aside class="money-card guide-inline-cta" aria-label="Sponsored link">
+            <p>Considering an adult webcam affiliate program? Compare StripCash's current terms.</p>
+            <div class="card-actions">
+              <StripCashReferralButton
+                source={'guide_webmaster_mid_' + guide.slug}
+                label="Review StripCash affiliate terms →"
+              />
+              <span class="paid-link-label">Paid link</span>
+            </div>
+          </aside>
+        )}
+        </Fragment>
       ))}
 
       {showStripCashReferralTrial && (
@@ -115,11 +161,9 @@ const showStripCashReferralTrial = commercialOffer === 'stripcash-affiliate-refe
 
       {commercialOffer === 'avcams' && (
         <section class="money-card guide-affiliate-pilot" aria-label="Optional paid live-cam comparison">
-          <span class="kicker">Optional next step · Adults 18+</span>
-          <h2>Compare a live-cam browsing option</h2>
-          <p>AVCams is StripUnion's Stripchat-powered browsing destination. Review the room labels,
-            current charges and access conditions before choosing whether to participate.
-            A private-room label is not a promise of anonymity, safety or recording prevention.</p>
+          <span class="kicker">{viewerCopy.kicker}</span>
+          <h2>{viewerCopy.heading}</h2>
+          <p>{viewerCopy.body}</p>
           <div class="hero-actions">
             <AffiliateButton source={'guide_viewer_' + guide.slug} label="Compare rooms on AVCams →" />
             <span class="paid-link-label">Paid link</span>
@@ -190,6 +234,8 @@ const showStripCashReferralTrial = commercialOffer === 'stripcash-affiliate-refe
     .guide-affiliate-pilot { margin: 28px 0; padding: 24px; display: grid; gap: 14px; }
     .guide-affiliate-pilot p { margin: 0; }
     .guide-affiliate-pilot .commercial-disclosure { font-size: .86rem; opacity: .85; }
+    .guide-inline-cta { margin: 24px 0; padding: 18px 20px; display: grid; gap: 12px; }
+    .guide-inline-cta p { margin: 0; }
 
     .guide-body section { min-width: 0; max-width: 100%; scroll-margin-top: 100px; }
     .guide-body h2, .guide-body p, .guide-body li { overflow-wrap: anywhere; }

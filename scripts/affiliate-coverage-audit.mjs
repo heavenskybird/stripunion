@@ -3,10 +3,16 @@
  * Run after building: node scripts/affiliate-coverage-audit.mjs
  * Source-only fallback is explicitly not a rendered/live audit.
  * Prints only page paths and categories, never tracked URLs or userId values.
+ *
+ * Each guide is compared with src/config/guide-commercial-policy.mjs (the single source of truth
+ * for which guides should carry a sponsored exit). With --check the script exits 1 when a
+ * compiled page that the policy routes has no paid exit, or a page the policy does not route
+ * has one, so a template regression cannot silently drop revenue coverage.
  */
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { guideCommercialOffer } from '../src/config/guide-commercial-policy.mjs';
 
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const rootArg = process.argv.find((arg) => arg.startsWith('--root='));
@@ -58,21 +64,51 @@ if (compiled.length) {
   for (const f of compiled) {
     const slug = path.relative(path.join(root, 'dist/guides'), path.dirname(f)).split(path.sep)[0];
     const html = await fs.readFile(f, 'utf8');
-    rows.push({ slug, category: categoryBySlug.get(slug) || 'unknown', state: classifyCompiled(html) });
+    const category = categoryBySlug.get(slug) || 'unknown';
+    rows.push({ slug, category, policyOffer: guideCommercialOffer({ slug, categorySlug: category }), state: classifyCompiled(html) });
   }
 } else {
   for (const [slug, category] of categoryBySlug) {
-    rows.push({ slug, category, state: templateHasDirectCta ? 'dynamic_template_unverified' : 'no_contextual_affiliate_in_shared_template' });
+    rows.push({
+      slug,
+      category,
+      policyOffer: guideCommercialOffer({ slug, categorySlug: category }),
+      state: templateHasDirectCta ? 'dynamic_template_unverified' : 'no_contextual_affiliate_in_shared_template'
+    });
   }
 }
 
+const isPaid = (row) => row.state === 'contextual_affiliate_present';
 const byCategory = new Map();
 for (const row of rows) {
-  const summary = byCategory.get(row.category) || { category: row.category, total: 0, contextualPaid: 0, missingOrUnknown: 0 };
+  const summary = byCategory.get(row.category) || { category: row.category, total: 0, contextualPaid: 0, missingOrUnknown: 0, policyEligible: 0 };
   summary.total += 1;
-  if (row.state === 'contextual_affiliate_present') summary.contextualPaid += 1;
+  if (isPaid(row)) summary.contextualPaid += 1;
   else summary.missingOrUnknown += 1;
+  if (row.policyOffer) summary.policyEligible += 1;
   byCategory.set(row.category, summary);
+}
+
+// Policy vs reality. In compiled mode these are exact; in source mode they are policy-derived only.
+const policyEligible = rows.filter((r) => r.policyOffer).length;
+const expectedButMissing = mode === 'compiled_article_html' ? rows.filter((r) => r.policyOffer && !isPaid(r)) : [];
+const unexpectedPaid = mode === 'compiled_article_html' ? rows.filter((r) => !r.policyOffer && isPaid(r)) : [];
+const policy = {
+  eligible: policyEligible,
+  eligiblePct: rows.length ? Math.round((policyEligible / rows.length) * 1000) / 10 : 0,
+  expectedButMissing: expectedButMissing.length,
+  unexpectedPaid: unexpectedPaid.length,
+  basis: mode === 'compiled_article_html' ? 'compiled_article_html' : 'policy_only_not_a_rendered_check'
+};
+const checkRequested = process.argv.includes('--check');
+const checkFailures = [];
+if (checkRequested) {
+  if (mode === 'compiled_article_html') {
+    for (const row of expectedButMissing.slice(0, 20)) checkFailures.push(`MISSING_EXPECTED_CTA ${row.category}/${row.slug}`);
+    for (const row of unexpectedPaid.slice(0, 20)) checkFailures.push(`UNEXPECTED_CTA ${row.category}/${row.slug}`);
+  } else if (policyEligible > 0 && !templateHasDirectCta) {
+    checkFailures.push('TEMPLATE_HAS_NO_CTA_BUT_POLICY_ROUTES_GUIDES');
+  }
 }
 
 console.log(JSON.stringify({
@@ -84,8 +120,15 @@ console.log(JSON.stringify({
   assessed: rows.length,
   contextualAffiliatePresent: rows.filter((r) => r.state === 'contextual_affiliate_present').length,
   missingOrUnknown: rows.filter((r) => r.state !== 'contextual_affiliate_present').length,
+  policy,
+  ...(checkRequested ? { check: { passed: checkFailures.length === 0, failures: checkFailures } } : {}),
   byCategory: [...byCategory.values()].sort((a, b) => b.total - a.total || a.category.localeCompare(b.category)),
   ...(process.argv.includes('--details') ? { rows } : {}),
   examples: rows.filter((r) => r.state !== 'contextual_affiliate_present').slice(0, 12),
   caveat: 'Audit lead only: many neutral guides should not have unrelated affiliate links. Confirm topical relevance, exact approved partner and commission attribution. Source inference is not a live deployment test.'
 }, null, 2));
+
+if (checkFailures.length) {
+  console.error(`AFFILIATE_COVERAGE_CHECK_FAILED ${checkFailures.length} issue(s) shown; ${expectedButMissing.length} expected-missing, ${unexpectedPaid.length} unexpected-paid`);
+  process.exitCode = 1;
+}

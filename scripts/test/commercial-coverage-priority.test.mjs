@@ -1,4 +1,11 @@
 import test from 'node:test';import assert from 'node:assert/strict';import {coveragePriorities} from '../commercial-coverage-priority.mjs';
 const search={collectedAt:'2026-11-15',reports:[{status:'ok',snapshot:{siteUrl:'sc-domain:stripunion.com',queryPageRows:[{date:'2026-11-10',page:'https://stripunion.com/guides/game/',clicks:1,impressions:100},{date:'2026-11-10',page:'https://stripunion.com/guides/cam/',clicks:0,impressions:20}]},decisions:[{name:'current28',startDate:'2026-10-16',endDate:'2026-11-12'}]}]};
-test('traffic never authorizes unrelated offers; contextual paid and category review stay distinct',()=>{const r=coveragePriorities({source:'compiled_article_html',rows:[{slug:'game',category:'adult-games',state:'no_contextual_affiliate'},{slug:'cam',category:'live-cams',state:'no_contextual_affiliate'},{slug:'paid',category:'webmaster-affiliate',state:'contextual_affiliate_present'}]},search);assert.equal(r.missingTop20[0].slug,'game');assert.equal(r.missingTop20[0].action,'HOLD_NO_RELEVANT_APPROVED_OFFER');assert.equal(r.approvedCategoryReview[0].slug,'cam');assert.equal(r.missingTop20.length,2);});
+test('routed categories are reviewed by traffic; unrouted and trust-sensitive categories stay on HOLD',()=>{const r=coveragePriorities({source:'compiled_article_html',rows:[{slug:'game',category:'adult-games',state:'no_contextual_affiliate'},{slug:'cam',category:'live-cams',state:'no_contextual_affiliate'},{slug:'safe',category:'privacy-safety-payment',state:'no_contextual_affiliate'},{slug:'paid',category:'webmaster-affiliate',state:'contextual_affiliate_present'}]},search);
+  const by=Object.fromEntries(r.missingTop20.map(x=>[x.slug,x]));
+  assert.equal(r.missingTop20[0].slug,'game');
+  assert.equal(by.game.action,'REVIEW_CONTEXTUAL_EXIT');assert.equal(by.game.intent,'CAM_CROSS_SELL_ROUTED');
+  assert.equal(by.cam.action,'REVIEW_CONTEXTUAL_EXIT');assert.equal(by.cam.intent,'CAM_AUDIENCE_FIT_REVIEW');
+  assert.equal(by.safe.action,'HOLD_NO_RELEVANT_APPROVED_OFFER');
+  assert.equal(r.approvedCategoryReview.map(x=>x.slug).join(','),'game,cam');
+  assert.equal(r.missingTop20.length,3);});
 test('source-only inference cannot be reported as compiled traffic coverage',()=>{assert.throws(()=>coveragePriorities({source:'source_template_inference'},search),/COMPILED/);});
