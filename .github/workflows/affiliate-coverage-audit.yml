@@ -9,6 +9,10 @@ on:
       - 'src/config/guide-commercial-policy.mjs'
       - 'scripts/test/guide-commercial-policy.test.mjs'
       - 'src/data/guides/**'
+  # Daily guard for the autonomous hourly publisher: its commits carry [skip ci], so this scheduled
+  # compiled-HTML audit is what proves every newly published guide got the exit its category requires.
+  schedule:
+    - cron: '23 3 * * *'
   workflow_dispatch:
 permissions:
   contents: read
