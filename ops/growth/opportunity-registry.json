@@ -36,7 +36,7 @@
         }
       ],
       "lastEvidenceAt": "2026-12-17T10:42:34Z",
-      "nextAction": "Measure matched 7/28-day cohorts by category and by exact placement (guide_viewer_mid_, guide_viewer_, guide_model_, guide_webmaster_) against the 2026-12-12 baseline of 5 monetized guides; only partner-confirmed USD counts. First fetch one live creator-platforms and one webmaster-affiliate page. Route second-wave categories (vr-ar, free-videos, dating-hookups, premium-videos, adult-shops) only after first clicks are measured.",
+      "nextAction": "Measure matched 7/28-day cohorts by category and by exact placement (guide_viewer_mid_, guide_viewer_, guide_model_, guide_webmaster_) against the 2026-12-12 baseline of 5 monetized guides; only partner-confirmed USD counts. First fetch one live creator-platforms and one webmaster-affiliate page. Second-wave categories (vr-ar, free-videos, dating-hookups, premium-videos, adult-shops) were released on owner decision 2026-12-18 (safety-slug guides excluded); measure them as their own cohort from the production deploy time, not from 2026-12-17.",
       "ownerAction": null,
       "history": [
         {

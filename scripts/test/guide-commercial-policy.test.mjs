@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import {
   GUIDE_OFFER_RULES,
   GUIDE_CATEGORIES_NOT_ROUTED,
+  isTrustSensitiveGuide,
   guideCommercialOffer,
   guideCommercialVariant
 } from '../../src/config/guide-commercial-policy.mjs';
@@ -30,6 +31,43 @@ test('routed categories send every guide to the category offer', () => {
   assert.equal(guideCommercialVariant({ categorySlug: 'adult-games' }), 'catalog');
   assert.equal(guideCommercialVariant({ categorySlug: 'creator-platforms' }), 'creator');
   assert.equal(guideCommercialVariant({ categorySlug: 'webmaster-affiliate' }), 'webmaster');
+});
+
+test('second-wave entertainment categories route to the AVCams catalog exit (owner decision 2026-12-18)', () => {
+  for (const categorySlug of ['vr-ar', 'free-videos', 'dating-hookups', 'premium-videos', 'adult-shops']) {
+    const guide = { slug: 'compare-catalog-options', categorySlug };
+    assert.equal(guideCommercialOffer(guide), 'avcams', categorySlug);
+    assert.equal(guideCommercialVariant(guide), 'catalog', categorySlug);
+  }
+});
+
+test('second-wave safety guides stay ad-free, matching whole slug words only', () => {
+  for (const slug of [
+    'adult-dating-account-deletion-and-deactivation-audit',
+    'free-adult-video-mobile-privacy-guide',
+    'premium-video-account-security-control-preflight',
+    'adult-shop-age-check-data-transparency-review',
+    'adult-dating-account-login-security-and-recovery-review',
+    'vr-adult-headset-browser-history-autofill-privacy-check'
+  ]) {
+    assert.ok(isTrustSensitiveGuide({ slug }), slug);
+    assert.equal(guideCommercialOffer({ slug, categorySlug: 'dating-hookups' }), null, slug);
+    assert.equal(guideCommercialVariant({ slug, categorySlug: 'dating-hookups' }), null, slug);
+  }
+  for (const slug of [
+    'adult-shop-bundle-included-items-verification',
+    'vr-adult-platform-catalog-availability-verification',
+    'premium-adult-video-subscription-value-comparison'
+  ]) {
+    assert.ok(!isTrustSensitiveGuide({ slug }), slug);
+    assert.equal(guideCommercialOffer({ slug, categorySlug: 'adult-shops' }), 'avcams', slug);
+  }
+});
+
+test('first-wave categories keep routing every guide, safety slugs included (no behaviour change)', () => {
+  for (const categorySlug of ['live-cams', 'hentai-anime', 'adult-games']) {
+    assert.equal(guideCommercialOffer({ slug: 'x-privacy-check', categorySlug }), 'avcams', categorySlug);
+  }
 });
 
 test('the five original pilot guides keep their offer (production acceptance script depends on them)', () => {
