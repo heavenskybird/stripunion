@@ -1,7 +1,7 @@
 {
   "version": 1,
   "idempotency_key": "telegram-autonomy:e843d70b7bb1940929493f58b0f9f5f1d2bd7d21afc695dcb6a2462e823b3917",
-  "status": "reconcile_required",
+  "status": "delivered",
   "attempted_at": "2026-12-19T12:57:28.049Z",
   "evidence": {
     "content_hash": "8a7d0983031f709fb373d6b7c1feb6295fbf04553d690d6411b84f9b201bd6e5",
@@ -9,6 +9,9 @@
     "canonical_url": "https://stripunion.com/best-live-cam-sites",
     "utm_url": "https://stripunion.com/best-live-cam-sites/?utm_source=telegram&utm_medium=social&utm_campaign=social_outbox&utm_content=best-live-cam-sites",
     "topic_key": "best-live-cam-sites",
-    "channel": "@StripUnion"
-  }
+    "channel": "@StripUnion",
+    "provider_message_url": "https://t.me/StripUnion/1613"
+  },
+  "provider_message_id": "1613",
+  "provider_due_at": null
 }
