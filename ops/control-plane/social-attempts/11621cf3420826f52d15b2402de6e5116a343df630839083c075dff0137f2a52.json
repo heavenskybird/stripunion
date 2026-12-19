@@ -1,7 +1,7 @@
 {
   "version": 1,
   "idempotency_key": "telegram-autonomy:1cf545631c4b7acf6e22447bf7bcc7eed0652ace79865744db0cc6dbaee06864",
-  "status": "reconcile_required",
+  "status": "delivered",
   "attempted_at": "2026-12-19T06:58:28.236Z",
   "evidence": {
     "content_hash": "f3e62914972804c91621a34aef8c4c3b4a185da180b60eed2f490fd9ff34a0a4",
@@ -9,6 +9,9 @@
     "canonical_url": "https://stripunion.com/sexlikereal",
     "utm_url": "https://stripunion.com/sexlikereal/?utm_source=telegram&utm_medium=social&utm_campaign=social_outbox&utm_content=sexlikereal",
     "topic_key": "sexlikereal",
-    "channel": "@StripUnion"
-  }
+    "channel": "@StripUnion",
+    "provider_message_url": "https://t.me/StripUnion/1612"
+  },
+  "provider_message_id": "1612",
+  "provider_due_at": null
 }
