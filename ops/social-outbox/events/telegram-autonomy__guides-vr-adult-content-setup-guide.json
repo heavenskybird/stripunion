@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "event_id": "telegram-autonomy:a1f4eed805e95589190ff6916294bc801dafde896ae79baa7191cc75974d1a2d",
+  "idempotency_key": "telegram-autonomy:a1f4eed805e95589190ff6916294bc801dafde896ae79baa7191cc75974d1a2d",
+  "publication_id": "hub:guides-vr-adult-content-setup-guide",
+  "source": "telegram-autonomy",
+  "slug": "guides-vr-adult-content-setup-guide",
+  "title": "VR Adult Content Setup Guide: Headsets, Streaming and Privacy",
+  "excerpt": "Adults 18+ · independent editorial guide · affiliate links disclosed.",
+  "url": "https://stripunion.com/guides/vr-adult-content-setup-guide/",
+  "topic_key": "guides-vr-adult-content-setup-guide",
+  "channel": "telegram",
+  "provider": "telegram",
+  "state": "delivered",
+  "attempt_count": 1,
+  "desired_at": "2026-12-19T17:26:27.878Z",
+  "created_at": "2026-12-19T17:26:27.878Z",
+  "updated_at": "2026-12-19T17:26:38.187Z",
+  "selection_source": "official-search-demand",
+  "selection_checked_at": "2026-12-19T06:28:26.530Z",
+  "selection_evidence": {
+    "impressions": 42,
+    "clicks": 0,
+    "measuredSessions": 2,
+    "analyticsStatus": "OBSERVED",
+    "window": "2026-12-17"
+  },
+  "last_attempt_at": "2026-12-19T17:26:31.546Z",
+  "last_error": null,
+  "expected_delivery_evidence": {
+    "content_hash": "4eb37997a332ee4489d202a9cb183346177d39eb4bc6e9e887699d4f15c08323",
+    "message_text_sha256": "fb3d2556d0efc0cdd5b2d18bb98587edc88d1b2699ea357b7b63330e2a7a3143",
+    "canonical_url": "https://stripunion.com/guides/vr-adult-content-setup-guide",
+    "utm_url": "https://stripunion.com/guides/vr-adult-content-setup-guide/?utm_source=telegram&utm_medium=social&utm_campaign=social_outbox&utm_content=guides-vr-adult-content-setup-guide",
+    "topic_key": "guides-vr-adult-content-setup-guide",
+    "channel": "@StripUnion"
+  },
+  "provider_message_id": "1614",
+  "delivery_evidence": {
+    "content_hash": "4eb37997a332ee4489d202a9cb183346177d39eb4bc6e9e887699d4f15c08323",
+    "message_text_sha256": "fb3d2556d0efc0cdd5b2d18bb98587edc88d1b2699ea357b7b63330e2a7a3143",
+    "canonical_url": "https://stripunion.com/guides/vr-adult-content-setup-guide",
+    "utm_url": "https://stripunion.com/guides/vr-adult-content-setup-guide/?utm_source=telegram&utm_medium=social&utm_campaign=social_outbox&utm_content=guides-vr-adult-content-setup-guide",
+    "topic_key": "guides-vr-adult-content-setup-guide",
+    "channel": "@StripUnion",
+    "provider_message_url": "https://t.me/StripUnion/1614"
+  },
+  "provider_due_at": null,
+  "next_attempt_at": null
+}
