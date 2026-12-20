@@ -1,36 +1,14 @@
 {
   "version": 1,
-  "runId": "50454357117",
-  "startedAt": "2026-12-19T06:27:37Z",
-  "generatedAt": "2026-12-19T06:28:26.618Z",
-  "status": "failed",
+  "runId": "50591865539",
+  "startedAt": "2026-12-20T06:35:30Z",
+  "generatedAt": "2026-12-20T06:36:01.254Z",
+  "status": "degraded",
   "sources": {
     "gsc": {
       "status": "ok",
       "outcome": "success",
-      "collectedAt": "2026-12-19T06:27:39.639Z",
-      "snapshotDate": "2026-12-17",
-      "startDate": "2026-11-17",
-      "endDate": "2026-12-17",
-      "currentRunSnapshot": true,
-      "corruptSnapshotObserved": false,
-      "critical": true
-    },
-    "gsc-blog": {
-      "status": "ok",
-      "outcome": "success",
-      "collectedAt": "2026-12-19T06:27:40.728Z",
-      "snapshotDate": "2026-12-17",
-      "startDate": "2026-11-17",
-      "endDate": "2026-12-17",
-      "currentRunSnapshot": true,
-      "corruptSnapshotObserved": false,
-      "critical": true
-    },
-    "ga4": {
-      "status": "ok",
-      "outcome": "success",
-      "collectedAt": "2026-12-19T06:27:47.119Z",
+      "collectedAt": "2026-12-20T06:35:32.204Z",
       "snapshotDate": "2026-12-18",
       "startDate": "2026-11-18",
       "endDate": "2026-12-18",
@@ -38,11 +16,33 @@
       "corruptSnapshotObserved": false,
       "critical": true
     },
+    "gsc-blog": {
+      "status": "ok",
+      "outcome": "success",
+      "collectedAt": "2026-12-20T06:35:33.334Z",
+      "snapshotDate": "2026-12-18",
+      "startDate": "2026-11-18",
+      "endDate": "2026-12-18",
+      "currentRunSnapshot": true,
+      "corruptSnapshotObserved": false,
+      "critical": true
+    },
+    "ga4": {
+      "status": "ok",
+      "outcome": "success",
+      "collectedAt": "2026-12-20T06:35:39.371Z",
+      "snapshotDate": "2026-12-19",
+      "startDate": "2026-11-19",
+      "endDate": "2026-12-19",
+      "currentRunSnapshot": true,
+      "corruptSnapshotObserved": false,
+      "critical": true
+    },
     "ga4-admin": {
       "status": "ok",
       "outcome": "success",
-      "collectedAt": "2026-12-19T06:27:48.636Z",
-      "snapshotDate": "2026-12-19",
+      "collectedAt": "2026-12-20T06:35:41.326Z",
+      "snapshotDate": "2026-12-20",
       "startDate": null,
       "endDate": null,
       "currentRunSnapshot": true,
@@ -52,8 +52,8 @@
     "clarity": {
       "status": "ok",
       "outcome": "success",
-      "collectedAt": "2026-12-19T06:27:50.555Z",
-      "snapshotDate": "2026-12-19",
+      "collectedAt": "2026-12-20T06:35:43.047Z",
+      "snapshotDate": "2026-12-20",
       "startDate": null,
       "endDate": null,
       "currentRunSnapshot": true,
@@ -63,8 +63,8 @@
     "bing": {
       "status": "ok",
       "outcome": "success",
-      "collectedAt": "2026-12-19T06:28:03.428Z",
-      "snapshotDate": "2026-12-18",
+      "collectedAt": "2026-12-20T06:35:53.919Z",
+      "snapshotDate": "2026-12-19",
       "startDate": null,
       "endDate": null,
       "currentRunSnapshot": true,
@@ -85,8 +85,8 @@
     "stripcash": {
       "status": "ok",
       "outcome": "success",
-      "collectedAt": "2026-12-19T06:28:05.784Z",
-      "snapshotDate": "2026-12-18",
+      "collectedAt": "2026-12-20T06:35:56.743Z",
+      "snapshotDate": "2026-12-19",
       "startDate": null,
       "endDate": null,
       "currentRunSnapshot": true,
@@ -96,8 +96,8 @@
     "attribution": {
       "status": "ok",
       "outcome": "success",
-      "collectedAt": "2026-12-19T06:28:06.185Z",
-      "snapshotDate": "2026-12-18",
+      "collectedAt": "2026-12-20T06:35:57.175Z",
+      "snapshotDate": "2026-12-19",
       "startDate": null,
       "endDate": null,
       "currentRunSnapshot": true,
@@ -107,10 +107,10 @@
     "search-growth": {
       "status": "ok",
       "outcome": "success",
-      "collectedAt": "2026-12-19T06:28:26.530Z",
-      "snapshotDate": "2026-12-17",
-      "startDate": "2026-10-23",
-      "endDate": "2026-12-17",
+      "collectedAt": "2026-12-20T06:36:01.145Z",
+      "snapshotDate": "2026-12-18",
+      "startDate": "2026-10-24",
+      "endDate": "2026-12-18",
       "currentRunSnapshot": true,
       "corruptSnapshotObserved": false,
       "critical": false
@@ -121,8 +121,8 @@
       "critical": true
     },
     "blog-health": {
-      "status": "failed",
-      "outcome": "failure",
+      "status": "ok",
+      "outcome": "success",
       "critical": true
     }
   }
