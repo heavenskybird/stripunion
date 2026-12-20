@@ -1,6 +1,8 @@
 {
   "version": 1,
   "idempotency_key": "astro:vr-adult-managed-headset-policy-and-account-separation:x",
-  "status": "reconcile_required",
-  "attempted_at": "2026-12-20T10:19:56.901Z"
+  "status": "scheduled",
+  "attempted_at": "2026-12-20T10:19:56.901Z",
+  "provider_message_id": "6b27abd18853afb10b23ae77",
+  "provider_due_at": "2026-12-20T10:29:59.700Z"
 }
