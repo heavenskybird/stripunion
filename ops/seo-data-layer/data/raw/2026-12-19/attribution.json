@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-20T06:35:57.175Z",
+  "collectedAt": "2026-12-20T10:12:40.571Z",
   "receiverConnected": true,
   "postbackJoinReady": true,
   "diagnostics": {
@@ -15,7 +15,7 @@
     "missingTransactionId": 11
   },
   "reportScope": "first-party AVCams click/postback attribution",
-  "totalClicks": 238,
+  "totalClicks": 240,
   "totalPostbacks": 28,
   "matchedPostbacks": 5,
   "unmatchedPostbacks": 23,
@@ -76,7 +76,7 @@
       "revenueByCurrency": {}
     },
     "stripchat-alternatives": {
-      "clicks": 70,
+      "clicks": 72,
       "postbacks": 2,
       "matchedPostbacks": 2,
       "eventCounts": {
@@ -234,7 +234,7 @@
       "revenueByCurrency": {}
     },
     "stripchat_alternatives_hero": {
-      "clicks": 60,
+      "clicks": 62,
       "postbacks": 2,
       "matchedPostbacks": 2,
       "eventCounts": {
@@ -459,5 +459,5 @@
     }
   },
   "byExperiment": {},
-  "updatedAt": "2026-12-19T23:50:48.480Z"
+  "updatedAt": "2026-12-20T08:49:22.472Z"
 }
