@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-20T10:12:40.571Z",
+  "collectedAt": "2026-12-20T11:14:16.901Z",
   "receiverConnected": true,
   "postbackJoinReady": true,
   "diagnostics": {
@@ -15,7 +15,7 @@
     "missingTransactionId": 11
   },
   "reportScope": "first-party AVCams click/postback attribution",
-  "totalClicks": 240,
+  "totalClicks": 242,
   "totalPostbacks": 28,
   "matchedPostbacks": 5,
   "unmatchedPostbacks": 23,
@@ -86,14 +86,14 @@
       "revenueByCurrency": {}
     },
     "stripchat-vs-livejasmin": {
-      "clicks": 4,
+      "clicks": 5,
       "postbacks": 0,
       "matchedPostbacks": 0,
       "eventCounts": {},
       "revenueByCurrency": {}
     },
     "stripchat-app": {
-      "clicks": 14,
+      "clicks": 15,
       "postbacks": 0,
       "matchedPostbacks": 0,
       "eventCounts": {},
@@ -251,7 +251,7 @@
       "revenueByCurrency": {}
     },
     "stripchat_app_hero": {
-      "clicks": 13,
+      "clicks": 14,
       "postbacks": 0,
       "matchedPostbacks": 0,
       "eventCounts": {},
@@ -456,8 +456,15 @@
       "matchedPostbacks": 0,
       "eventCounts": {},
       "revenueByCurrency": {}
+    },
+    "stripchat_vs_livejasmin_mid": {
+      "clicks": 1,
+      "postbacks": 0,
+      "matchedPostbacks": 0,
+      "eventCounts": {},
+      "revenueByCurrency": {}
     }
   },
   "byExperiment": {},
-  "updatedAt": "2026-12-20T08:49:22.472Z"
+  "updatedAt": "2026-12-20T10:45:01.097Z"
 }
