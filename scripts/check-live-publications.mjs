@@ -58,7 +58,8 @@ export async function probeUrl(url, timeoutMs = 7_000, fetchImpl = fetch) {
     }
   } catch (error) {
     return { url, status: 0, classification: 'transport-error', ok: false,
-      error: ['TimeoutError', 'AbortError'].includes(error?.name) ? error.name : 'NetworkError' };
+      error: ['TimeoutError', 'AbortError'].includes(error?.name) ? error.name : 'NetworkError',
+      cause: String(error?.cause?.code || error?.cause?.name || '').slice(0, 40) || undefined };
   }
 }
 
