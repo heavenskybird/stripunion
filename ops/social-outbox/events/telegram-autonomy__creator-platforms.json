@@ -11,18 +11,40 @@
   "topic_key": "creator-platforms",
   "channel": "telegram",
   "provider": "telegram",
-  "state": "pending",
-  "attempt_count": 0,
+  "state": "delivered",
+  "attempt_count": 1,
   "desired_at": "2026-12-20T04:57:19.762Z",
   "created_at": "2026-12-20T04:57:19.762Z",
-  "updated_at": "2026-12-20T04:57:19.762Z",
+  "updated_at": "2026-12-20T06:49:46.245Z",
   "selection_source": "official-search-demand",
-  "selection_checked_at": "2026-12-19T06:28:26.530Z",
+  "selection_checked_at": "2026-12-20T06:36:01.145Z",
   "selection_evidence": {
     "impressions": 34,
     "clicks": 0,
     "measuredSessions": 0,
     "analyticsStatus": "OBSERVED",
     "window": "2026-12-17"
-  }
+  },
+  "last_attempt_at": "2026-12-20T06:49:39.718Z",
+  "last_error": null,
+  "expected_delivery_evidence": {
+    "content_hash": "7caa603de1bf2c9b55539d9e60addf8684b199e05473529a51ad87cfabeeda4d",
+    "message_text_sha256": "2a63947d2b183b4a132563e38d4f11c5e761daa83b740b318fd4909273b0dbd5",
+    "canonical_url": "https://stripunion.com/creator-platforms",
+    "utm_url": "https://stripunion.com/creator-platforms/?utm_source=telegram&utm_medium=social&utm_campaign=social_outbox&utm_content=creator-platforms",
+    "topic_key": "creator-platforms",
+    "channel": "@StripUnion"
+  },
+  "provider_message_id": "1616",
+  "delivery_evidence": {
+    "content_hash": "7caa603de1bf2c9b55539d9e60addf8684b199e05473529a51ad87cfabeeda4d",
+    "message_text_sha256": "2a63947d2b183b4a132563e38d4f11c5e761daa83b740b318fd4909273b0dbd5",
+    "canonical_url": "https://stripunion.com/creator-platforms",
+    "utm_url": "https://stripunion.com/creator-platforms/?utm_source=telegram&utm_medium=social&utm_campaign=social_outbox&utm_content=creator-platforms",
+    "topic_key": "creator-platforms",
+    "channel": "@StripUnion",
+    "provider_message_url": "https://t.me/StripUnion/1616"
+  },
+  "provider_due_at": null,
+  "next_attempt_at": null
 }
