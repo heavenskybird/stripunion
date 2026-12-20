@@ -1,8 +1,9 @@
 {
   "version": 1,
   "idempotency_key": "astro:adult-shop-age-check-data-transparency-review:x",
-  "status": "scheduled",
+  "status": "delivered",
   "attempted_at": "2026-12-20T17:56:38.222Z",
   "provider_message_id": "6b2816da0a2e7b2b4286777b",
-  "provider_due_at": "2026-12-20T18:06:40.864Z"
+  "provider_due_at": "2026-12-20T18:06:40.864Z",
+  "reconciled_at": "2026-12-20T20:58:27.997Z"
 }
