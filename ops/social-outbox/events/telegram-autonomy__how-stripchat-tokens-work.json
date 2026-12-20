@@ -11,11 +11,11 @@
   "topic_key": "how-stripchat-tokens-work",
   "channel": "telegram",
   "provider": "telegram",
-  "state": "pending",
-  "attempt_count": 0,
+  "state": "delivered",
+  "attempt_count": 1,
   "desired_at": "2026-12-20T18:59:15.542Z",
   "created_at": "2026-12-20T18:59:15.542Z",
-  "updated_at": "2026-12-20T18:59:15.542Z",
+  "updated_at": "2026-12-20T23:38:45.095Z",
   "selection_source": "official-search-demand",
   "selection_checked_at": "2026-12-20T14:19:59.757Z",
   "selection_evidence": {
@@ -24,5 +24,27 @@
     "measuredSessions": 28,
     "analyticsStatus": "OBSERVED",
     "window": "2026-12-18"
-  }
+  },
+  "last_attempt_at": "2026-12-20T23:38:38.162Z",
+  "last_error": null,
+  "expected_delivery_evidence": {
+    "content_hash": "cd9f9c288eff4808f7ead86aeddd30ca2fe00e4b0b06b180f097704dabd36031",
+    "message_text_sha256": "28cd3d8bc1979a51849aef9a083321fc6324bcdee36d3fd311013ca798c42420",
+    "canonical_url": "https://stripunion.com/how-stripchat-tokens-work",
+    "utm_url": "https://stripunion.com/how-stripchat-tokens-work/?utm_source=telegram&utm_medium=social&utm_campaign=social_outbox&utm_content=how-stripchat-tokens-work",
+    "topic_key": "how-stripchat-tokens-work",
+    "channel": "@StripUnion"
+  },
+  "provider_message_id": "1618",
+  "delivery_evidence": {
+    "content_hash": "cd9f9c288eff4808f7ead86aeddd30ca2fe00e4b0b06b180f097704dabd36031",
+    "message_text_sha256": "28cd3d8bc1979a51849aef9a083321fc6324bcdee36d3fd311013ca798c42420",
+    "canonical_url": "https://stripunion.com/how-stripchat-tokens-work",
+    "utm_url": "https://stripunion.com/how-stripchat-tokens-work/?utm_source=telegram&utm_medium=social&utm_campaign=social_outbox&utm_content=how-stripchat-tokens-work",
+    "topic_key": "how-stripchat-tokens-work",
+    "channel": "@StripUnion",
+    "provider_message_url": "https://t.me/StripUnion/1618"
+  },
+  "provider_due_at": null,
+  "next_attempt_at": null
 }
