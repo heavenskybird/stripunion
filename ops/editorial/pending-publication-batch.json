@@ -1,37 +1,37 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T15:38:19.284Z",
+  "generatedAt": "2026-12-20T18:00:02.878Z",
   "targetCount": 5,
   "count": 5,
   "carryoverCount": 0,
-  "generatedCount": 0,
+  "generatedCount": 5,
   "artifactFiles": [
-    "ops/editorial/content-artifacts/premium-video-library-sampling-by-device-and-network-conditions.json",
-    "ops/editorial/content-artifacts/webmaster-affiliate-reported-revenue-currency-basis-check.json",
-    "ops/editorial/content-artifacts/creator-platform-member-promise-delivery-capacity-audit.json",
-    "ops/editorial/content-artifacts/vr-adult-library-labels-format-claim-verification.json",
-    "ops/editorial/content-artifacts/hentai-anime-result-type-and-format-verification-workflow.json"
+    "ops/editorial/content-artifacts/free-video-platform-sponsored-placement-audit.json",
+    "ops/editorial/content-artifacts/adult-games-save-portability-before-storefront-move.json",
+    "ops/editorial/content-artifacts/adult-shop-regional-delivery-restriction-check.json",
+    "ops/editorial/content-artifacts/adult-platform-payment-currency-conversion-records.json",
+    "ops/editorial/content-artifacts/premium-video-membership-plan-entitlement-boundary.json"
   ],
   "guideFiles": [
-    "src/data/guides/premium-video-library-sampling-by-device-and-network-conditions.js",
-    "src/data/guides/webmaster-affiliate-reported-revenue-currency-basis-check.js",
-    "src/data/guides/creator-platform-member-promise-delivery-capacity-audit.js",
-    "src/data/guides/vr-adult-library-labels-format-claim-verification.js",
-    "src/data/guides/hentai-anime-result-type-and-format-verification-workflow.js"
+    "src/data/guides/free-video-platform-sponsored-placement-audit.js",
+    "src/data/guides/adult-games-save-portability-before-storefront-move.js",
+    "src/data/guides/adult-shop-regional-delivery-restriction-check.js",
+    "src/data/guides/adult-platform-payment-currency-conversion-records.js",
+    "src/data/guides/premium-video-membership-plan-entitlement-boundary.js"
   ],
   "categories": [
-    "premium-videos",
-    "webmaster-affiliate",
-    "creator-platforms",
-    "vr-ar",
-    "hentai-anime"
+    "free-videos",
+    "adult-games",
+    "adult-shops",
+    "privacy-safety-payment",
+    "premium-videos"
   ],
   "backlogIds": [
-    "premium-video-library-sampling-by-device-and-network-conditions",
-    "webmaster-affiliate-reported-revenue-currency-basis-check",
-    "creator-platform-member-promise-delivery-capacity-audit",
-    "vr-adult-library-labels-format-claim-verification",
-    "hentai-anime-result-type-and-format-verification-workflow"
+    "free-video-platform-sponsored-placement-audit",
+    "adult-games-save-portability-before-storefront-move",
+    "adult-shop-regional-delivery-restriction-check",
+    "adult-platform-payment-currency-conversion-records",
+    "premium-video-membership-plan-entitlement-boundary"
   ],
   "skippedCarryover": [],
   "growthIntelligence": {
@@ -43,8 +43,5 @@
     "ctaSignalCount": 0,
     "behaviorSignalCount": 0
   },
-  "r1CycleId": "50644840241",
-  "mode": "recovery",
-  "recoveryCount": 5,
-  "phase": "closed"
+  "r1CycleId": "50659823312"
 }
