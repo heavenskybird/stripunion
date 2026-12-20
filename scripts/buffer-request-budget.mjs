@@ -3,8 +3,8 @@ import { journal, validateCap } from './social-outbox-safety.mjs';
 const identity = 'provider:buffer:request-budget:v1';
 const dayMs = 86_400_000;
 export async function reserveBufferRequest(store, now = Date.now(), { daily = 12, monthly = 30 } = {}) {
-  daily = validateCap(daily, 12);
-  monthly = validateCap(monthly, 100);
+  daily = validateCap(daily, 60);
+  monthly = validateCap(monthly, 700);
   const old = store.state;
   if (old && (old.kind !== 'buffer-request-budget' || old.idempotency_key !== identity ||
       !Number.isFinite(old.windowStartedAt) || old.windowStartedAt > now ||
@@ -23,8 +23,8 @@ export async function reserveBufferRequest(store, now = Date.now(), { daily = 12
 export async function budgetedBufferFetch(url, options, { store, fetchImpl = fetch, now = Date.now, purpose = 'delivery' } = {}) {
   store ||= await journal({ idempotency_key: identity });
   await reserveBufferRequest(store, now(), {
-    daily: Math.min(Number(process.env.BUFFER_REQUEST_DAILY_BUDGET ?? 12), purpose === 'analytics' ? 6 : 12),
-    monthly: Math.min(Number(process.env.BUFFER_REQUEST_30D_BUDGET ?? 30), purpose === 'analytics' ? 20 : 100)
+    daily: Math.min(Number(process.env.BUFFER_REQUEST_DAILY_BUDGET ?? 12), purpose === 'analytics' ? 6 : 60),
+    monthly: Math.min(Number(process.env.BUFFER_REQUEST_30D_BUDGET ?? 30), purpose === 'analytics' ? 20 : 700)
   });
   const response = await fetchImpl(url, { ...options, signal: options?.signal || AbortSignal.timeout(15_000) });
   // A quota denial stops all cooperating callers. No retries and no paid upgrade.
