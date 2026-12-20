@@ -1,0 +1,44 @@
+name: URL inspection diagnostics
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '41 2 * * 1'
+permissions:
+  contents: write
+concurrency:
+  group: url-inspection
+  cancel-in-progress: false
+jobs:
+  inspect:
+    if: github.repository == 'heavenskybird/stripunion'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install collector dependencies
+        working-directory: ops/seo-data-layer
+        run: npm install --no-audit --no-fund
+      - name: Inspect a sample of URLs with the official Google API (read-only)
+        working-directory: ops/seo-data-layer
+        env:
+          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+          GSC_SITE_URL: ${{ vars.GSC_SITE_URL }}
+          URL_INSPECTION_SAMPLE: '200'
+        run: node src/collectors/url-inspection.mjs
+      - name: Persist result
+        run: |
+          git config user.name "stripunion-seo-data"
+          git config user.email "actions@users.noreply.github.com"
+          git add ops/seo-data-layer/data/url-inspection/latest.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "data: update URL inspection sample [skip ci]"
+          for attempt in 1 2 3; do
+            if git push origin HEAD:main; then exit 0; fi
+            git pull --rebase origin main
+          done
+          exit 1
