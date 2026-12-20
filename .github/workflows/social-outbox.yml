@@ -90,8 +90,16 @@ jobs:
         if: steps.operator.outputs.send_enabled == 'true'
         run: npm run social:outbox:sync
 
-      - name: Reconcile historical Buffer deliveries
+      - name: Check whether a native X post is actually due
         if: steps.operator.outputs.send_enabled == 'true' && steps.operator.outputs.x_send_enabled == 'true'
+        id: x_due
+        env:
+          SOCIAL_OUTBOX_X_DAILY_CAP: ${{ vars.SOCIAL_OUTBOX_X_DAILY_CAP || '3' }}
+          SOCIAL_OUTBOX_X_MIN_INTERVAL_MINUTES: ${{ vars.SOCIAL_OUTBOX_X_MIN_INTERVAL_MINUTES || '180' }}
+        run: node scripts/social-outbox-x-due.mjs
+
+      - name: Reconcile historical Buffer deliveries
+        if: steps.operator.outputs.send_enabled == 'true' && steps.operator.outputs.x_send_enabled == 'true' && steps.x_due.outputs.x_due == 'true'
         id: reconcile_buffer
         continue-on-error: true
         env:
@@ -102,6 +110,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           BUFFER_CHANNEL_ID: ${{ vars.BUFFER_CHANNEL_ID }}
+          BUFFER_REQUEST_DAILY_BUDGET: ${{ vars.BUFFER_REQUEST_DAILY_BUDGET || '40' }}
+          BUFFER_REQUEST_30D_BUDGET: ${{ vars.BUFFER_REQUEST_30D_BUDGET || '600' }}
         run: npm run social:outbox:reconcile:buffer
 
       - name: Process safe pending deliveries
@@ -117,9 +127,11 @@ jobs:
           SOCIAL_OUTBOX_BATCH_SIZE: ${{ vars.SOCIAL_OUTBOX_BATCH_SIZE || '1' }}
           TELEGRAM_AUTONOMY_ENABLED: 'true'
           SOCIAL_OUTBOX_TIMEZONE: Asia/Shanghai
-          SOCIAL_OUTBOX_X_DAILY_CAP: ${{ vars.SOCIAL_OUTBOX_X_DAILY_CAP || '1' }}
-          SOCIAL_OUTBOX_X_MIN_INTERVAL_MINUTES: '1440'
+          SOCIAL_OUTBOX_X_DAILY_CAP: ${{ vars.SOCIAL_OUTBOX_X_DAILY_CAP || '3' }}
+          SOCIAL_OUTBOX_X_MIN_INTERVAL_MINUTES: ${{ vars.SOCIAL_OUTBOX_X_MIN_INTERVAL_MINUTES || '180' }}
           SOCIAL_OUTBOX_TELEGRAM_DAILY_CAP: ${{ vars.SOCIAL_OUTBOX_TELEGRAM_DAILY_CAP || '3' }}
+          BUFFER_REQUEST_DAILY_BUDGET: ${{ vars.BUFFER_REQUEST_DAILY_BUDGET || '40' }}
+          BUFFER_REQUEST_30D_BUDGET: ${{ vars.BUFFER_REQUEST_30D_BUDGET || '600' }}
           BUFFER_API_KEY: ${{ steps.operator.outputs.x_send_enabled == 'true' && secrets.BUFFER_API_KEY || '' }}
           BUFFER_CHANNEL_ID: ${{ steps.operator.outputs.x_send_enabled == 'true' && vars.BUFFER_CHANNEL_ID || '' }}
           TELEGRAM_BOT_TOKEN: ${{ steps.operator.outputs.telegram_send_enabled == 'true' && secrets.TELEGRAM_BOT_TOKEN || '' }}
