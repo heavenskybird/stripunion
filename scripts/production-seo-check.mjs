@@ -37,9 +37,9 @@ if (!failed) {
     ['robots references production sitemap', robots.includes('Sitemap: https://stripunion.com/sitemap.xml')],
     ['robots does not block all crawling', !robots.includes('Disallow: /')],
     ['sitemap uses production domain', sitemap.includes('<loc>https://stripunion.com/')],
-    ['sitemap has Stripchat review', sitemap.includes('<loc>https://stripunion.com/stripchat</loc>')],
-    ['sitemap has Stripchat pricing', sitemap.includes('<loc>https://stripunion.com/stripchat-pricing</loc>')],
-    ['sitemap has comparison page', sitemap.includes('<loc>https://stripunion.com/stripchat-vs-chaturbate</loc>')],
+    ['sitemap has Stripchat review', sitemap.includes('<loc>https://stripunion.com/stripchat/</loc>')],
+    ['sitemap has Stripchat pricing', sitemap.includes('<loc>https://stripunion.com/stripchat-pricing/</loc>')],
+    ['sitemap has comparison page', sitemap.includes('<loc>https://stripunion.com/stripchat-vs-chaturbate/</loc>')],
     ['sitemap has no staging URL', !/https:\/\/[^<\s]*hostingersite\.com/i.test(sitemap)],
     ['affiliate disclosure is not in sitemap', !sitemap.includes('/affiliate-disclosure')]
   ];
