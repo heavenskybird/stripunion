@@ -48,7 +48,9 @@ async function main() {
     ...seededShuffle(await loadGuides(), date).slice(0, SAMPLE - CORE.length)];
   const client = google.searchconsole({ version: 'v1', auth: googleAuth(['https://www.googleapis.com/auth/webmasters.readonly']) });
   const results = [];
-  for (const item of sample) {
+  let stop = false;
+  const inspectOne = async (item) => {
+    if (stop) return;
     try {
       const { data } = await client.urlInspection.index.inspect({ requestBody: { inspectionUrl: item.url, siteUrl, languageCode: 'en-US' } });
       const r = data.inspectionResult?.indexStatusResult || {};
@@ -57,9 +59,12 @@ async function main() {
         googleCanonical: r.googleCanonical || null, userCanonical: r.userCanonical || null, crawledAs: r.crawledAs || null });
     } catch (error) {
       results.push({ ...item, error: String(error?.code || error?.status || error?.message || 'error').slice(0, 60) });
-      if (error?.code === 429 || error?.status === 429) break;
+      if (error?.code === 429 || error?.status === 429) stop = true;
     }
-    await new Promise(r => setTimeout(r, 250));
+  };
+  const deadline = Date.now() + 12 * 60_000;
+  for (let i = 0; i < sample.length && !stop && Date.now() < deadline; i += 5) {
+    await Promise.all(sample.slice(i, i + 5).map(inspectOne));
   }
   const ok = results.filter(r => !r.error);
   const payload = { source: 'google-url-inspection-api', collectedAt: new Date().toISOString(), siteUrl, sampleRequested: sample.length,
