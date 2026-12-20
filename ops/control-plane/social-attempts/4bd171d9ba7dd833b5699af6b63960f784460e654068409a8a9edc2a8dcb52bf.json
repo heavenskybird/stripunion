@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "idempotency_key": "telegram-autonomy:a5264f2e83de162ec1c6c10ff9c1769c232a5ee22d51c1f64ceb9dc4ed700022",
+  "status": "reconcile_required",
+  "attempted_at": "2026-12-20T23:38:38.162Z",
+  "evidence": {
+    "content_hash": "cd9f9c288eff4808f7ead86aeddd30ca2fe00e4b0b06b180f097704dabd36031",
+    "message_text_sha256": "28cd3d8bc1979a51849aef9a083321fc6324bcdee36d3fd311013ca798c42420",
+    "canonical_url": "https://stripunion.com/how-stripchat-tokens-work",
+    "utm_url": "https://stripunion.com/how-stripchat-tokens-work/?utm_source=telegram&utm_medium=social&utm_campaign=social_outbox&utm_content=how-stripchat-tokens-work",
+    "topic_key": "how-stripchat-tokens-work",
+    "channel": "@StripUnion"
+  }
+}
