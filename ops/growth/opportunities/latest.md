@@ -2,7 +2,7 @@
 
 Sources: GSC 2026-12-18 · Bing 2026-12-19 · GA4 2026-12-19 · Clarity 2026-12-20 · Attribution 2026-12-19 · StripCash 2026-12-19 · competitor snapshot 2026-12-20 · diff 2026-12-20.
 
-Query hygiene: canonical clustering enabled · synthetic/prompt-like rows dropped: 118 · off-topic/broad Bing expansion rows dropped: 153.
+Query hygiene: canonical clustering enabled · synthetic/prompt-like rows dropped: 118 · off-topic/broad Bing expansion rows dropped: 149.
 
 WordPress draft inventory: unavailable in this run; no draft rows or publish-ready count are inferred.
 
@@ -10,21 +10,21 @@ StripCash aggregate funnel connected: 3 signups · 1 verified · 0 purchases · 
 
 ## Keyword expansion from Bing
 
-1. **xhamster.** — 3659628 Bing keyword-research impressions signal; seed(s): xhamster review, xhamster site overview, xhamster reviews; use: refresh_existing:/xhamster.
-2. **xhamster .com** — 538760 Bing keyword-research impressions signal; seed(s): xhamster review, xhamster site overview, xhamster reviews; use: refresh_existing:/xhamster.
+1. **xhamster** — 3647100 Bing keyword-research impressions signal; seed(s): xhamster site overview, xhamster reviews; use: refresh_existing:/xhamster.
+2. **xhamster com** — 773342 Bing keyword-research impressions signal; seed(s): xhamster review, xhamster site overview, xhamster reviews; use: refresh_existing:/xhamster.
 3. **xhampster** — 277866 Bing keyword-research impressions signal; seed(s): xhamster site overview; use: refresh_existing:/xhamster.
-4. **hamster porn** — 199214 Bing keyword-research impressions signal; seed(s): xhamster review, xhamster site overview; use: refresh_existing:/xhamster.
-5. **xhamster porn** — 77282 Bing keyword-research impressions signal; seed(s): xhamster site overview, xhamster reviews; use: refresh_existing:/xhamster.
-6. **homemade porn** — 54382 Bing keyword-research impressions signal; seed(s): xhamster site overview; use: new_content_candidate.
-7. **xhamster live** — 41350 Bing keyword-research impressions signal; seed(s): xhamster reviews; use: refresh_existing:/xhamster.
-8. **hamster xxx** — 28386 Bing keyword-research impressions signal; seed(s): xhamster review, xhamster site overview; use: refresh_existing:/xhamster.
-9. **xxx hamster** — 26444 Bing keyword-research impressions signal; seed(s): xhamster review, xhamster site overview; use: refresh_existing:/xhamster.
-10. **xhamster gay** — 25886 Bing keyword-research impressions signal; seed(s): xhamster reviews; use: refresh_existing:/xhamster.
-11. **xhamsters** — 25332 Bing keyword-research impressions signal; seed(s): xhamster reviews; use: refresh_existing:/xhamster.
-12. **live porn** — 22595 Bing keyword-research impressions signal; seed(s): live cam sites; use: new_content_candidate.
-13. **xxxhamster** — 22182 Bing keyword-research impressions signal; seed(s): xhamster site overview, xhamster reviews; use: refresh_existing:/xhamster.
+4. **chaterbate** — 223737 Bing keyword-research impressions signal; seed(s): chaturbate alternatives; use: refresh_existing:/chaturbate-alternatives.
+5. **hamster porn** — 199214 Bing keyword-research impressions signal; seed(s): xhamster review, xhamster site overview; use: refresh_existing:/xhamster.
+6. **chaturbate com** — 79364 Bing keyword-research impressions signal; seed(s): chaturbate alternatives; use: refresh_existing:/chaturbate.
+7. **homemade porn** — 54382 Bing keyword-research impressions signal; seed(s): xhamster site overview; use: new_content_candidate.
+8. **hamster xxx** — 42579 Bing keyword-research impressions signal; seed(s): xhamster review, xhamster site overview, xhamster reviews; use: refresh_existing:/xhamster.
+9. **xxx hamster** — 39666 Bing keyword-research impressions signal; seed(s): xhamster review, xhamster site overview, xhamster reviews; use: refresh_existing:/xhamster.
+10. **xhamster porn** — 38641 Bing keyword-research impressions signal; seed(s): xhamster site overview; use: refresh_existing:/xhamster.
+11. **xhamster gay** — 25886 Bing keyword-research impressions signal; seed(s): xhamster reviews; use: refresh_existing:/xhamster.
+12. **xhamsters** — 25332 Bing keyword-research impressions signal; seed(s): xhamster review; use: refresh_existing:/xhamster.
+13. **live porn** — 22595 Bing keyword-research impressions signal; seed(s): live cam sites; use: new_content_candidate.
 14. **xhampster.com** — 15000 Bing keyword-research impressions signal; seed(s): xhamster site overview; use: refresh_existing:/xhamster.
-15. **xhamter** — 14272 Bing keyword-research impressions signal; seed(s): xhamster site overview, xhamster reviews; use: refresh_existing:/xhamster.
+15. **xhamsters.com** — 14145 Bing keyword-research impressions signal; seed(s): xhamster site overview; use: refresh_existing:/xhamster.
 
 ## Rising keyword signals
 
