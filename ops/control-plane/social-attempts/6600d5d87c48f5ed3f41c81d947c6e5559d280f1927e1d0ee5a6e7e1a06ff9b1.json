@@ -1,8 +1,9 @@
 {
   "version": 1,
   "idempotency_key": "astro:adult-games-age-check-data-review-before-browsing:x",
-  "status": "scheduled",
+  "status": "delivered",
   "attempted_at": "2026-12-20T13:40:02.716Z",
   "provider_message_id": "6b27dab7425e7504c4aa609b",
-  "provider_due_at": "2026-12-20T13:50:05.800Z"
+  "provider_due_at": "2026-12-20T13:50:05.800Z",
+  "reconciled_at": "2026-12-20T17:56:34.597Z"
 }
