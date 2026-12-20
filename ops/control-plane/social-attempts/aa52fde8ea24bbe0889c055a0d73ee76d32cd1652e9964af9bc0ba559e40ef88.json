@@ -1,7 +1,7 @@
 {
   "version": 1,
   "idempotency_key": "telegram-autonomy:7ff9bf4193656816aa59435cd047af5dd41ec5d9052fed4c2c64d3d4405a1b47",
-  "status": "reconcile_required",
+  "status": "delivered",
   "attempted_at": "2026-12-20T06:49:39.718Z",
   "evidence": {
     "content_hash": "7caa603de1bf2c9b55539d9e60addf8684b199e05473529a51ad87cfabeeda4d",
@@ -9,6 +9,9 @@
     "canonical_url": "https://stripunion.com/creator-platforms",
     "utm_url": "https://stripunion.com/creator-platforms/?utm_source=telegram&utm_medium=social&utm_campaign=social_outbox&utm_content=creator-platforms",
     "topic_key": "creator-platforms",
-    "channel": "@StripUnion"
-  }
+    "channel": "@StripUnion",
+    "provider_message_url": "https://t.me/StripUnion/1616"
+  },
+  "provider_message_id": "1616",
+  "provider_due_at": null
 }
