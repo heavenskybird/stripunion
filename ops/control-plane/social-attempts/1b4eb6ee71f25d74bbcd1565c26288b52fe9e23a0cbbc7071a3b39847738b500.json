@@ -1,8 +1,9 @@
 {
   "version": 1,
   "idempotency_key": "astro:premium-video-session-expiry-preflight:x",
-  "status": "scheduled",
+  "status": "delivered",
   "attempted_at": "2026-12-21T18:00:26.380Z",
   "provider_message_id": "6b29694241d6af49db6b3b7f",
-  "provider_due_at": "2026-12-21T18:10:29.035Z"
+  "provider_due_at": "2026-12-21T18:10:29.035Z",
+  "reconciled_at": "2026-12-21T21:51:03.592Z"
 }
