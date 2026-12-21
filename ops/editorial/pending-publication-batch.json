@@ -1,37 +1,37 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T15:08:49.114Z",
+  "generatedAt": "2026-12-21T17:54:24.924Z",
   "targetCount": 5,
   "count": 5,
   "carryoverCount": 0,
   "generatedCount": 5,
   "artifactFiles": [
-    "ops/editorial/content-artifacts/creator-platform-payout-record-reconciliation-readiness.json",
-    "ops/editorial/content-artifacts/premium-video-library-browse-to-playback-continuity-audit.json",
-    "ops/editorial/content-artifacts/adult-platform-household-payment-error-response-plan.json",
-    "ops/editorial/content-artifacts/vr-adult-platform-device-free-shortlisting-workflow.json",
-    "ops/editorial/content-artifacts/free-video-platform-session-note-taking-privacy-workflow.json"
+    "ops/editorial/content-artifacts/hentai-anime-creator-name-credit-trail-check.json",
+    "ops/editorial/content-artifacts/adult-games-local-multiplayer-claim-check.json",
+    "ops/editorial/content-artifacts/adult-shop-product-instruction-format-check.json",
+    "ops/editorial/content-artifacts/premium-video-playback-error-support-route-check.json",
+    "ops/editorial/content-artifacts/live-cam-public-chat-moderation-evidence-check.json"
   ],
   "guideFiles": [
-    "src/data/guides/creator-platform-payout-record-reconciliation-readiness.js",
-    "src/data/guides/premium-video-library-browse-to-playback-continuity-audit.js",
-    "src/data/guides/adult-platform-household-payment-error-response-plan.js",
-    "src/data/guides/vr-adult-platform-device-free-shortlisting-workflow.js",
-    "src/data/guides/free-video-platform-session-note-taking-privacy-workflow.js"
+    "src/data/guides/hentai-anime-creator-name-credit-trail-check.js",
+    "src/data/guides/adult-games-local-multiplayer-claim-check.js",
+    "src/data/guides/adult-shop-product-instruction-format-check.js",
+    "src/data/guides/premium-video-playback-error-support-route-check.js",
+    "src/data/guides/live-cam-public-chat-moderation-evidence-check.js"
   ],
   "categories": [
-    "creator-platforms",
+    "hentai-anime",
+    "adult-games",
+    "adult-shops",
     "premium-videos",
-    "privacy-safety-payment",
-    "vr-ar",
-    "free-videos"
+    "live-cams"
   ],
   "backlogIds": [
-    "creator-platform-payout-record-reconciliation-readiness",
-    "premium-video-library-browse-to-playback-continuity-audit",
-    "adult-platform-household-payment-error-response-plan",
-    "vr-adult-platform-device-free-shortlisting-workflow",
-    "free-video-platform-session-note-taking-privacy-workflow"
+    "hentai-anime-creator-name-credit-trail-check",
+    "adult-games-local-multiplayer-claim-check",
+    "adult-shop-product-instruction-format-check",
+    "premium-video-playback-error-support-route-check",
+    "live-cam-public-chat-moderation-evidence-check"
   ],
   "skippedCarryover": [],
   "growthIntelligence": {
@@ -43,6 +43,5 @@
     "ctaSignalCount": 0,
     "behaviorSignalCount": 0
   },
-  "r1CycleId": "50811842168",
-  "phase": "closed"
+  "r1CycleId": "50862691068"
 }
