@@ -1,7 +1,7 @@
 {
   "version": 1,
   "idempotency_key": "telegram-autonomy:f61cebc4e6e8aa718ab4ba83b5f90f979bc59791a9b3370b368fc021b98deaa1",
-  "status": "reconcile_required",
+  "status": "delivered",
   "attempted_at": "2026-12-21T05:40:22.593Z",
   "evidence": {
     "content_hash": "f1576d70e28194da34164c00854ccc931af7cbdbda0ad025891f5d785a7feab4",
@@ -9,6 +9,9 @@
     "canonical_url": "https://stripunion.com/guides/adult-dating-notification-timing-controls-audit",
     "utm_url": "https://stripunion.com/guides/adult-dating-notification-timing-controls-audit/?utm_source=telegram&utm_medium=social&utm_campaign=social_outbox&utm_content=guides-adult-dating-notification-timing-controls-audit",
     "topic_key": "guides-adult-dating-notification-timing-controls-audit",
-    "channel": "@StripUnion"
-  }
+    "channel": "@StripUnion",
+    "provider_message_url": "https://t.me/StripUnion/1619"
+  },
+  "provider_message_id": "1619",
+  "provider_due_at": null
 }
