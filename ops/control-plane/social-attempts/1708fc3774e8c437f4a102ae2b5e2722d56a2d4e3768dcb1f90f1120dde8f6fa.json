@@ -1,7 +1,7 @@
 {
   "version": 1,
   "idempotency_key": "telegram-autonomy:680dcb3b18c922ed1e7a6d1182cbd11914b5f6562cf291ee16ba6c659949ebd7",
-  "status": "reconcile_required",
+  "status": "delivered",
   "attempted_at": "2026-12-21T18:01:21.233Z",
   "evidence": {
     "content_hash": "8a0a1dcd2fc1a8f20aa26620e4c26ec32c1fbfbc25177b3b8d711ab02486d061",
@@ -9,6 +9,9 @@
     "canonical_url": "https://stripunion.com/hentai-anime",
     "utm_url": "https://stripunion.com/hentai-anime/?utm_source=telegram&utm_medium=social&utm_campaign=social_outbox&utm_content=hentai-anime",
     "topic_key": "hentai-anime",
-    "channel": "@StripUnion"
-  }
+    "channel": "@StripUnion",
+    "provider_message_url": "https://t.me/StripUnion/1620"
+  },
+  "provider_message_id": "1620",
+  "provider_due_at": null
 }
