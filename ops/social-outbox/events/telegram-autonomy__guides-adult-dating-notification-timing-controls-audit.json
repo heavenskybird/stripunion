@@ -11,11 +11,11 @@
   "topic_key": "guides-adult-dating-notification-timing-controls-audit",
   "channel": "telegram",
   "provider": "telegram",
-  "state": "pending",
-  "attempt_count": 0,
+  "state": "delivered",
+  "attempt_count": 1,
   "desired_at": "2026-12-21T00:12:14.334Z",
   "created_at": "2026-12-21T00:12:14.334Z",
-  "updated_at": "2026-12-21T00:12:14.334Z",
+  "updated_at": "2026-12-21T05:40:29.534Z",
   "selection_source": "official-search-demand",
   "selection_checked_at": "2026-12-20T14:19:59.757Z",
   "selection_evidence": {
@@ -24,5 +24,27 @@
     "measuredSessions": 0,
     "analyticsStatus": "OBSERVED",
     "window": "2026-12-18"
-  }
+  },
+  "last_attempt_at": "2026-12-21T05:40:22.593Z",
+  "last_error": null,
+  "expected_delivery_evidence": {
+    "content_hash": "f1576d70e28194da34164c00854ccc931af7cbdbda0ad025891f5d785a7feab4",
+    "message_text_sha256": "758595c9899306fc2e07e45138fe4ecf02624150bf4bc7b1937921fc53f784b1",
+    "canonical_url": "https://stripunion.com/guides/adult-dating-notification-timing-controls-audit",
+    "utm_url": "https://stripunion.com/guides/adult-dating-notification-timing-controls-audit/?utm_source=telegram&utm_medium=social&utm_campaign=social_outbox&utm_content=guides-adult-dating-notification-timing-controls-audit",
+    "topic_key": "guides-adult-dating-notification-timing-controls-audit",
+    "channel": "@StripUnion"
+  },
+  "provider_message_id": "1619",
+  "delivery_evidence": {
+    "content_hash": "f1576d70e28194da34164c00854ccc931af7cbdbda0ad025891f5d785a7feab4",
+    "message_text_sha256": "758595c9899306fc2e07e45138fe4ecf02624150bf4bc7b1937921fc53f784b1",
+    "canonical_url": "https://stripunion.com/guides/adult-dating-notification-timing-controls-audit",
+    "utm_url": "https://stripunion.com/guides/adult-dating-notification-timing-controls-audit/?utm_source=telegram&utm_medium=social&utm_campaign=social_outbox&utm_content=guides-adult-dating-notification-timing-controls-audit",
+    "topic_key": "guides-adult-dating-notification-timing-controls-audit",
+    "channel": "@StripUnion",
+    "provider_message_url": "https://t.me/StripUnion/1619"
+  },
+  "provider_due_at": null,
+  "next_attempt_at": null
 }
