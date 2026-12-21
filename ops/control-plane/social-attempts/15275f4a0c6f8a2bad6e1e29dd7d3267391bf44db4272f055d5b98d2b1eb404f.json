@@ -1,6 +1,8 @@
 {
   "version": 1,
   "idempotency_key": "astro:adult-cam-site-safety-preflight:x",
-  "status": "reconcile_required",
-  "attempted_at": "2026-12-21T21:51:07.109Z"
+  "status": "scheduled",
+  "attempted_at": "2026-12-21T21:51:07.109Z",
+  "provider_message_id": "6b299f4f715798936f7dd9f7",
+  "provider_due_at": "2026-12-21T22:01:10.000Z"
 }
