@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T14:23:19.456Z",
-  "sourceGeneratedAt": "2026-12-20T14:23:19.254Z",
-  "attributionDate": "2026-12-19",
+  "generatedAt": "2026-12-21T07:25:42.827Z",
+  "sourceGeneratedAt": "2026-12-21T07:25:42.617Z",
+  "attributionDate": "2026-12-20",
   "observations": [
     {
-      "observationId": "1a1327d0a633e44d354f38610f8df34e",
-      "observedAt": "2026-12-20T14:23:19.254Z",
+      "observationId": "83320556d4e0dbf24f20b3bedfffec18",
+      "observedAt": "2026-12-21T07:25:42.617Z",
       "source": "bing",
       "entityType": "site",
       "entityId": "stripunion.com",
@@ -25,8 +25,8 @@
       }
     },
     {
-      "observationId": "b7d441e2f58a83e74f1cfc177dad7a8b",
-      "observedAt": "2026-12-20T14:23:19.254Z",
+      "observationId": "2e7b8e3869bd2bbc8c8a31f4cf0250a0",
+      "observedAt": "2026-12-21T07:25:42.617Z",
       "source": "bing",
       "entityType": "site",
       "entityId": "blog.stripunion.com",
@@ -45,22 +45,22 @@
       }
     },
     {
-      "observationId": "60e01079ea05241c33d6578506721bbf",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "33ca85abaac762cc73781fe938f18a2d",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "site",
       "entityId": "stripunion.com",
       "metric": "total_clicks",
-      "valueNumeric": 243,
+      "valueNumeric": 249,
       "valueText": null,
       "dimensions": {},
       "payload": {
-        "attributionDate": "2026-12-19"
+        "attributionDate": "2026-12-20"
       }
     },
     {
-      "observationId": "6c36f9951b195b0c7a9670fb9470ee8f",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "65a24e506f7029eda3f3816fa3ebd352",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "site",
       "entityId": "stripunion.com",
@@ -69,12 +69,12 @@
       "valueText": null,
       "dimensions": {},
       "payload": {
-        "attributionDate": "2026-12-19"
+        "attributionDate": "2026-12-20"
       }
     },
     {
-      "observationId": "113b54ee1754b325f68875e10ba5d93c",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "867bfbeb5f1026f09cc18231b28f3027",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "site",
       "entityId": "stripunion.com",
@@ -83,12 +83,12 @@
       "valueText": null,
       "dimensions": {},
       "payload": {
-        "attributionDate": "2026-12-19"
+        "attributionDate": "2026-12-20"
       }
     },
     {
-      "observationId": "1e9e188da3fd5665e4535f1e3163dc14",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "d1fbe1e13b2ac0bf4223135126cc6cdc",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "site",
       "entityId": "stripunion.com",
@@ -97,12 +97,12 @@
       "valueText": null,
       "dimensions": {},
       "payload": {
-        "attributionDate": "2026-12-19"
+        "attributionDate": "2026-12-20"
       }
     },
     {
-      "observationId": "b2f5b7c3681c8ba2ca836b4769289493",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "421d58d7ab430540bded5552cfea510c",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "site",
       "entityId": "stripunion.com",
@@ -111,12 +111,12 @@
       "valueText": null,
       "dimensions": {},
       "payload": {
-        "attributionDate": "2026-12-19"
+        "attributionDate": "2026-12-20"
       }
     },
     {
-      "observationId": "fc163050ae75d6322fd42bc57ad18f39",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "690e6b54a0148b0c6979584d206f73d7",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "site",
       "entityId": "stripunion.com",
@@ -127,21 +127,21 @@
         "currency": "UNKNOWN"
       },
       "payload": {
-        "attributionDate": "2026-12-19"
+        "attributionDate": "2026-12-20"
       }
     },
     {
-      "observationId": "3f06958325c4aedc97e7e3b70c637d81",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "bd6a8a4093ec7acb9c3af0004694245a",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "avcams",
       "metric": "clicks",
-      "valueNumeric": 16,
+      "valueNumeric": 17,
       "valueText": null,
       "dimensions": {},
       "payload": {
-        "clicks": 16,
+        "clicks": 17,
         "postbacks": 0,
         "matchedPostbacks": 0,
         "eventCounts": {},
@@ -149,8 +149,8 @@
       }
     },
     {
-      "observationId": "73cb77d343ae862bf89a8de8fa7c235a",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "7a149a85ca9fb89ef5ca245d95be80e0",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "avcams",
@@ -159,7 +159,7 @@
       "valueText": null,
       "dimensions": {},
       "payload": {
-        "clicks": 16,
+        "clicks": 17,
         "postbacks": 0,
         "matchedPostbacks": 0,
         "eventCounts": {},
@@ -167,8 +167,8 @@
       }
     },
     {
-      "observationId": "9c278d661c6c27a6b683fb5a259079e1",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "65d4d51e2170e06ff3741d87bba70d0d",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "avcams",
@@ -177,7 +177,7 @@
       "valueText": null,
       "dimensions": {},
       "payload": {
-        "clicks": 16,
+        "clicks": 17,
         "postbacks": 0,
         "matchedPostbacks": 0,
         "eventCounts": {},
@@ -185,8 +185,8 @@
       }
     },
     {
-      "observationId": "5140b8d9fd6d65caf8c4eaaac3a41cb6",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "3c4f94156164fe03e43552bc29e29321",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "homepage",
@@ -203,8 +203,8 @@
       }
     },
     {
-      "observationId": "13de735609f0ac9b555721db31fc55ee",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "f88319f49d47a499d82a990d6bca4d98",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "homepage",
@@ -221,8 +221,8 @@
       }
     },
     {
-      "observationId": "992cd578771e009248fc5cac5cb373af",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "9bdaeed8ed9c27ff142c4bdbf7f0c17c",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "homepage",
@@ -239,8 +239,8 @@
       }
     },
     {
-      "observationId": "061008b223a994fd6e0c26485dcc0111",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "b4d7a5ace2f749350ce7863a5a28d0c9",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "how-stripchat-tokens-work",
@@ -257,8 +257,8 @@
       }
     },
     {
-      "observationId": "48442f244793804ec3ec418f5d0a1058",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "8f6bd9e55bb40015e0e8ca01d21bbdce",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "how-stripchat-tokens-work",
@@ -275,8 +275,8 @@
       }
     },
     {
-      "observationId": "c18f93b255b216b0a1fa17cdc17754fd",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "ea38bcbf974482f9686d125038d1e596",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "how-stripchat-tokens-work",
@@ -293,8 +293,8 @@
       }
     },
     {
-      "observationId": "335439f71c8221348e78bf8de22dd63a",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "87bdff3afc9b6daf7a7159119adad744",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "stripchat-vs-chaturbate",
@@ -311,8 +311,8 @@
       }
     },
     {
-      "observationId": "1e824f497f23985f3a00c41b878494aa",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "92dff474d1a9c4cf5ecb765885c37ea6",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "stripchat-vs-chaturbate",
@@ -329,8 +329,8 @@
       }
     },
     {
-      "observationId": "fe90cf1f43a21baf39c77a434d057a16",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "ffee3f4b77b196a3883fa428a46d0c74",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "stripchat-vs-chaturbate",
@@ -347,8 +347,8 @@
       }
     },
     {
-      "observationId": "5df01d2323743f8506fb97d1619b4b12",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "5a86cfd0f0906f5514299083cac9792e",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "stripchat_alternatives",
@@ -367,8 +367,8 @@
       }
     },
     {
-      "observationId": "863772bd3f3fb1b244b9c57de92bf377",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "6f075166d8ff4c40810227eb0a6ff0d1",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "stripchat_alternatives",
@@ -387,8 +387,8 @@
       }
     },
     {
-      "observationId": "85776396246ae92da06b44eaa64d0fc5",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "a7f6937828f25d92e576a968e75b90b2",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "stripchat_alternatives",
@@ -407,8 +407,8 @@
       }
     },
     {
-      "observationId": "e76565a8c28cebcc577480bd817664bd",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "27b29435511ce72e49c3bc59897f8a58",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "stripchat_pricing",
@@ -425,8 +425,8 @@
       }
     },
     {
-      "observationId": "5f7b9498a3a26eed4a7483b619a2cbb3",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "e392717fb8c89257b820ea8ba12aeec4",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "stripchat_pricing",
@@ -443,8 +443,8 @@
       }
     },
     {
-      "observationId": "3379dcb465fe4561913fdc05224839b7",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "7fbc08faf09075da05cb9fd5034b5e84",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "stripchat_pricing",
@@ -461,17 +461,17 @@
       }
     },
     {
-      "observationId": "6684f5e3ef93e0b4732ed8b63b6dc898",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "b972192308659ee3533b312d0b27c18e",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "stripchat-alternatives",
       "metric": "clicks",
-      "valueNumeric": 72,
+      "valueNumeric": 75,
       "valueText": null,
       "dimensions": {},
       "payload": {
-        "clicks": 72,
+        "clicks": 75,
         "postbacks": 2,
         "matchedPostbacks": 2,
         "eventCounts": {
@@ -482,8 +482,8 @@
       }
     },
     {
-      "observationId": "3a53564b99f0cbea2075b971e5dcfae2",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "4dc4ba9a2214c91294bea024103a7f39",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "stripchat-alternatives",
@@ -492,7 +492,7 @@
       "valueText": null,
       "dimensions": {},
       "payload": {
-        "clicks": 72,
+        "clicks": 75,
         "postbacks": 2,
         "matchedPostbacks": 2,
         "eventCounts": {
@@ -503,8 +503,8 @@
       }
     },
     {
-      "observationId": "234c7dbee281717c7bafd771f4c0a2c9",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "74aaf60f195535b7ae47d0748ac15801",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "stripchat-alternatives",
@@ -513,7 +513,7 @@
       "valueText": null,
       "dimensions": {},
       "payload": {
-        "clicks": 72,
+        "clicks": 75,
         "postbacks": 2,
         "matchedPostbacks": 2,
         "eventCounts": {
@@ -524,17 +524,17 @@
       }
     },
     {
-      "observationId": "0cdf8e3b7fea4d7c1b6001a5282a1abd",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "5335d2d66a16f7d2978ce989ebbaada0",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "stripchat-vs-livejasmin",
       "metric": "clicks",
-      "valueNumeric": 5,
+      "valueNumeric": 6,
       "valueText": null,
       "dimensions": {},
       "payload": {
-        "clicks": 5,
+        "clicks": 6,
         "postbacks": 0,
         "matchedPostbacks": 0,
         "eventCounts": {},
@@ -542,8 +542,8 @@
       }
     },
     {
-      "observationId": "7dccae2b2eafa4c179f45a9eca0c163c",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "41740ddb7dd21472dea718425b6f95f5",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "stripchat-vs-livejasmin",
@@ -552,7 +552,7 @@
       "valueText": null,
       "dimensions": {},
       "payload": {
-        "clicks": 5,
+        "clicks": 6,
         "postbacks": 0,
         "matchedPostbacks": 0,
         "eventCounts": {},
@@ -560,8 +560,8 @@
       }
     },
     {
-      "observationId": "8a3770b6615441803b0b739223f57453",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "89baf111715f7032556e265f7e9a855d",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "stripchat-vs-livejasmin",
@@ -570,7 +570,7 @@
       "valueText": null,
       "dimensions": {},
       "payload": {
-        "clicks": 5,
+        "clicks": 6,
         "postbacks": 0,
         "matchedPostbacks": 0,
         "eventCounts": {},
@@ -578,8 +578,8 @@
       }
     },
     {
-      "observationId": "cea8ecce384dc1612fa131261c69b8ce",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "a0067ed967ac54581ba9ef932fe045f1",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "stripchat-app",
@@ -596,8 +596,8 @@
       }
     },
     {
-      "observationId": "b9a1ed8985933e4250d801d5502db13a",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "6a34491d952c5720848808c651f27d74",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "stripchat-app",
@@ -614,8 +614,8 @@
       }
     },
     {
-      "observationId": "29d4c7f181770415762348bd2131c17a",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "4f15935b8b7248706acbcef0c95a4306",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "stripchat-app",
@@ -632,8 +632,8 @@
       }
     },
     {
-      "observationId": "a187b6ecd9fe4dcff5d8c198cc385c80",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "410cc27c5e27add1314d20f1fc66276e",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "best_free_live_cam_sites",
@@ -650,8 +650,8 @@
       }
     },
     {
-      "observationId": "6bd81d66b2e3130878417fa651014eb7",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "b6b3636de53d7a6cc8f40460a1db5c4b",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "best_free_live_cam_sites",
@@ -668,8 +668,8 @@
       }
     },
     {
-      "observationId": "b8edb3a3abd159308be1c6ad3566436f",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "98095d1d3b97185036ceeb2c2a7d6ef1",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "best_free_live_cam_sites",
@@ -686,17 +686,17 @@
       }
     },
     {
-      "observationId": "4ad0d09d20a1c61512d796a7b913a1f2",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "d2ff75957b0c81de0f0ec8dd07ba28c4",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "chaturbate-alternatives",
       "metric": "clicks",
-      "valueNumeric": 10,
+      "valueNumeric": 11,
       "valueText": null,
       "dimensions": {},
       "payload": {
-        "clicks": 10,
+        "clicks": 11,
         "postbacks": 0,
         "matchedPostbacks": 0,
         "eventCounts": {},
@@ -704,8 +704,8 @@
       }
     },
     {
-      "observationId": "04d1178be7d7c0b5caf658628a4a64d3",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "49d4f5f60dcebd271b267007be6bd5e5",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "chaturbate-alternatives",
@@ -714,7 +714,7 @@
       "valueText": null,
       "dimensions": {},
       "payload": {
-        "clicks": 10,
+        "clicks": 11,
         "postbacks": 0,
         "matchedPostbacks": 0,
         "eventCounts": {},
@@ -722,8 +722,8 @@
       }
     },
     {
-      "observationId": "cbbfb09c03264a40b2a9e002c46899a6",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "37e7c93285486645f964636654e280a1",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "chaturbate-alternatives",
@@ -732,7 +732,7 @@
       "valueText": null,
       "dimensions": {},
       "payload": {
-        "clicks": 10,
+        "clicks": 11,
         "postbacks": 0,
         "matchedPostbacks": 0,
         "eventCounts": {},
@@ -740,8 +740,8 @@
       }
     },
     {
-      "observationId": "b7b60025588fa7821922f018ac9ad483",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "88896b057ce2512f8a08713e76b2edf0",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "best-live-cam-sites",
@@ -758,8 +758,8 @@
       }
     },
     {
-      "observationId": "f5cc98a6fefb792670e2f17d705a154c",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "6ac59b6efedfbc65cd3d815952da487e",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "best-live-cam-sites",
@@ -776,8 +776,8 @@
       }
     },
     {
-      "observationId": "364a2d56c5d96a69fa9efe208ca3fe4d",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "4bd28c02e52c9c8bb9ded0da6ae5b195",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "best-live-cam-sites",
@@ -794,8 +794,8 @@
       }
     },
     {
-      "observationId": "02ab9dcd6f0e926bb7130992e12ca817",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "ea02d096133bff321ca86eaac9d521c4",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "best_live_cam_sites",
@@ -812,8 +812,8 @@
       }
     },
     {
-      "observationId": "a91cb169721b65b722081fb689c909ff",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "5d67fd24b0f09b93d9b233a01a072a07",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "best_live_cam_sites",
@@ -830,8 +830,8 @@
       }
     },
     {
-      "observationId": "38b020fbc2a10df84a7fdb6f8bc6db44",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "fc61cc1b86f851d306d3d8f363dac0c1",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "best_live_cam_sites",
@@ -848,8 +848,8 @@
       }
     },
     {
-      "observationId": "11b4cf1ba25f76a0918056a747847cc4",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "cb02264f36de285890220ca9efd2a842",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "avcams_live_now",
@@ -866,8 +866,8 @@
       }
     },
     {
-      "observationId": "b91fc02fe99210d26d6a61f9d445d05e",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "71a4f6695c3c0dd7f4579564c0077283",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "avcams_live_now",
@@ -884,8 +884,8 @@
       }
     },
     {
-      "observationId": "696d5bb8dff759ef583b08b0ce5ea967",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "d0844b78e801fa657afa19da76ba4d22",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "avcams_live_now",
@@ -902,8 +902,8 @@
       }
     },
     {
-      "observationId": "9d37f30a7c31f40226c74ad7b4c8ad5e",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "3d5c43212b58f71c3705f33bf0749932",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "live-cams",
@@ -922,8 +922,8 @@
       }
     },
     {
-      "observationId": "259fe5faf1a0d8d9fef8ef41c522595f",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "661ad4952cbd2704f6b860d4b93523ad",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "live-cams",
@@ -942,8 +942,8 @@
       }
     },
     {
-      "observationId": "b1adad9f60507eec065a2e0c3c7e2fbc",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "686896fe9cdf73198c5051fd7f6cda5e",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "live-cams",
@@ -962,8 +962,8 @@
       }
     },
     {
-      "observationId": "8dce693975af3baa5275081dceae37f6",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "bf4c4eca1a5e5938edfc97087a0edab3",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "stripchat-pricing",
@@ -980,8 +980,8 @@
       }
     },
     {
-      "observationId": "0096ac081e3b0301d21ba2a0856ac3d6",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "ab3deacba372081d830c3a0ca6154410",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "stripchat-pricing",
@@ -998,8 +998,8 @@
       }
     },
     {
-      "observationId": "77492c52a4ceab448b3d5ff884041067",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "56fb22f1c17d952b5b4b53eb05cc3e95",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "stripchat-pricing",
@@ -1016,8 +1016,8 @@
       }
     },
     {
-      "observationId": "add9aa7bab3e31fe6cef3f0d19b6627b",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "909629b6a2ab65e9937d558f2d83a344",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "best-free-live-cam-sites",
@@ -1034,8 +1034,8 @@
       }
     },
     {
-      "observationId": "a3c5c5a6f2f5ddd633167a5019bd5828",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "b3e34a28268c98a22d40dc37a85383b1",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "best-free-live-cam-sites",
@@ -1052,8 +1052,8 @@
       }
     },
     {
-      "observationId": "bea76cd5e006e445c5afc5ab1c05bd67",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "debe64c21485de068dcd479d638106ae",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "best-free-live-cam-sites",
@@ -1070,8 +1070,8 @@
       }
     },
     {
-      "observationId": "58a68447a3c83c4df51534e1f848a198",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "de0ed9b1adb1070337aca2a7511057f1",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "stripchat-private-shows",
@@ -1088,8 +1088,8 @@
       }
     },
     {
-      "observationId": "12a2ca3dbf0dcd168b7b9b0d57cca27e",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "8be5dbd3b4de7e9c5af0207ef9e750fb",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "stripchat-private-shows",
@@ -1106,8 +1106,8 @@
       }
     },
     {
-      "observationId": "db383fa1f9fb5b7f8ddfd0e78e1ae56c",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "a734c3feb8fb492272aa83c1ee21d9b7",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "stripchat-private-shows",
@@ -1124,8 +1124,8 @@
       }
     },
     {
-      "observationId": "f0033e869ed26eb1c764e6f2ebd8f616",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "4c51822084759dc6c6b0343024ba7ef7",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "xhamster",
@@ -1144,8 +1144,8 @@
       }
     },
     {
-      "observationId": "4d00fd62b43764b78f7ef5a4fd8c1835",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "e81cf13e7b938321171cfd351f5a2276",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "xhamster",
@@ -1164,8 +1164,8 @@
       }
     },
     {
-      "observationId": "4ed5ca687baebcb9551bcc9e220fb73e",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "de34e3a266acc066985fdfbec2665fcd",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "xhamster",
@@ -1184,8 +1184,8 @@
       }
     },
     {
-      "observationId": "a9e01fd62e1fbceef1c68ce65ca5f233",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "90256433372ed2e767f16d9ba4b94cfa",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "become-a-cam-model",
@@ -1202,8 +1202,8 @@
       }
     },
     {
-      "observationId": "5421a7011b3e33b5b43e5d99e7f0868c",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "4849a17485c907f3f554f2be2b4a21f4",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "become-a-cam-model",
@@ -1220,8 +1220,8 @@
       }
     },
     {
-      "observationId": "20023a69efce5bd165b14534a4114ae8",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "234de8e4f93621bc06263638c7fbe6a0",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "become-a-cam-model",
@@ -1238,8 +1238,8 @@
       }
     },
     {
-      "observationId": "ba36fd9de3302fc72d53c2e0dab70a48",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "bf75bedd67ce629f244e43ab771dbbfe",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "stripchat",
@@ -1256,8 +1256,8 @@
       }
     },
     {
-      "observationId": "4e2db69990c7e611b0e95ee4b368b4cf",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "58232210f96eab224e3654b3b5dcad98",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "stripchat",
@@ -1274,8 +1274,8 @@
       }
     },
     {
-      "observationId": "2bdce00316afddcc1f33f74ac4633561",
-      "observedAt": "2026-12-20T14:19:53.243Z",
+      "observationId": "eeb84287b062a42de631fed8721d9152",
+      "observedAt": "2026-12-21T07:22:32.742Z",
       "source": "first_party_attribution",
       "entityType": "page_key",
       "entityId": "stripchat",
