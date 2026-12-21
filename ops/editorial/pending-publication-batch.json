@@ -1,37 +1,37 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T21:53:03.488Z",
+  "generatedAt": "2026-12-21T23:01:49.380Z",
   "targetCount": 5,
   "count": 5,
   "carryoverCount": 0,
   "generatedCount": 5,
   "artifactFiles": [
-    "ops/editorial/content-artifacts/vr-adult-platform-decision-scorecard.json",
-    "ops/editorial/content-artifacts/free-video-platform-search-routine-fit.json",
-    "ops/editorial/content-artifacts/adult-games-storefront-age-access-scope.json",
-    "ops/editorial/content-artifacts/adult-shop-dispatch-status-language-guide.json",
-    "ops/editorial/content-artifacts/creator-platform-public-profile-visitor-path-planner.json"
+    "ops/editorial/content-artifacts/adult-platform-family-finance-app-privacy-boundary.json",
+    "ops/editorial/content-artifacts/affiliate-conversion-rejection-notice-terms-fit.json",
+    "ops/editorial/content-artifacts/dating-platform-compatibility-questionnaire-fit.json",
+    "ops/editorial/content-artifacts/premium-video-collections-curation-navigation-fit.json",
+    "ops/editorial/content-artifacts/live-cam-platform-spend-history-interpretability-review.json"
   ],
   "guideFiles": [
-    "src/data/guides/vr-adult-platform-decision-scorecard.js",
-    "src/data/guides/free-video-platform-search-routine-fit.js",
-    "src/data/guides/adult-games-storefront-age-access-scope.js",
-    "src/data/guides/adult-shop-dispatch-status-language-guide.js",
-    "src/data/guides/creator-platform-public-profile-visitor-path-planner.js"
+    "src/data/guides/adult-platform-family-finance-app-privacy-boundary.js",
+    "src/data/guides/affiliate-conversion-rejection-notice-terms-fit.js",
+    "src/data/guides/dating-platform-compatibility-questionnaire-fit.js",
+    "src/data/guides/premium-video-collections-curation-navigation-fit.js",
+    "src/data/guides/live-cam-platform-spend-history-interpretability-review.js"
   ],
   "categories": [
-    "vr-ar",
-    "free-videos",
-    "adult-games",
-    "adult-shops",
-    "creator-platforms"
+    "privacy-safety-payment",
+    "webmaster-affiliate",
+    "dating-hookups",
+    "premium-videos",
+    "live-cams"
   ],
   "backlogIds": [
-    "vr-adult-platform-decision-scorecard",
-    "free-video-platform-search-routine-fit",
-    "adult-games-storefront-age-access-scope",
-    "adult-shop-dispatch-status-language-guide",
-    "creator-platform-public-profile-visitor-path-planner"
+    "adult-platform-family-finance-app-privacy-boundary",
+    "affiliate-conversion-rejection-notice-terms-fit",
+    "dating-platform-compatibility-questionnaire-fit",
+    "premium-video-collections-curation-navigation-fit",
+    "live-cam-platform-spend-history-interpretability-review"
   ],
   "skippedCarryover": [],
   "growthIntelligence": {
@@ -43,6 +43,5 @@
     "ctaSignalCount": 0,
     "behaviorSignalCount": 0
   },
-  "r1CycleId": "50907685649",
-  "phase": "closed"
+  "r1CycleId": "50920296552"
 }
