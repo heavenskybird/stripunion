@@ -1,8 +1,9 @@
 {
   "version": 1,
   "idempotency_key": "astro:live-cam-platform-operator-and-access-verification:x",
-  "status": "scheduled",
+  "status": "delivered",
   "attempted_at": "2026-12-20T20:58:31.762Z",
   "provider_message_id": "6b28417cf2c012c1b77f0dfa",
-  "provider_due_at": "2026-12-20T21:08:34.414Z"
+  "provider_due_at": "2026-12-20T21:08:34.414Z",
+  "reconciled_at": "2026-12-21T00:12:26.930Z"
 }
