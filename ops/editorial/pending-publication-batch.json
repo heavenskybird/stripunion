@@ -1,37 +1,37 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T06:41:39.346Z",
+  "generatedAt": "2026-12-22T09:19:15.307Z",
   "targetCount": 5,
   "count": 5,
   "carryoverCount": 0,
   "generatedCount": 5,
   "artifactFiles": [
-    "ops/editorial/content-artifacts/adult-anime-catalog-change-impact-planner.json",
-    "ops/editorial/content-artifacts/adult-platform-enforceable-spending-boundary-planner.json",
-    "ops/editorial/content-artifacts/affiliate-program-review-cycle-workload-map.json",
-    "ops/editorial/content-artifacts/dating-platform-conversation-stage-fit-workbook.json",
-    "ops/editorial/content-artifacts/live-cam-session-interruption-cost-boundary.json"
+    "ops/editorial/content-artifacts/creator-platform-feature-sunset-continuity-plan.json",
+    "ops/editorial/content-artifacts/premium-video-synchronized-viewing-fit.json",
+    "ops/editorial/content-artifacts/adult-anime-franchise-adaptation-choice-map.json",
+    "ops/editorial/content-artifacts/free-video-listing-context-boundary-review.json",
+    "ops/editorial/content-artifacts/adult-games-session-accessibility-recovery-plan.json"
   ],
   "guideFiles": [
-    "src/data/guides/adult-anime-catalog-change-impact-planner.js",
-    "src/data/guides/adult-platform-enforceable-spending-boundary-planner.js",
-    "src/data/guides/affiliate-program-review-cycle-workload-map.js",
-    "src/data/guides/dating-platform-conversation-stage-fit-workbook.js",
-    "src/data/guides/live-cam-session-interruption-cost-boundary.js"
+    "src/data/guides/creator-platform-feature-sunset-continuity-plan.js",
+    "src/data/guides/premium-video-synchronized-viewing-fit.js",
+    "src/data/guides/adult-anime-franchise-adaptation-choice-map.js",
+    "src/data/guides/free-video-listing-context-boundary-review.js",
+    "src/data/guides/adult-games-session-accessibility-recovery-plan.js"
   ],
   "categories": [
+    "creator-platforms",
+    "premium-videos",
     "hentai-anime",
-    "privacy-safety-payment",
-    "webmaster-affiliate",
-    "dating-hookups",
-    "live-cams"
+    "free-videos",
+    "adult-games"
   ],
   "backlogIds": [
-    "adult-anime-catalog-change-impact-planner",
-    "adult-platform-enforceable-spending-boundary-planner",
-    "affiliate-program-review-cycle-workload-map",
-    "dating-platform-conversation-stage-fit-workbook",
-    "live-cam-session-interruption-cost-boundary"
+    "creator-platform-feature-sunset-continuity-plan",
+    "premium-video-synchronized-viewing-fit",
+    "adult-anime-franchise-adaptation-choice-map",
+    "free-video-listing-context-boundary-review",
+    "adult-games-session-accessibility-recovery-plan"
   ],
   "skippedCarryover": [],
   "growthIntelligence": {
@@ -43,6 +43,5 @@
     "ctaSignalCount": 0,
     "behaviorSignalCount": 0
   },
-  "r1CycleId": "50992419802",
-  "phase": "closed"
+  "r1CycleId": "51019954228"
 }
