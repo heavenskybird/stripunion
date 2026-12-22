@@ -1,8 +1,9 @@
 {
   "version": 1,
   "idempotency_key": "astro:affiliate-conversion-status-lifecycle-review:x",
-  "status": "scheduled",
+  "status": "delivered",
   "attempted_at": "2026-12-22T00:54:18.194Z",
   "provider_message_id": "6b29ca3eb3b57be55d08ff69",
-  "provider_due_at": "2026-12-22T01:04:21.186Z"
+  "provider_due_at": "2026-12-22T01:04:21.186Z",
+  "reconciled_at": "2026-12-22T17:20:11.372Z"
 }
