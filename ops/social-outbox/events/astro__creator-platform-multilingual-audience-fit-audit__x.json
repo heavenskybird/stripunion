@@ -10,7 +10,7 @@
   "url": "https://stripunion.com/guides/creator-platform-multilingual-audience-fit-audit",
   "channel": "x",
   "provider": "buffer",
-  "state": "scheduled",
+  "state": "delivered",
   "desired_at": "2026-11-12T07:12:13.088Z",
   "attempt_count": 1,
   "last_attempt_at": "2026-12-22T17:20:15.615Z",
@@ -19,7 +19,7 @@
   "provider_message_id": "6b2ab154325413f17a638b7c",
   "provider_due_at": "2026-12-22T17:30:19.051Z",
   "created_at": "2026-11-12T07:12:13.088Z",
-  "updated_at": "2026-12-22T17:20:22.449Z",
+  "updated_at": "2026-12-22T20:58:36.585Z",
   "metadata": {
     "historical_reconciliation_required": false,
     "enqueued_by": "editorial_hourly_producer",
@@ -30,6 +30,9 @@
     "cadence_allowed_by_now": 13,
     "cadence_used_today": 0,
     "cadence_outstanding_before_enqueue": 8,
-    "cadence_pressure_before_enqueue": 8
+    "cadence_pressure_before_enqueue": 8,
+    "reconciled_by": "buffer_posts_query",
+    "buffer_status": "sent",
+    "buffer_match_count": 1
   }
 }
