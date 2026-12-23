@@ -4,7 +4,7 @@
   "targetCount": 5,
   "count": 5,
   "carryoverCount": 0,
-  "generatedCount": 5,
+  "generatedCount": 0,
   "artifactFiles": [
     "ops/editorial/content-artifacts/vr-adult-platform-download-transfer-integrity-workflow.json",
     "ops/editorial/content-artifacts/free-video-content-correction-request-readiness.json",
@@ -43,5 +43,7 @@
     "ctaSignalCount": 0,
     "behaviorSignalCount": 0
   },
-  "r1CycleId": "51201859747"
+  "r1CycleId": "51201859747",
+  "mode": "recovery",
+  "recoveryCount": 5
 }
