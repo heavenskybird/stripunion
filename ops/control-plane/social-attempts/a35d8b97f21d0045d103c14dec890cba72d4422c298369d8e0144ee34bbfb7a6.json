@@ -1,8 +1,9 @@
 {
   "version": 1,
   "idempotency_key": "astro:adult-games-community-information-source-check:x",
-  "status": "scheduled",
+  "status": "delivered",
   "attempted_at": "2026-12-23T01:05:19.153Z",
   "provider_message_id": "6b2b1e53a30292cd833853bd",
-  "provider_due_at": "2026-12-23T01:15:22.110Z"
+  "provider_due_at": "2026-12-23T01:15:22.110Z",
+  "reconciled_at": "2026-12-23T16:15:23.220Z"
 }
