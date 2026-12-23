@@ -1,8 +1,9 @@
 {
   "version": 1,
   "idempotency_key": "astro:adult-shop-shared-device-browsing-privacy-check:x",
-  "status": "scheduled",
+  "status": "delivered",
   "attempted_at": "2026-12-23T16:15:26.689Z",
   "provider_message_id": "6b2bf3a3dd84ee16c206f32d",
-  "provider_due_at": "2026-12-23T16:25:30.032Z"
+  "provider_due_at": "2026-12-23T16:25:30.032Z",
+  "reconciled_at": "2026-12-23T21:20:29.818Z"
 }
