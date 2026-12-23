@@ -1,8 +1,9 @@
 {
   "version": 1,
   "idempotency_key": "astro:adult-animation-app-installation-preflight:x",
-  "status": "scheduled",
+  "status": "delivered",
   "attempted_at": "2026-12-22T20:58:39.233Z",
   "provider_message_id": "6b2ae48326d3a0dbe53b06ac",
-  "provider_due_at": "2026-12-22T21:08:42.090Z"
+  "provider_due_at": "2026-12-22T21:08:42.090Z",
+  "reconciled_at": "2026-12-23T01:05:15.226Z"
 }
