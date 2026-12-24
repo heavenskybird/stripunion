@@ -1,6 +1,8 @@
 {
   "version": 1,
   "idempotency_key": "astro:vr-adult-platform-cross-device-stream-continuity-check:x",
-  "status": "reconcile_required",
-  "attempted_at": "2026-12-24T01:38:23.770Z"
+  "status": "scheduled",
+  "attempted_at": "2026-12-24T01:38:23.770Z",
+  "provider_message_id": "6b2c77943bd26f9f130fabd9",
+  "provider_due_at": "2026-12-24T01:48:26.871Z"
 }
