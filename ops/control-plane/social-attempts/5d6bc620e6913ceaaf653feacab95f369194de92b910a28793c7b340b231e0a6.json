@@ -1,8 +1,9 @@
 {
   "version": 1,
   "idempotency_key": "astro:adult-anime-streaming-playback-controls-evaluation:x",
-  "status": "scheduled",
+  "status": "delivered",
   "attempted_at": "2026-12-23T21:20:33.269Z",
   "provider_message_id": "6b2c3b260af4bcbb62639947",
-  "provider_due_at": "2026-12-23T21:30:36.451Z"
+  "provider_due_at": "2026-12-23T21:30:36.451Z",
+  "reconciled_at": "2026-12-24T01:38:19.738Z"
 }
