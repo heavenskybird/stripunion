@@ -1,6 +1,8 @@
 {
   "version": 1,
   "idempotency_key": "astro:vr-adult-platform-borrowed-headset-session-boundaries:x",
-  "status": "reconcile_required",
-  "attempted_at": "2026-12-25T00:59:00.586Z"
+  "status": "scheduled",
+  "attempted_at": "2026-12-25T00:59:00.586Z",
+  "provider_message_id": "6b2dbfd81444d0e1aa17a28e",
+  "provider_due_at": "2026-12-25T01:09:03.102Z"
 }
