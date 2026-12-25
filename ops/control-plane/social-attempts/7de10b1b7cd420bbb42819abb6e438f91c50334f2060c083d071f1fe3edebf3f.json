@@ -1,8 +1,9 @@
 {
   "version": 1,
   "idempotency_key": "astro:adult-platform-photo-library-sharing-preflight:x",
-  "status": "scheduled",
+  "status": "delivered",
   "attempted_at": "2026-12-24T20:46:21.923Z",
   "provider_message_id": "6b2d84a261e424a9f8b919dc",
-  "provider_due_at": "2026-12-24T20:56:24.637Z"
+  "provider_due_at": "2026-12-24T20:56:24.637Z",
+  "reconciled_at": "2026-12-25T00:58:57.055Z"
 }
