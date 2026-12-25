@@ -1,8 +1,9 @@
 {
   "version": 1,
   "idempotency_key": "astro:free-video-platform-browser-profile-isolation-workflow:x",
-  "status": "scheduled",
+  "status": "delivered",
   "attempted_at": "2026-12-25T07:26:18.398Z",
   "provider_message_id": "6b2e1a9e2b0a871074b861c6",
-  "provider_due_at": "2026-12-25T07:36:20.929Z"
+  "provider_due_at": "2026-12-25T07:36:20.929Z",
+  "reconciled_at": "2026-12-25T20:25:22.362Z"
 }
