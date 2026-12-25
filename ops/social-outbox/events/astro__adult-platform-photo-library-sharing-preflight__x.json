@@ -10,7 +10,7 @@
   "url": "https://stripunion.com/guides/adult-platform-photo-library-sharing-preflight",
   "channel": "x",
   "provider": "buffer",
-  "state": "scheduled",
+  "state": "delivered",
   "desired_at": "2026-11-12T09:51:57.195Z",
   "attempt_count": 1,
   "last_attempt_at": "2026-12-24T20:46:21.923Z",
@@ -19,7 +19,7 @@
   "provider_message_id": "6b2d84a261e424a9f8b919dc",
   "provider_due_at": "2026-12-24T20:56:24.637Z",
   "created_at": "2026-11-12T09:51:57.195Z",
-  "updated_at": "2026-12-24T20:46:27.585Z",
+  "updated_at": "2026-12-25T00:58:58.099Z",
   "metadata": {
     "historical_reconciliation_required": false,
     "enqueued_by": "editorial_hourly_producer",
@@ -30,6 +30,9 @@
     "cadence_allowed_by_now": 15,
     "cadence_used_today": 0,
     "cadence_outstanding_before_enqueue": 14,
-    "cadence_pressure_before_enqueue": 14
+    "cadence_pressure_before_enqueue": 14,
+    "reconciled_by": "buffer_posts_query",
+    "buffer_status": "sent",
+    "buffer_match_count": 1
   }
 }
