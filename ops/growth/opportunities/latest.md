@@ -2,7 +2,7 @@
 
 Sources: GSC 2026-12-24 · Bing 2026-12-25 · GA4 2026-12-25 · Clarity 2026-12-26 · Attribution 2026-12-25 · StripCash 2026-12-25 · competitor snapshot 2026-12-26 · diff 2026-12-26.
 
-Query hygiene: canonical clustering enabled · synthetic/prompt-like rows dropped: 107 · off-topic/broad Bing expansion rows dropped: 135.
+Query hygiene: canonical clustering enabled · synthetic/prompt-like rows dropped: 107 · off-topic/broad Bing expansion rows dropped: 139.
 
 WordPress draft inventory: unavailable in this run; no draft rows or publish-ready count are inferred.
 
@@ -10,21 +10,21 @@ StripCash aggregate funnel connected: 1 signups · 1 verified · 0 purchases · 
 
 ## Keyword expansion from Bing
 
-1. **xhamster'** — 3654239 Bing keyword-research impressions signal; seed(s): xhamster review, xhamster site overview; use: refresh_existing:/xhamster.
+1. **xhamster.** — 3651883 Bing keyword-research impressions signal; seed(s): xhamster review, xhamster site overview; use: refresh_existing:/xhamster.
 2. **south africa** — 315582 Bing keyword-research impressions signal; seed(s): stripchat alternatives south africa 2026; use: new_content_candidate.
-3. **xhamster com** — 300793 Bing keyword-research impressions signal; seed(s): xhamster review, xhamster site overview; use: refresh_existing:/xhamster.
+3. **xhamster .com** — 302173 Bing keyword-research impressions signal; seed(s): xhamster review, xhamster site overview; use: refresh_existing:/xhamster.
 4. **xhampster** — 279066 Bing keyword-research impressions signal; seed(s): xhamster site overview; use: refresh_existing:/xhamster.
-5. **hamster porn** — 199572 Bing keyword-research impressions signal; seed(s): xhamster review, xhamster site overview; use: refresh_existing:/xhamster.
-6. **mature porn** — 148892 Bing keyword-research impressions signal; seed(s): xhamster site overview; use: new_content_candidate.
+5. **mature porn** — 148892 Bing keyword-research impressions signal; seed(s): xhamster site overview; use: new_content_candidate.
+6. **hamster porn** — 99786 Bing keyword-research impressions signal; seed(s): xhamster site overview; use: refresh_existing:/xhamster.
 7. **amateur porn** — 87648 Bing keyword-research impressions signal; seed(s): xhamster site overview; use: new_content_candidate.
-8. **chaturbate com** — 79528 Bing keyword-research impressions signal; seed(s): chaturbate alternatives; use: refresh_existing:/chaturbate.
+8. **xhamster porn** — 76996 Bing keyword-research impressions signal; seed(s): xhamster review, xhamster site overview; use: refresh_existing:/xhamster.
 9. **homemade porn** — 55028 Bing keyword-research impressions signal; seed(s): xhamster site overview; use: new_content_candidate.
 10. **xhamsters** — 50604 Bing keyword-research impressions signal; seed(s): xhamster review, xhamster site overview; use: refresh_existing:/xhamster.
-11. **xhamster porn** — 38498 Bing keyword-research impressions signal; seed(s): xhamster site overview; use: refresh_existing:/xhamster.
+11. **xhamster live** — 41690 Bing keyword-research impressions signal; seed(s): xhamster review; use: refresh_existing:/xhamster.
 12. **hamster xxx** — 28752 Bing keyword-research impressions signal; seed(s): xhamster review, xhamster site overview; use: refresh_existing:/xhamster.
-13. **xxx hamster** — 27204 Bing keyword-research impressions signal; seed(s): xhamster review, xhamster site overview; use: refresh_existing:/xhamster.
-14. **xhampster.com** — 15146 Bing keyword-research impressions signal; seed(s): xhamster site overview; use: refresh_existing:/xhamster.
-15. **xhamsters.com** — 14280 Bing keyword-research impressions signal; seed(s): xhamster site overview; use: refresh_existing:/xhamster.
+13. **live porn** — 22528 Bing keyword-research impressions signal; seed(s): live cam sites; use: new_content_candidate.
+14. **live cams** — 21443 Bing keyword-research impressions signal; seed(s): live cam sites; use: refresh_existing:/best-live-cam-sites.
+15. **xhampster.com** — 15146 Bing keyword-research impressions signal; seed(s): xhamster site overview; use: refresh_existing:/xhamster.
 
 ## Rising keyword signals
 
