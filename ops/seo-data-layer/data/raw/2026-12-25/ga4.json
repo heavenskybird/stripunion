@@ -3,7 +3,7 @@
   "propertyId": "530171093",
   "startDate": "2026-11-25",
   "endDate": "2026-12-25",
-  "collectedAt": "2026-12-26T07:22:53.940Z",
+  "collectedAt": "2026-12-26T08:17:08.365Z",
   "propertyTimeZone": "Asia/Singapore",
   "rowCount": 504,
   "marketRowCount": 417,
@@ -41073,25 +41073,25 @@
     "windows": [
       {
         "days": 7,
-        "startDate": "2026-12-17",
-        "endDate": "2026-12-23",
+        "startDate": "2026-12-18",
+        "endDate": "2026-12-24",
         "google": {
           "scope": "PROPERTY_TOTAL_BY_DATE",
           "observedDays": 7,
-          "clicks": 384,
-          "impressions": 10280
+          "clicks": 350,
+          "impressions": 9303
         },
         "ga4": [
           {
             "host": "stripunion.com",
             "observedDays": 7,
-            "sessions": 102,
-            "affiliateClickEvents": 44
+            "sessions": 95,
+            "affiliateClickEvents": 38
           },
           {
             "host": "blog.stripunion.com",
-            "observedDays": 4,
-            "sessions": 8,
+            "observedDays": 3,
+            "sessions": 7,
             "affiliateClickEvents": 0
           }
         ],
@@ -41100,20 +41100,20 @@
       },
       {
         "days": 28,
-        "startDate": "2026-11-26",
-        "endDate": "2026-12-23",
+        "startDate": "2026-11-27",
+        "endDate": "2026-12-24",
         "google": {
           "scope": "PROPERTY_TOTAL_BY_DATE",
           "observedDays": 28,
-          "clicks": 1569,
-          "impressions": 46829
+          "clicks": 1555,
+          "impressions": 46288
         },
         "ga4": [
           {
             "host": "stripunion.com",
             "observedDays": 28,
-            "sessions": 427,
-            "affiliateClickEvents": 151
+            "sessions": 423,
+            "affiliateClickEvents": 150
           },
           {
             "host": "blog.stripunion.com",
@@ -41132,8 +41132,8 @@
     },
     "partner": {
       "scope": "first-party AVCams click/postback attribution",
-      "collectedAt": "2026-12-25T07:44:57.291Z",
-      "totalClicks": 262,
+      "collectedAt": "2026-12-26T07:23:10.431Z",
+      "totalClicks": 267,
       "totalPostbacks": 29,
       "matchedPostbacks": 5,
       "unmatchedPostbacks": 24,
