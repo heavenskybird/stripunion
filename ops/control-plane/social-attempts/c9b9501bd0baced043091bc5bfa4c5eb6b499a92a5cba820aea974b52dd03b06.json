@@ -1,8 +1,9 @@
 {
   "version": 1,
   "idempotency_key": "astro:premium-video-shortlist-routine-test:x",
-  "status": "scheduled",
+  "status": "delivered",
   "attempted_at": "2026-12-25T20:25:25.876Z",
   "provider_message_id": "6b2ed13a20526577bb7ce9bd",
-  "provider_due_at": "2026-12-25T20:35:28.611Z"
+  "provider_due_at": "2026-12-25T20:35:28.611Z",
+  "reconciled_at": "2026-12-26T00:21:10.515Z"
 }
