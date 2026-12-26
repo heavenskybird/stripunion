@@ -1,6 +1,11 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
+import net from 'node:net';
 import { pathToFileURL } from 'node:url';
+
+// Node's default 250 ms per-address connect attempt makes fetch() fail with ETIMEDOUT
+// on runners whose route to the Hostinger CDN edge is slow (seen on 2026-12-18 and 2026-12-23).
+net.setDefaultAutoSelectFamilyAttemptTimeout(5000);
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 const MARKER = 'https://stripunion.com/publication-deployment.json';

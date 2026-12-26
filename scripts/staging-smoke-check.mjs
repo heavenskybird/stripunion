@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { fileURLToPath } from 'node:url';
 import { resolve } from 'node:path';
+import { searchCanonical } from '../src/config/search-canonical.mjs';
 
 const PRODUCTION_ORIGIN = 'https://stripunion.com';
 const REQUIRED_ROUTES = [
@@ -329,7 +330,7 @@ async function main() {
   for (const path of REQUIRED_ROUTES) {
     const html = documents.get(path);
     verify(hasNoIndexNoFollow(html), `${path} declares noindex,nofollow`, failures);
-    verify(canonicalUrl(html) === `${PRODUCTION_ORIGIN}${path}`, `${path} canonical points to production`, failures);
+    verify(canonicalUrl(html) === `${PRODUCTION_ORIGIN}${searchCanonical(path)}`, `${path} canonical points to production`, failures);
     verify(!hasStagingUrlReference(html), `${path} contains no absolute staging hostname URL`, failures);
   }
 
