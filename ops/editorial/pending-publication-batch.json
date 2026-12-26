@@ -1,37 +1,37 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T06:00:35.333Z",
+  "generatedAt": "2026-12-26T10:40:17.319Z",
   "targetCount": 5,
   "count": 5,
   "carryoverCount": 0,
-  "generatedCount": 0,
+  "generatedCount": 5,
   "artifactFiles": [
-    "ops/editorial/content-artifacts/dating-platform-personalization-data-purpose-comparison.json",
-    "ops/editorial/content-artifacts/free-video-content-exclusion-controls-comparison.json",
-    "ops/editorial/content-artifacts/vr-adult-platform-multi-account-access-boundary-audit.json",
-    "ops/editorial/content-artifacts/adult-games-session-boundary-save-and-exit-planner.json",
-    "ops/editorial/content-artifacts/adult-shop-product-documentation-access-continuity-check.json"
+    "ops/editorial/content-artifacts/adult-anime-app-choice-update-trust-workflow.json",
+    "ops/editorial/content-artifacts/webmaster-affiliate-report-anomaly-investigation-protocol.json",
+    "ops/editorial/content-artifacts/dating-platform-low-pressure-return-fit-workbook.json",
+    "ops/editorial/content-artifacts/live-cam-stream-quality-evidence-before-choice.json",
+    "ops/editorial/content-artifacts/adult-platform-paper-subscription-record-minimization.json"
   ],
   "guideFiles": [
-    "src/data/guides/dating-platform-personalization-data-purpose-comparison.js",
-    "src/data/guides/free-video-content-exclusion-controls-comparison.js",
-    "src/data/guides/vr-adult-platform-multi-account-access-boundary-audit.js",
-    "src/data/guides/adult-games-session-boundary-save-and-exit-planner.js",
-    "src/data/guides/adult-shop-product-documentation-access-continuity-check.js"
+    "src/data/guides/adult-anime-app-choice-update-trust-workflow.js",
+    "src/data/guides/webmaster-affiliate-report-anomaly-investigation-protocol.js",
+    "src/data/guides/dating-platform-low-pressure-return-fit-workbook.js",
+    "src/data/guides/live-cam-stream-quality-evidence-before-choice.js",
+    "src/data/guides/adult-platform-paper-subscription-record-minimization.js"
   ],
   "categories": [
+    "hentai-anime",
+    "webmaster-affiliate",
     "dating-hookups",
-    "free-videos",
-    "vr-ar",
-    "adult-games",
-    "adult-shops"
+    "live-cams",
+    "privacy-safety-payment"
   ],
   "backlogIds": [
-    "dating-platform-personalization-data-purpose-comparison",
-    "free-video-content-exclusion-controls-comparison",
-    "vr-adult-platform-multi-account-access-boundary-audit",
-    "adult-games-session-boundary-save-and-exit-planner",
-    "adult-shop-product-documentation-access-continuity-check"
+    "adult-anime-app-choice-update-trust-workflow",
+    "webmaster-affiliate-report-anomaly-investigation-protocol",
+    "dating-platform-low-pressure-return-fit-workbook",
+    "live-cam-stream-quality-evidence-before-choice",
+    "adult-platform-paper-subscription-record-minimization"
   ],
   "skippedCarryover": [],
   "growthIntelligence": {
@@ -43,8 +43,5 @@
     "ctaSignalCount": 0,
     "behaviorSignalCount": 0
   },
-  "r1CycleId": "51260699931",
-  "mode": "recovery",
-  "recoveryCount": 5,
-  "phase": "closed"
+  "r1CycleId": "51935768805"
 }
