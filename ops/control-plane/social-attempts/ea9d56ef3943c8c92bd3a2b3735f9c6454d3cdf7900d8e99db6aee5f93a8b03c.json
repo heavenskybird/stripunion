@@ -1,6 +1,8 @@
 {
   "version": 1,
   "idempotency_key": "astro:adult-platform-carrier-billing-visibility-check:x",
-  "status": "reconcile_required",
-  "attempted_at": "2026-12-26T00:21:13.343Z"
+  "status": "scheduled",
+  "attempted_at": "2026-12-26T00:21:13.343Z",
+  "provider_message_id": "6b2f087d20526577bb8fbfcf",
+  "provider_due_at": "2026-12-26T00:31:16.187Z"
 }
