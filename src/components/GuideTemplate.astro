@@ -4,8 +4,11 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import StripCashReferralButton from './StripCashReferralButton.astro';
 import AffiliateButton from './AffiliateButton.astro';
 import { guideCommercialOffer, guideCommercialVariant } from '../config/guide-commercial-policy.mjs';
+import { guides as allGuides } from '../lib/guides.js';
+import { relatedGuides } from '../lib/related-guides.mjs';
 
 const { guide } = Astro.props;
+const siblings = relatedGuides(allGuides, guide);
 const cover = '/editorial-covers/' + guide.categorySlug + '.svg';
 
 const articleSchema = {
@@ -203,6 +206,18 @@ const exitSourcePrefix = isCreatorExit ? 'guide_model_' : 'guide_viewer_';
               <p>{item.answer}</p>
             </details>
           ))}
+        </section>
+      )}
+
+      {siblings.length > 0 && (
+        <section class="related-guides">
+          <span class="kicker">More in {guide.categoryLabel}</span>
+          <h2>Related guides</h2>
+          <ul class="related-guide-list">
+            {siblings.map((item) => (
+              <li><a href={'/guides/' + item.slug}>{item.title}</a></li>
+            ))}
+          </ul>
         </section>
       )}
 
