@@ -1,37 +1,37 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T12:59:32.231Z",
+  "generatedAt": "2026-12-26T14:53:07.010Z",
   "targetCount": 5,
   "count": 5,
   "carryoverCount": 0,
   "generatedCount": 5,
   "artifactFiles": [
-    "ops/editorial/content-artifacts/creator-platform-dispute-workflow-readiness.json",
-    "ops/editorial/content-artifacts/premium-video-household-playback-route-planner.json",
-    "ops/editorial/content-artifacts/vr-ar-ar-content-context-and-exit-controls.json",
-    "ops/editorial/content-artifacts/free-video-url-referrer-context-check.json",
-    "ops/editorial/content-artifacts/adult-games-disclosure-to-install-decision.json"
+    "ops/editorial/content-artifacts/adult-shop-invoice-record-privacy-decision.json",
+    "ops/editorial/content-artifacts/hentai-anime-listing-accessibility-evaluation-workflow.json",
+    "ops/editorial/content-artifacts/dating-platform-returning-after-break-account-review.json",
+    "ops/editorial/content-artifacts/creator-platform-integration-permission-scope-review.json",
+    "ops/editorial/content-artifacts/premium-video-library-browsing-requirements-map.json"
   ],
   "guideFiles": [
-    "src/data/guides/creator-platform-dispute-workflow-readiness.js",
-    "src/data/guides/premium-video-household-playback-route-planner.js",
-    "src/data/guides/vr-ar-ar-content-context-and-exit-controls.js",
-    "src/data/guides/free-video-url-referrer-context-check.js",
-    "src/data/guides/adult-games-disclosure-to-install-decision.js"
+    "src/data/guides/adult-shop-invoice-record-privacy-decision.js",
+    "src/data/guides/hentai-anime-listing-accessibility-evaluation-workflow.js",
+    "src/data/guides/dating-platform-returning-after-break-account-review.js",
+    "src/data/guides/creator-platform-integration-permission-scope-review.js",
+    "src/data/guides/premium-video-library-browsing-requirements-map.js"
   ],
   "categories": [
+    "adult-shops",
+    "hentai-anime",
+    "dating-hookups",
     "creator-platforms",
-    "premium-videos",
-    "vr-ar",
-    "free-videos",
-    "adult-games"
+    "premium-videos"
   ],
   "backlogIds": [
-    "creator-platform-dispute-workflow-readiness",
-    "premium-video-household-playback-route-planner",
-    "vr-ar-ar-content-context-and-exit-controls",
-    "free-video-url-referrer-context-check",
-    "adult-games-disclosure-to-install-decision"
+    "adult-shop-invoice-record-privacy-decision",
+    "hentai-anime-listing-accessibility-evaluation-workflow",
+    "dating-platform-returning-after-break-account-review",
+    "creator-platform-integration-permission-scope-review",
+    "premium-video-library-browsing-requirements-map"
   ],
   "skippedCarryover": [],
   "growthIntelligence": {
@@ -43,6 +43,5 @@
     "ctaSignalCount": 0,
     "behaviorSignalCount": 0
   },
-  "r1CycleId": "51950917723",
-  "phase": "closed"
+  "r1CycleId": "51963830421"
 }
