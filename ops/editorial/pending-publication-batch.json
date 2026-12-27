@@ -1,37 +1,37 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-27T07:40:25.291Z",
+  "generatedAt": "2026-12-27T08:44:49.209Z",
   "targetCount": 5,
   "count": 5,
   "carryoverCount": 0,
   "generatedCount": 5,
   "artifactFiles": [
-    "ops/editorial/content-artifacts/adult-platform-bank-transfer-data-flow-review.json",
-    "ops/editorial/content-artifacts/live-cam-mobile-network-handoff-session-planner.json",
-    "ops/editorial/content-artifacts/premium-video-playback-speed-control-evaluation.json",
-    "ops/editorial/content-artifacts/adult-anime-game-input-remapping-preflight.json",
-    "ops/editorial/content-artifacts/vr-adult-platform-controller-remapping-access-audit.json"
+    "ops/editorial/content-artifacts/free-video-platform-playback-setup-recovery-comparison.json",
+    "ops/editorial/content-artifacts/adult-games-storefront-play-session-license-boundary-check.json",
+    "ops/editorial/content-artifacts/adult-shop-customer-support-channel-fit-before-ordering.json",
+    "ops/editorial/content-artifacts/dating-platform-interest-status-communication-clarity-check.json",
+    "ops/editorial/content-artifacts/live-cam-platform-compare-support-issue-evidence-path.json"
   ],
   "guideFiles": [
-    "src/data/guides/adult-platform-bank-transfer-data-flow-review.js",
-    "src/data/guides/live-cam-mobile-network-handoff-session-planner.js",
-    "src/data/guides/premium-video-playback-speed-control-evaluation.js",
-    "src/data/guides/adult-anime-game-input-remapping-preflight.js",
-    "src/data/guides/vr-adult-platform-controller-remapping-access-audit.js"
+    "src/data/guides/free-video-platform-playback-setup-recovery-comparison.js",
+    "src/data/guides/adult-games-storefront-play-session-license-boundary-check.js",
+    "src/data/guides/adult-shop-customer-support-channel-fit-before-ordering.js",
+    "src/data/guides/dating-platform-interest-status-communication-clarity-check.js",
+    "src/data/guides/live-cam-platform-compare-support-issue-evidence-path.js"
   ],
   "categories": [
-    "privacy-safety-payment",
-    "live-cams",
-    "premium-videos",
-    "hentai-anime",
-    "vr-ar"
+    "free-videos",
+    "adult-games",
+    "adult-shops",
+    "dating-hookups",
+    "live-cams"
   ],
   "backlogIds": [
-    "adult-platform-bank-transfer-data-flow-review",
-    "live-cam-mobile-network-handoff-session-planner",
-    "premium-video-playback-speed-control-evaluation",
-    "adult-anime-game-input-remapping-preflight",
-    "vr-adult-platform-controller-remapping-access-audit"
+    "free-video-platform-playback-setup-recovery-comparison",
+    "adult-games-storefront-play-session-license-boundary-check",
+    "adult-shop-customer-support-channel-fit-before-ordering",
+    "dating-platform-interest-status-communication-clarity-check",
+    "live-cam-platform-compare-support-issue-evidence-path"
   ],
   "skippedCarryover": [],
   "growthIntelligence": {
@@ -43,6 +43,5 @@
     "ctaSignalCount": 0,
     "behaviorSignalCount": 0
   },
-  "r1CycleId": "52076180977",
-  "phase": "closed"
+  "r1CycleId": "52083027118"
 }
