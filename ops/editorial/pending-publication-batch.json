@@ -1,37 +1,37 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-27T08:44:49.209Z",
+  "generatedAt": "2026-12-27T13:46:09.053Z",
   "targetCount": 5,
   "count": 5,
   "carryoverCount": 0,
-  "generatedCount": 0,
+  "generatedCount": 5,
   "artifactFiles": [
-    "ops/editorial/content-artifacts/free-video-platform-playback-setup-recovery-comparison.json",
-    "ops/editorial/content-artifacts/adult-games-storefront-play-session-license-boundary-check.json",
-    "ops/editorial/content-artifacts/adult-shop-customer-support-channel-fit-before-ordering.json",
-    "ops/editorial/content-artifacts/dating-platform-interest-status-communication-clarity-check.json",
-    "ops/editorial/content-artifacts/live-cam-platform-compare-support-issue-evidence-path.json"
+    "ops/editorial/content-artifacts/premium-video-household-viewing-boundary-decision.json",
+    "ops/editorial/content-artifacts/webmaster-affiliate-traffic-method-change-audit.json",
+    "ops/editorial/content-artifacts/creator-platform-profile-visibility-purchase-decision.json",
+    "ops/editorial/content-artifacts/adult-platform-receipt-email-routing-choice.json",
+    "ops/editorial/content-artifacts/free-video-session-interruption-recovery-choice.json"
   ],
   "guideFiles": [
-    "src/data/guides/free-video-platform-playback-setup-recovery-comparison.js",
-    "src/data/guides/adult-games-storefront-play-session-license-boundary-check.js",
-    "src/data/guides/adult-shop-customer-support-channel-fit-before-ordering.js",
-    "src/data/guides/dating-platform-interest-status-communication-clarity-check.js",
-    "src/data/guides/live-cam-platform-compare-support-issue-evidence-path.js"
+    "src/data/guides/premium-video-membership-household-viewing-boundary-decision.js",
+    "src/data/guides/webmaster-affiliate-traffic-method-change-audit.js",
+    "src/data/guides/creator-platform-profile-visibility-purchase-decision.js",
+    "src/data/guides/adult-platform-receipt-email-routing-choice.js",
+    "src/data/guides/free-video-platform-session-interruption-recovery-choice.js"
   ],
   "categories": [
-    "free-videos",
-    "adult-games",
-    "adult-shops",
-    "dating-hookups",
-    "live-cams"
+    "premium-videos",
+    "webmaster-affiliate",
+    "creator-platforms",
+    "privacy-safety-payment",
+    "free-videos"
   ],
   "backlogIds": [
-    "free-video-platform-playback-setup-recovery-comparison",
-    "adult-games-storefront-play-session-license-boundary-check",
-    "adult-shop-customer-support-channel-fit-before-ordering",
-    "dating-platform-interest-status-communication-clarity-check",
-    "live-cam-platform-compare-support-issue-evidence-path"
+    "premium-video-household-viewing-boundary-decision",
+    "webmaster-affiliate-traffic-method-change-audit",
+    "creator-platform-profile-visibility-purchase-decision",
+    "adult-platform-receipt-email-routing-choice",
+    "free-video-session-interruption-recovery-choice"
   ],
   "skippedCarryover": [],
   "growthIntelligence": {
@@ -43,8 +43,5 @@
     "ctaSignalCount": 0,
     "behaviorSignalCount": 0
   },
-  "r1CycleId": "52083027118",
-  "mode": "recovery",
-  "recoveryCount": 5,
-  "phase": "closed"
+  "r1CycleId": "52117514611"
 }
