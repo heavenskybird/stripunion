@@ -1,37 +1,37 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-27T19:00:59.806Z",
+  "generatedAt": "2026-12-27T20:08:16.030Z",
   "targetCount": 5,
   "count": 5,
   "carryoverCount": 0,
   "generatedCount": 5,
   "artifactFiles": [
-    "ops/editorial/content-artifacts/hentai-anime-series-catalog-coverage-decision.json",
-    "ops/editorial/content-artifacts/vr-adult-platform-headset-transition-budget-map.json",
-    "ops/editorial/content-artifacts/free-video-moderation-signal-reading-workbook.json",
-    "ops/editorial/content-artifacts/adult-games-patch-review-context-workflow.json",
-    "ops/editorial/content-artifacts/adult-shop-order-cost-uncertainty-ledger.json"
+    "ops/editorial/content-artifacts/premium-video-app-permission-preinstall-review.json",
+    "ops/editorial/content-artifacts/creator-platform-fan-account-discoverability-boundaries.json",
+    "ops/editorial/content-artifacts/privacy-adult-platform-email-contact-discovery-review.json",
+    "ops/editorial/content-artifacts/live-cam-accessibility-reduced-motion-interface-review.json",
+    "ops/editorial/content-artifacts/dating-platform-communication-notification-separation-review.json"
   ],
   "guideFiles": [
-    "src/data/guides/hentai-anime-series-catalog-coverage-decision.js",
-    "src/data/guides/vr-adult-platform-headset-transition-budget-map.js",
-    "src/data/guides/free-video-moderation-signal-reading-workbook.js",
-    "src/data/guides/adult-games-patch-review-context-workflow.js",
-    "src/data/guides/adult-shop-order-cost-uncertainty-ledger.js"
+    "src/data/guides/premium-video-app-permission-preinstall-review.js",
+    "src/data/guides/creator-platform-fan-account-discoverability-boundaries.js",
+    "src/data/guides/privacy-adult-platform-email-contact-discovery-review.js",
+    "src/data/guides/live-cam-accessibility-reduced-motion-interface-review.js",
+    "src/data/guides/dating-platform-communication-notification-separation-review.js"
   ],
   "categories": [
-    "hentai-anime",
-    "vr-ar",
-    "free-videos",
-    "adult-games",
-    "adult-shops"
+    "premium-videos",
+    "creator-platforms",
+    "privacy-safety-payment",
+    "live-cams",
+    "dating-hookups"
   ],
   "backlogIds": [
-    "hentai-anime-series-catalog-coverage-decision",
-    "vr-adult-platform-headset-transition-budget-map",
-    "free-video-moderation-signal-reading-workbook",
-    "adult-games-patch-review-context-workflow",
-    "adult-shop-order-cost-uncertainty-ledger"
+    "premium-video-app-permission-preinstall-review",
+    "creator-platform-fan-account-discoverability-boundaries",
+    "privacy-adult-platform-email-contact-discovery-review",
+    "live-cam-accessibility-reduced-motion-interface-review",
+    "dating-platform-communication-notification-separation-review"
   ],
   "skippedCarryover": [],
   "growthIntelligence": {
@@ -43,6 +43,5 @@
     "ctaSignalCount": 0,
     "behaviorSignalCount": 0
   },
-  "r1CycleId": "52156199099",
-  "phase": "closed"
+  "r1CycleId": "52164148087"
 }
