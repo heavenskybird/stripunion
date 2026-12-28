@@ -4,7 +4,7 @@
   "targetCount": 5,
   "count": 5,
   "carryoverCount": 0,
-  "generatedCount": 5,
+  "generatedCount": 0,
   "artifactFiles": [
     "ops/editorial/content-artifacts/dating-platform-time-zone-and-scheduling-clarity-audit.json",
     "ops/editorial/content-artifacts/adult-platform-lock-screen-billing-alert-privacy-audit.json",
@@ -43,5 +43,7 @@
     "ctaSignalCount": 0,
     "behaviorSignalCount": 0
   },
-  "r1CycleId": "52277578192"
+  "r1CycleId": "52277578192",
+  "mode": "recovery",
+  "recoveryCount": 5
 }
