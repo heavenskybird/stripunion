@@ -1,0 +1,44 @@
+name: Blog auto publish
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 3,15 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: blog-auto-publish
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.repository == 'heavenskybird/stripunion' && vars.BLOG_AUTO_PUBLISH_ENABLED != 'false'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Rewrite, gate and publish one draft (owner-approved automation, no per-article review)
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          EDITORIAL_MODEL: ${{ vars.EDITORIAL_MODEL || 'gpt-6-luna' }}
+          WP_SITE_URL: ${{ vars.WP_SITE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+          BLOG_AUTO_PER_RUN: '1'
+        run: node scripts/blog-auto-publish.mjs
+      - name: Persist ledger
+        if: always()
+        run: |
+          git config user.name "stripunion-blog-auto"
+          git config user.email "actions@users.noreply.github.com"
+          git add ops/editorial/blog-auto/ledger.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "data: blog auto publish ledger [skip ci]"
+          for attempt in 1 2 3; do
+            if git push origin HEAD:main; then exit 0; fi
+            git pull --rebase origin main
+          done
+          exit 1
