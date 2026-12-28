@@ -1,37 +1,37 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T02:54:02.106Z",
+  "generatedAt": "2026-12-28T06:20:16.005Z",
   "targetCount": 5,
   "count": 5,
   "carryoverCount": 0,
   "generatedCount": 5,
   "artifactFiles": [
-    "ops/editorial/content-artifacts/free-video-unavailable-title-search-behavior-audit.json",
-    "ops/editorial/content-artifacts/premium-video-subscription-payment-channel-failure-route.json",
-    "ops/editorial/content-artifacts/live-cam-room-session-transition-communication-fit.json",
-    "ops/editorial/content-artifacts/dating-platform-profile-field-change-audience-preview.json",
-    "ops/editorial/content-artifacts/adult-platform-payment-refund-timeline-record-check.json"
+    "ops/editorial/content-artifacts/webmaster-affiliate-cached-link-removal-workflow.json",
+    "ops/editorial/content-artifacts/creator-platform-accounting-evidence-boundary-plan.json",
+    "ops/editorial/content-artifacts/adult-anime-app-install-permission-boundary.json",
+    "ops/editorial/content-artifacts/vr-adult-membership-exit-access-record.json",
+    "ops/editorial/content-artifacts/free-video-listing-accountability-evidence-check.json"
   ],
   "guideFiles": [
-    "src/data/guides/free-video-unavailable-title-search-behavior-audit.js",
-    "src/data/guides/premium-video-subscription-payment-channel-failure-route.js",
-    "src/data/guides/live-cam-room-session-transition-communication-fit.js",
-    "src/data/guides/dating-platform-profile-field-change-audience-preview.js",
-    "src/data/guides/adult-platform-payment-refund-timeline-record-check.js"
+    "src/data/guides/webmaster-affiliate-cached-link-removal-workflow.js",
+    "src/data/guides/creator-platform-accounting-evidence-boundary-plan.js",
+    "src/data/guides/adult-anime-app-install-permission-boundary.js",
+    "src/data/guides/vr-adult-membership-exit-access-record.js",
+    "src/data/guides/free-video-listing-accountability-evidence-check.js"
   ],
   "categories": [
-    "free-videos",
-    "premium-videos",
-    "live-cams",
-    "dating-hookups",
-    "privacy-safety-payment"
+    "webmaster-affiliate",
+    "creator-platforms",
+    "hentai-anime",
+    "vr-ar",
+    "free-videos"
   ],
   "backlogIds": [
-    "free-video-unavailable-title-search-behavior-audit",
-    "premium-video-subscription-payment-channel-failure-route",
-    "live-cam-room-session-transition-communication-fit",
-    "dating-platform-profile-field-change-audience-preview",
-    "adult-platform-payment-refund-timeline-record-check"
+    "webmaster-affiliate-cached-link-removal-workflow",
+    "creator-platform-accounting-evidence-boundary-plan",
+    "adult-anime-app-install-permission-boundary",
+    "vr-adult-membership-exit-access-record",
+    "free-video-listing-accountability-evidence-check"
   ],
   "skippedCarryover": [],
   "growthIntelligence": {
@@ -43,6 +43,5 @@
     "ctaSignalCount": 0,
     "behaviorSignalCount": 0
   },
-  "r1CycleId": "52199266865",
-  "phase": "closed"
+  "r1CycleId": "52238157239"
 }
