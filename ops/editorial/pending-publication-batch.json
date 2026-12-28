@@ -1,37 +1,37 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T10:41:12.321Z",
+  "generatedAt": "2026-12-28T18:59:58.575Z",
   "targetCount": 5,
   "count": 5,
   "carryoverCount": 0,
-  "generatedCount": 0,
+  "generatedCount": 5,
   "artifactFiles": [
-    "ops/editorial/content-artifacts/dating-platform-time-zone-and-scheduling-clarity-audit.json",
-    "ops/editorial/content-artifacts/adult-platform-lock-screen-billing-alert-privacy-audit.json",
-    "ops/editorial/content-artifacts/creator-platform-member-archive-access-expectation-audit.json",
-    "ops/editorial/content-artifacts/free-video-platform-audio-language-evidence-check.json",
-    "ops/editorial/content-artifacts/adult-games-community-update-announcement-source-check.json"
+    "ops/editorial/content-artifacts/vr-adult-platform-audio-description-evidence-check.json",
+    "ops/editorial/content-artifacts/adult-anime-series-content-warning-choice-workflow.json",
+    "ops/editorial/content-artifacts/adult-shop-warranty-route-before-purchase.json",
+    "ops/editorial/content-artifacts/live-cam-platform-paid-feature-transition-check.json",
+    "ops/editorial/content-artifacts/adult-platform-private-browsing-limitations-decision.json"
   ],
   "guideFiles": [
-    "src/data/guides/dating-platform-time-zone-and-scheduling-clarity-audit.js",
-    "src/data/guides/adult-platform-lock-screen-billing-alert-privacy-audit.js",
-    "src/data/guides/creator-platform-member-archive-access-expectation-audit.js",
-    "src/data/guides/free-video-platform-audio-language-evidence-check.js",
-    "src/data/guides/adult-games-community-update-announcement-source-check.js"
+    "src/data/guides/vr-adult-platform-audio-description-evidence-check.js",
+    "src/data/guides/adult-anime-series-content-warning-choice-workflow.js",
+    "src/data/guides/adult-shop-warranty-route-before-purchase.js",
+    "src/data/guides/live-cam-platform-paid-feature-transition-check.js",
+    "src/data/guides/adult-platform-private-browsing-limitations-decision.js"
   ],
   "categories": [
-    "dating-hookups",
-    "privacy-safety-payment",
-    "creator-platforms",
-    "free-videos",
-    "adult-games"
+    "vr-ar",
+    "hentai-anime",
+    "adult-shops",
+    "live-cams",
+    "privacy-safety-payment"
   ],
   "backlogIds": [
-    "dating-platform-time-zone-and-scheduling-clarity-audit",
-    "adult-platform-lock-screen-billing-alert-privacy-audit",
-    "creator-platform-member-archive-access-expectation-audit",
-    "free-video-platform-audio-language-evidence-check",
-    "adult-games-community-update-announcement-source-check"
+    "vr-adult-platform-audio-description-evidence-check",
+    "adult-anime-series-content-warning-choice-workflow",
+    "adult-shop-warranty-route-before-purchase",
+    "live-cam-platform-paid-feature-transition-check",
+    "adult-platform-private-browsing-limitations-decision"
   ],
   "skippedCarryover": [],
   "growthIntelligence": {
@@ -43,8 +43,5 @@
     "ctaSignalCount": 0,
     "behaviorSignalCount": 0
   },
-  "r1CycleId": "52277578192",
-  "mode": "recovery",
-  "recoveryCount": 5,
-  "phase": "closed"
+  "r1CycleId": "52363377633"
 }
