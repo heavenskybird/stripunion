@@ -1,37 +1,37 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T06:20:16.005Z",
+  "generatedAt": "2026-12-28T08:08:12.004Z",
   "targetCount": 5,
   "count": 5,
   "carryoverCount": 0,
   "generatedCount": 5,
   "artifactFiles": [
-    "ops/editorial/content-artifacts/webmaster-affiliate-cached-link-removal-workflow.json",
-    "ops/editorial/content-artifacts/creator-platform-accounting-evidence-boundary-plan.json",
-    "ops/editorial/content-artifacts/adult-anime-app-install-permission-boundary.json",
-    "ops/editorial/content-artifacts/vr-adult-membership-exit-access-record.json",
-    "ops/editorial/content-artifacts/free-video-listing-accountability-evidence-check.json"
+    "ops/editorial/content-artifacts/adult-games-local-device-trace-cleanup-workflow.json",
+    "ops/editorial/content-artifacts/adult-shops-purchase-timing-address-transition-planner.json",
+    "ops/editorial/content-artifacts/live-cam-session-browser-device-continuity-plan.json",
+    "ops/editorial/content-artifacts/webmaster-affiliate-account-recovery-contact-readiness.json",
+    "ops/editorial/content-artifacts/premium-video-subscription-access-handoff-checklist.json"
   ],
   "guideFiles": [
-    "src/data/guides/webmaster-affiliate-cached-link-removal-workflow.js",
-    "src/data/guides/creator-platform-accounting-evidence-boundary-plan.js",
-    "src/data/guides/adult-anime-app-install-permission-boundary.js",
-    "src/data/guides/vr-adult-membership-exit-access-record.js",
-    "src/data/guides/free-video-listing-accountability-evidence-check.js"
+    "src/data/guides/adult-games-local-device-trace-cleanup-workflow.js",
+    "src/data/guides/adult-shops-purchase-timing-address-transition-planner.js",
+    "src/data/guides/live-cam-session-browser-device-continuity-plan.js",
+    "src/data/guides/webmaster-affiliate-account-recovery-contact-readiness.js",
+    "src/data/guides/premium-video-subscription-access-handoff-checklist.js"
   ],
   "categories": [
+    "adult-games",
+    "adult-shops",
+    "live-cams",
     "webmaster-affiliate",
-    "creator-platforms",
-    "hentai-anime",
-    "vr-ar",
-    "free-videos"
+    "premium-videos"
   ],
   "backlogIds": [
-    "webmaster-affiliate-cached-link-removal-workflow",
-    "creator-platform-accounting-evidence-boundary-plan",
-    "adult-anime-app-install-permission-boundary",
-    "vr-adult-membership-exit-access-record",
-    "free-video-listing-accountability-evidence-check"
+    "adult-games-local-device-trace-cleanup-workflow",
+    "adult-shops-purchase-timing-address-transition-planner",
+    "live-cam-session-browser-device-continuity-plan",
+    "webmaster-affiliate-account-recovery-contact-readiness",
+    "premium-video-subscription-access-handoff-checklist"
   ],
   "skippedCarryover": [],
   "growthIntelligence": {
@@ -43,6 +43,5 @@
     "ctaSignalCount": 0,
     "behaviorSignalCount": 0
   },
-  "r1CycleId": "52238157239",
-  "phase": "closed"
+  "r1CycleId": "52253117803"
 }
