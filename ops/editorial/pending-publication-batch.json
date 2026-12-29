@@ -1,37 +1,37 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T10:56:01.509Z",
+  "generatedAt": "2026-12-29T12:51:15.933Z",
   "targetCount": 5,
   "count": 5,
   "carryoverCount": 0,
   "generatedCount": 5,
   "artifactFiles": [
-    "ops/editorial/content-artifacts/adult-platform-payment-authentication-handoff-review.json",
-    "ops/editorial/content-artifacts/dating-platform-ranking-explanation-evidence-check.json",
-    "ops/editorial/content-artifacts/free-video-mini-player-visibility-choice.json",
-    "ops/editorial/content-artifacts/adult-games-local-save-slot-separation-review.json",
-    "ops/editorial/content-artifacts/adult-shop-model-identifier-crosscheck-workbook.json"
+    "ops/editorial/content-artifacts/vr-platform-post-session-device-reset-workflow.json",
+    "ops/editorial/content-artifacts/hentai-anime-catalog-search-sort-date-ambiguity-workflow.json",
+    "ops/editorial/content-artifacts/creator-platform-moderation-capacity-fit-workbook.json",
+    "ops/editorial/content-artifacts/premium-video-membership-trial-end-decision-calendar.json",
+    "ops/editorial/content-artifacts/adult-platform-browser-notification-permission-review.json"
   ],
   "guideFiles": [
-    "src/data/guides/adult-platform-payment-authentication-handoff-review.js",
-    "src/data/guides/dating-platform-ranking-explanation-evidence-check.js",
-    "src/data/guides/free-video-mini-player-visibility-choice.js",
-    "src/data/guides/adult-games-local-save-slot-separation-review.js",
-    "src/data/guides/adult-shop-model-identifier-crosscheck-workbook.js"
+    "src/data/guides/vr-platform-post-session-device-reset-workflow.js",
+    "src/data/guides/hentai-anime-catalog-search-sort-date-ambiguity-workflow.js",
+    "src/data/guides/creator-platform-moderation-capacity-fit-workbook.js",
+    "src/data/guides/premium-video-membership-trial-end-decision-calendar.js",
+    "src/data/guides/adult-platform-browser-notification-permission-review.js"
   ],
   "categories": [
-    "privacy-safety-payment",
-    "dating-hookups",
-    "free-videos",
-    "adult-games",
-    "adult-shops"
+    "vr-ar",
+    "hentai-anime",
+    "creator-platforms",
+    "premium-videos",
+    "privacy-safety-payment"
   ],
   "backlogIds": [
-    "adult-platform-payment-authentication-handoff-review",
-    "dating-platform-ranking-explanation-evidence-check",
-    "free-video-mini-player-visibility-choice",
-    "adult-games-local-save-slot-separation-review",
-    "adult-shop-model-identifier-crosscheck-workbook"
+    "vr-platform-post-session-device-reset-workflow",
+    "hentai-anime-catalog-search-sort-date-ambiguity-workflow",
+    "creator-platform-moderation-capacity-fit-workbook",
+    "premium-video-membership-trial-end-decision-calendar",
+    "adult-platform-browser-notification-permission-review"
   ],
   "skippedCarryover": [],
   "growthIntelligence": {
@@ -43,6 +43,5 @@
     "ctaSignalCount": 0,
     "behaviorSignalCount": 0
   },
-  "r1CycleId": "52505190757",
-  "phase": "closed"
+  "r1CycleId": "52523794669"
 }
