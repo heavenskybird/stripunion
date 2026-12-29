@@ -1,37 +1,37 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T20:34:15.915Z",
+  "generatedAt": "2026-12-29T21:26:40.368Z",
   "targetCount": 5,
   "count": 5,
   "carryoverCount": 0,
   "generatedCount": 5,
   "artifactFiles": [
-    "ops/editorial/content-artifacts/adult-anime-library-recommendation-separation-workbook.json",
-    "ops/editorial/content-artifacts/free-video-privacy-policy-claim-crosscheck.json",
-    "ops/editorial/content-artifacts/adult-games-storefront-account-recovery-preflight.json",
-    "ops/editorial/content-artifacts/adult-shop-product-documentation-usability-before-buying.json",
-    "ops/editorial/content-artifacts/dating-platform-communication-boundary-tool-fit.json"
+    "ops/editorial/content-artifacts/creator-platform-feedback-to-product-decision-workbook.json",
+    "ops/editorial/content-artifacts/premium-video-episodic-navigation-continuity-planner.json",
+    "ops/editorial/content-artifacts/live-cam-audio-only-low-bandwidth-fit-workbook.json",
+    "ops/editorial/content-artifacts/adult-platform-qr-signin-link-verification-workflow.json",
+    "ops/editorial/content-artifacts/webmaster-affiliate-backfill-reporting-operations-check.json"
   ],
   "guideFiles": [
-    "src/data/guides/adult-anime-library-recommendation-separation-workbook.js",
-    "src/data/guides/free-video-privacy-policy-claim-crosscheck.js",
-    "src/data/guides/adult-games-storefront-account-recovery-preflight.js",
-    "src/data/guides/adult-shop-product-documentation-usability-before-buying.js",
-    "src/data/guides/dating-platform-communication-boundary-tool-fit.js"
+    "src/data/guides/creator-platform-feedback-to-product-decision-workbook.js",
+    "src/data/guides/premium-video-episodic-navigation-continuity-planner.js",
+    "src/data/guides/live-cam-audio-only-low-bandwidth-fit-workbook.js",
+    "src/data/guides/adult-platform-qr-signin-link-verification-workflow.js",
+    "src/data/guides/webmaster-affiliate-backfill-reporting-operations-check.js"
   ],
   "categories": [
-    "hentai-anime",
-    "free-videos",
-    "adult-games",
-    "adult-shops",
-    "dating-hookups"
+    "creator-platforms",
+    "premium-videos",
+    "live-cams",
+    "privacy-safety-payment",
+    "webmaster-affiliate"
   ],
   "backlogIds": [
-    "adult-anime-library-recommendation-separation-workbook",
-    "free-video-privacy-policy-claim-crosscheck",
-    "adult-games-storefront-account-recovery-preflight",
-    "adult-shop-product-documentation-usability-before-buying",
-    "dating-platform-communication-boundary-tool-fit"
+    "creator-platform-feedback-to-product-decision-workbook",
+    "premium-video-episodic-navigation-continuity-planner",
+    "live-cam-audio-only-low-bandwidth-fit-workbook",
+    "adult-platform-qr-signin-link-verification-workflow",
+    "webmaster-affiliate-backfill-reporting-operations-check"
   ],
   "skippedCarryover": [],
   "growthIntelligence": {
@@ -43,6 +43,5 @@
     "ctaSignalCount": 0,
     "behaviorSignalCount": 0
   },
-  "r1CycleId": "52607914024",
-  "phase": "closed"
+  "r1CycleId": "52616975096"
 }
