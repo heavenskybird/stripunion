@@ -1,37 +1,37 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T21:26:40.368Z",
+  "generatedAt": "2026-12-30T00:34:30.593Z",
   "targetCount": 5,
   "count": 5,
   "carryoverCount": 0,
   "generatedCount": 5,
   "artifactFiles": [
-    "ops/editorial/content-artifacts/creator-platform-feedback-to-product-decision-workbook.json",
-    "ops/editorial/content-artifacts/premium-video-episodic-navigation-continuity-planner.json",
-    "ops/editorial/content-artifacts/live-cam-audio-only-low-bandwidth-fit-workbook.json",
-    "ops/editorial/content-artifacts/adult-platform-qr-signin-link-verification-workflow.json",
-    "ops/editorial/content-artifacts/webmaster-affiliate-backfill-reporting-operations-check.json"
+    "ops/editorial/content-artifacts/vr-adult-platform-access-before-headset-purchase.json",
+    "ops/editorial/content-artifacts/adult-anime-library-reading-order-evidence.json",
+    "ops/editorial/content-artifacts/free-video-platform-guest-session-return-planner.json",
+    "ops/editorial/content-artifacts/adult-games-storefront-review-signal-freshness.json",
+    "ops/editorial/content-artifacts/adult-shop-delivery-collection-point-fit.json"
   ],
   "guideFiles": [
-    "src/data/guides/creator-platform-feedback-to-product-decision-workbook.js",
-    "src/data/guides/premium-video-episodic-navigation-continuity-planner.js",
-    "src/data/guides/live-cam-audio-only-low-bandwidth-fit-workbook.js",
-    "src/data/guides/adult-platform-qr-signin-link-verification-workflow.js",
-    "src/data/guides/webmaster-affiliate-backfill-reporting-operations-check.js"
+    "src/data/guides/vr-adult-platform-access-before-headset-purchase.js",
+    "src/data/guides/adult-anime-library-reading-order-evidence.js",
+    "src/data/guides/free-video-platform-guest-session-return-planner.js",
+    "src/data/guides/adult-games-storefront-review-signal-freshness.js",
+    "src/data/guides/adult-shop-delivery-collection-point-fit.js"
   ],
   "categories": [
-    "creator-platforms",
-    "premium-videos",
-    "live-cams",
-    "privacy-safety-payment",
-    "webmaster-affiliate"
+    "vr-ar",
+    "hentai-anime",
+    "free-videos",
+    "adult-games",
+    "adult-shops"
   ],
   "backlogIds": [
-    "creator-platform-feedback-to-product-decision-workbook",
-    "premium-video-episodic-navigation-continuity-planner",
-    "live-cam-audio-only-low-bandwidth-fit-workbook",
-    "adult-platform-qr-signin-link-verification-workflow",
-    "webmaster-affiliate-backfill-reporting-operations-check"
+    "vr-adult-platform-access-before-headset-purchase",
+    "adult-anime-library-reading-order-evidence",
+    "free-video-platform-guest-session-return-planner",
+    "adult-games-storefront-review-signal-freshness",
+    "adult-shop-delivery-collection-point-fit"
   ],
   "skippedCarryover": [],
   "growthIntelligence": {
@@ -43,6 +43,5 @@
     "ctaSignalCount": 0,
     "behaviorSignalCount": 0
   },
-  "r1CycleId": "52616975096",
-  "phase": "closed"
+  "r1CycleId": "52646687863"
 }
