@@ -1,37 +1,37 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T08:32:45.876Z",
+  "generatedAt": "2026-12-30T09:40:27.825Z",
   "targetCount": 5,
   "count": 5,
   "carryoverCount": 0,
   "generatedCount": 5,
   "artifactFiles": [
-    "ops/editorial/content-artifacts/premium-video-membership-restart-decision-workbook.json",
-    "ops/editorial/content-artifacts/webmaster-affiliate-old-page-policy-scope-review.json",
-    "ops/editorial/content-artifacts/free-video-search-autocomplete-privacy-review.json",
-    "ops/editorial/content-artifacts/adult-games-interface-text-scaling-prepurchase-check.json",
-    "ops/editorial/content-artifacts/adult-shop-guest-checkout-order-record-access-planner.json"
+    "ops/editorial/content-artifacts/vr-adult-platform-library-selection-by-use-pattern.json",
+    "ops/editorial/content-artifacts/adult-anime-platform-reading-queue-planning.json",
+    "ops/editorial/content-artifacts/dating-platform-conversation-closure-and-reentry-plan.json",
+    "ops/editorial/content-artifacts/creator-platform-accounting-close-routine.json",
+    "ops/editorial/content-artifacts/premium-video-viewing-calendar-library-fit.json"
   ],
   "guideFiles": [
-    "src/data/guides/premium-video-membership-restart-decision-workbook.js",
-    "src/data/guides/webmaster-affiliate-old-page-policy-scope-review.js",
-    "src/data/guides/free-video-search-autocomplete-privacy-review.js",
-    "src/data/guides/adult-games-interface-text-scaling-prepurchase-check.js",
-    "src/data/guides/adult-shop-guest-checkout-order-record-access-planner.js"
+    "src/data/guides/vr-adult-platform-library-selection-by-use-pattern.js",
+    "src/data/guides/adult-anime-platform-reading-queue-planning.js",
+    "src/data/guides/dating-platform-conversation-closure-and-reentry-plan.js",
+    "src/data/guides/creator-platform-accounting-close-routine.js",
+    "src/data/guides/premium-video-viewing-calendar-library-fit.js"
   ],
   "categories": [
-    "premium-videos",
-    "webmaster-affiliate",
-    "free-videos",
-    "adult-games",
-    "adult-shops"
+    "vr-ar",
+    "hentai-anime",
+    "dating-hookups",
+    "creator-platforms",
+    "premium-videos"
   ],
   "backlogIds": [
-    "premium-video-membership-restart-decision-workbook",
-    "webmaster-affiliate-old-page-policy-scope-review",
-    "free-video-search-autocomplete-privacy-review",
-    "adult-games-interface-text-scaling-prepurchase-check",
-    "adult-shop-guest-checkout-order-record-access-planner"
+    "vr-adult-platform-library-selection-by-use-pattern",
+    "adult-anime-platform-reading-queue-planning",
+    "dating-platform-conversation-closure-and-reentry-plan",
+    "creator-platform-accounting-close-routine",
+    "premium-video-viewing-calendar-library-fit"
   ],
   "skippedCarryover": [],
   "growthIntelligence": {
@@ -43,6 +43,5 @@
     "ctaSignalCount": 0,
     "behaviorSignalCount": 0
   },
-  "r1CycleId": "52712348265",
-  "phase": "closed"
+  "r1CycleId": "52722913244"
 }
