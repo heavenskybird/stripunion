@@ -1,7 +1,7 @@
 {
   "version": 1,
   "idempotency_key": "telegram-autonomy:5694bf2f39f39ce90c831817c776cccb7f53054bb55adb2e47a06f0e7b53dc70",
-  "status": "reconcile_required",
+  "status": "delivered",
   "attempted_at": "2026-12-31T08:51:09.942Z",
   "evidence": {
     "content_hash": "a8621e2431574a2405988c048387710dc83d3dd387ee11800fd1f30748fd7b4e",
@@ -9,6 +9,9 @@
     "canonical_url": "https://stripunion.com/chaturbate",
     "utm_url": "https://stripunion.com/chaturbate/?utm_source=telegram&utm_medium=social&utm_campaign=social_outbox&utm_content=chaturbate",
     "topic_key": "chaturbate",
-    "channel": "@StripUnion"
-  }
+    "channel": "@StripUnion",
+    "provider_message_url": "https://t.me/StripUnion/1622"
+  },
+  "provider_message_id": "1622",
+  "provider_due_at": null
 }
