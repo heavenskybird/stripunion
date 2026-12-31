@@ -1,37 +1,37 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T06:59:58.319Z",
+  "generatedAt": "2026-12-31T08:54:39.068Z",
   "targetCount": 5,
   "count": 5,
   "carryoverCount": 0,
-  "generatedCount": 0,
+  "generatedCount": 5,
   "artifactFiles": [
-    "ops/editorial/content-artifacts/vr-adult-platform-update-burden-fit.json",
-    "ops/editorial/content-artifacts/live-cam-public-room-chat-participation-choice.json",
-    "ops/editorial/content-artifacts/dating-platform-shared-device-session-boundaries.json",
-    "ops/editorial/content-artifacts/creator-platform-public-preview-expectation-check.json",
-    "ops/editorial/content-artifacts/webmaster-affiliate-promotion-context-claim-fit.json"
+    "ops/editorial/content-artifacts/premium-video-playback-quality-labels-real-world-check.json",
+    "ops/editorial/content-artifacts/adult-platform-payment-shared-cardholder-visibility-choice.json",
+    "ops/editorial/content-artifacts/hentai-anime-game-demo-progress-carryover-check.json",
+    "ops/editorial/content-artifacts/vr-adult-platform-companion-phone-dependency-fit.json",
+    "ops/editorial/content-artifacts/free-video-playlist-save-account-value-test.json"
   ],
   "guideFiles": [
-    "src/data/guides/vr-adult-platform-update-burden-fit.js",
-    "src/data/guides/live-cam-public-room-chat-participation-choice.js",
-    "src/data/guides/dating-platform-shared-device-session-boundaries.js",
-    "src/data/guides/creator-platform-public-preview-expectation-check.js",
-    "src/data/guides/webmaster-affiliate-promotion-context-claim-fit.js"
+    "src/data/guides/premium-video-playback-quality-labels-real-world-check.js",
+    "src/data/guides/adult-platform-payment-shared-cardholder-visibility-choice.js",
+    "src/data/guides/hentai-anime-game-demo-progress-carryover-check.js",
+    "src/data/guides/vr-adult-platform-companion-phone-dependency-fit.js",
+    "src/data/guides/free-video-playlist-save-account-value-test.js"
   ],
   "categories": [
+    "premium-videos",
+    "privacy-safety-payment",
+    "hentai-anime",
     "vr-ar",
-    "live-cams",
-    "dating-hookups",
-    "creator-platforms",
-    "webmaster-affiliate"
+    "free-videos"
   ],
   "backlogIds": [
-    "vr-adult-platform-update-burden-fit",
-    "live-cam-public-room-chat-participation-choice",
-    "dating-platform-shared-device-session-boundaries",
-    "creator-platform-public-preview-expectation-check",
-    "webmaster-affiliate-promotion-context-claim-fit"
+    "premium-video-playback-quality-labels-real-world-check",
+    "adult-platform-payment-shared-cardholder-visibility-choice",
+    "hentai-anime-game-demo-progress-carryover-check",
+    "vr-adult-platform-companion-phone-dependency-fit",
+    "free-video-playlist-save-account-value-test"
   ],
   "skippedCarryover": [],
   "growthIntelligence": {
@@ -43,8 +43,5 @@
     "ctaSignalCount": 0,
     "behaviorSignalCount": 0
   },
-  "r1CycleId": "52913922150",
-  "mode": "recovery",
-  "recoveryCount": 5,
-  "phase": "closed"
+  "r1CycleId": "52934605988"
 }
