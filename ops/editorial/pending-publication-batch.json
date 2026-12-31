@@ -1,37 +1,37 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T08:54:39.068Z",
+  "generatedAt": "2026-12-31T10:07:20.976Z",
   "targetCount": 5,
   "count": 5,
   "carryoverCount": 0,
   "generatedCount": 5,
   "artifactFiles": [
-    "ops/editorial/content-artifacts/premium-video-playback-quality-labels-real-world-check.json",
-    "ops/editorial/content-artifacts/adult-platform-payment-shared-cardholder-visibility-choice.json",
-    "ops/editorial/content-artifacts/hentai-anime-game-demo-progress-carryover-check.json",
-    "ops/editorial/content-artifacts/vr-adult-platform-companion-phone-dependency-fit.json",
-    "ops/editorial/content-artifacts/free-video-playlist-save-account-value-test.json"
+    "ops/editorial/content-artifacts/adult-games-broadcast-permission-and-capture-preflight.json",
+    "ops/editorial/content-artifacts/adult-shop-shopping-extension-data-boundary-audit.json",
+    "ops/editorial/content-artifacts/webmaster-affiliate-operator-change-continuity-check.json",
+    "ops/editorial/content-artifacts/dating-platform-profile-reuse-boundary-planner.json",
+    "ops/editorial/content-artifacts/adult-platform-travel-device-display-privacy-plan.json"
   ],
   "guideFiles": [
-    "src/data/guides/premium-video-playback-quality-labels-real-world-check.js",
-    "src/data/guides/adult-platform-payment-shared-cardholder-visibility-choice.js",
-    "src/data/guides/hentai-anime-game-demo-progress-carryover-check.js",
-    "src/data/guides/vr-adult-platform-companion-phone-dependency-fit.js",
-    "src/data/guides/free-video-playlist-save-account-value-test.js"
+    "src/data/guides/adult-games-streaming-permission-audience-and-capture-check.js",
+    "src/data/guides/adult-shop-shopping-browser-extension-privacy-check.js",
+    "src/data/guides/affiliate-program-operator-change-continuity-check.js",
+    "src/data/guides/dating-platform-profile-reuse-privacy-boundary-planner.js",
+    "src/data/guides/adult-platform-travel-device-display-privacy-plan.js"
   ],
   "categories": [
-    "premium-videos",
-    "privacy-safety-payment",
-    "hentai-anime",
-    "vr-ar",
-    "free-videos"
+    "adult-games",
+    "adult-shops",
+    "webmaster-affiliate",
+    "dating-hookups",
+    "privacy-safety-payment"
   ],
   "backlogIds": [
-    "premium-video-playback-quality-labels-real-world-check",
-    "adult-platform-payment-shared-cardholder-visibility-choice",
-    "hentai-anime-game-demo-progress-carryover-check",
-    "vr-adult-platform-companion-phone-dependency-fit",
-    "free-video-playlist-save-account-value-test"
+    "adult-games-broadcast-permission-and-capture-preflight",
+    "adult-shop-shopping-extension-data-boundary-audit",
+    "webmaster-affiliate-operator-change-continuity-check",
+    "dating-platform-profile-reuse-boundary-planner",
+    "adult-platform-travel-device-display-privacy-plan"
   ],
   "skippedCarryover": [],
   "growthIntelligence": {
@@ -43,6 +43,5 @@
     "ctaSignalCount": 0,
     "behaviorSignalCount": 0
   },
-  "r1CycleId": "52934605988",
-  "phase": "closed"
+  "r1CycleId": "52944810373"
 }
