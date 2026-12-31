@@ -1,37 +1,37 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T10:07:20.976Z",
+  "generatedAt": "2026-12-31T15:33:19.438Z",
   "targetCount": 5,
   "count": 5,
   "carryoverCount": 0,
   "generatedCount": 5,
   "artifactFiles": [
-    "ops/editorial/content-artifacts/adult-games-broadcast-permission-and-capture-preflight.json",
-    "ops/editorial/content-artifacts/adult-shop-shopping-extension-data-boundary-audit.json",
-    "ops/editorial/content-artifacts/webmaster-affiliate-operator-change-continuity-check.json",
-    "ops/editorial/content-artifacts/dating-platform-profile-reuse-boundary-planner.json",
-    "ops/editorial/content-artifacts/adult-platform-travel-device-display-privacy-plan.json"
+    "ops/editorial/content-artifacts/premium-video-release-time-zone-clarity-check.json",
+    "ops/editorial/content-artifacts/live-cam-region-access-and-verification-separation.json",
+    "ops/editorial/content-artifacts/creator-platform-multilingual-member-onboarding-fit.json",
+    "ops/editorial/content-artifacts/adult-games-external-service-after-install-check.json",
+    "ops/editorial/content-artifacts/adult-shop-return-address-and-shipping-origin-fit.json"
   ],
   "guideFiles": [
-    "src/data/guides/adult-games-streaming-permission-audience-and-capture-check.js",
-    "src/data/guides/adult-shop-shopping-browser-extension-privacy-check.js",
-    "src/data/guides/affiliate-program-operator-change-continuity-check.js",
-    "src/data/guides/dating-platform-profile-reuse-privacy-boundary-planner.js",
-    "src/data/guides/adult-platform-travel-device-display-privacy-plan.js"
+    "src/data/guides/premium-video-release-time-zone-clarity-check.js",
+    "src/data/guides/live-cam-region-access-and-verification-separation.js",
+    "src/data/guides/creator-platform-multilingual-member-onboarding-fit.js",
+    "src/data/guides/adult-games-external-service-after-install-check.js",
+    "src/data/guides/adult-shop-return-address-and-shipping-origin-fit.js"
   ],
   "categories": [
+    "premium-videos",
+    "live-cams",
+    "creator-platforms",
     "adult-games",
-    "adult-shops",
-    "webmaster-affiliate",
-    "dating-hookups",
-    "privacy-safety-payment"
+    "adult-shops"
   ],
   "backlogIds": [
-    "adult-games-broadcast-permission-and-capture-preflight",
-    "adult-shop-shopping-extension-data-boundary-audit",
-    "webmaster-affiliate-operator-change-continuity-check",
-    "dating-platform-profile-reuse-boundary-planner",
-    "adult-platform-travel-device-display-privacy-plan"
+    "premium-video-release-time-zone-clarity-check",
+    "live-cam-region-access-and-verification-separation",
+    "creator-platform-multilingual-member-onboarding-fit",
+    "adult-games-external-service-after-install-check",
+    "adult-shop-return-address-and-shipping-origin-fit"
   ],
   "skippedCarryover": [],
   "growthIntelligence": {
@@ -43,6 +43,5 @@
     "ctaSignalCount": 0,
     "behaviorSignalCount": 0
   },
-  "r1CycleId": "52944810373",
-  "phase": "closed"
+  "r1CycleId": "52991191415"
 }
