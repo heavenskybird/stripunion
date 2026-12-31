@@ -4,7 +4,7 @@
   "targetCount": 5,
   "count": 5,
   "carryoverCount": 0,
-  "generatedCount": 5,
+  "generatedCount": 0,
   "artifactFiles": [
     "ops/editorial/content-artifacts/vr-adult-platform-update-burden-fit.json",
     "ops/editorial/content-artifacts/live-cam-public-room-chat-participation-choice.json",
@@ -43,5 +43,7 @@
     "ctaSignalCount": 0,
     "behaviorSignalCount": 0
   },
-  "r1CycleId": "52913922150"
+  "r1CycleId": "52913922150",
+  "mode": "recovery",
+  "recoveryCount": 5
 }
