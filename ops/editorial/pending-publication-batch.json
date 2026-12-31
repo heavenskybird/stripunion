@@ -1,37 +1,37 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T15:33:19.438Z",
+  "generatedAt": "2026-12-31T16:56:17.725Z",
   "targetCount": 5,
   "count": 5,
   "carryoverCount": 0,
   "generatedCount": 5,
   "artifactFiles": [
-    "ops/editorial/content-artifacts/premium-video-release-time-zone-clarity-check.json",
-    "ops/editorial/content-artifacts/live-cam-region-access-and-verification-separation.json",
-    "ops/editorial/content-artifacts/creator-platform-multilingual-member-onboarding-fit.json",
-    "ops/editorial/content-artifacts/adult-games-external-service-after-install-check.json",
-    "ops/editorial/content-artifacts/adult-shop-return-address-and-shipping-origin-fit.json"
+    "ops/editorial/content-artifacts/adult-anime-manga-preview-scope-verification.json",
+    "ops/editorial/content-artifacts/vr-adult-platform-playback-audio-route-check.json",
+    "ops/editorial/content-artifacts/free-video-platform-search-result-context-notes.json",
+    "ops/editorial/content-artifacts/live-cam-platform-interaction-menu-label-crosscheck.json",
+    "ops/editorial/content-artifacts/premium-video-membership-stated-scope-audit.json"
   ],
   "guideFiles": [
-    "src/data/guides/premium-video-release-time-zone-clarity-check.js",
-    "src/data/guides/live-cam-region-access-and-verification-separation.js",
-    "src/data/guides/creator-platform-multilingual-member-onboarding-fit.js",
-    "src/data/guides/adult-games-external-service-after-install-check.js",
-    "src/data/guides/adult-shop-return-address-and-shipping-origin-fit.js"
+    "src/data/guides/adult-anime-manga-preview-scope-verification.js",
+    "src/data/guides/vr-adult-platform-playback-audio-route-check.js",
+    "src/data/guides/free-video-platform-search-result-context-notes.js",
+    "src/data/guides/live-cam-platform-interaction-menu-label-crosscheck.js",
+    "src/data/guides/premium-video-membership-stated-scope-audit.js"
   ],
   "categories": [
-    "premium-videos",
+    "hentai-anime",
+    "vr-ar",
+    "free-videos",
     "live-cams",
-    "creator-platforms",
-    "adult-games",
-    "adult-shops"
+    "premium-videos"
   ],
   "backlogIds": [
-    "premium-video-release-time-zone-clarity-check",
-    "live-cam-region-access-and-verification-separation",
-    "creator-platform-multilingual-member-onboarding-fit",
-    "adult-games-external-service-after-install-check",
-    "adult-shop-return-address-and-shipping-origin-fit"
+    "adult-anime-manga-preview-scope-verification",
+    "vr-adult-platform-playback-audio-route-check",
+    "free-video-platform-search-result-context-notes",
+    "live-cam-platform-interaction-menu-label-crosscheck",
+    "premium-video-membership-stated-scope-audit"
   ],
   "skippedCarryover": [],
   "growthIntelligence": {
@@ -43,6 +43,5 @@
     "ctaSignalCount": 0,
     "behaviorSignalCount": 0
   },
-  "r1CycleId": "52991191415",
-  "phase": "closed"
+  "r1CycleId": "53003520457"
 }
