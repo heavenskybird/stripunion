@@ -1,37 +1,37 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T18:35:32.925Z",
+  "generatedAt": "2027-01-01T20:12:55.124Z",
   "targetCount": 5,
   "count": 5,
   "carryoverCount": 0,
-  "generatedCount": 0,
+  "generatedCount": 5,
   "artifactFiles": [
-    "ops/editorial/content-artifacts/dating-platform-cross-channel-notification-choice.json",
-    "ops/editorial/content-artifacts/creator-platform-upload-metadata-preflight-workflow.json",
-    "ops/editorial/content-artifacts/webmaster-affiliate-payment-identity-change-continuity.json",
-    "ops/editorial/content-artifacts/live-cam-mobile-audio-output-privacy-check.json",
-    "ops/editorial/content-artifacts/adult-anime-app-update-channel-verification.json"
+    "ops/editorial/content-artifacts/free-video-platform-community-layer-value-test.json",
+    "ops/editorial/content-artifacts/adult-games-storefront-community-dependency-decision.json",
+    "ops/editorial/content-artifacts/adult-shop-repeat-order-product-identity-check.json",
+    "ops/editorial/content-artifacts/vr-adult-platform-session-recovery-evidence-comparison.json",
+    "ops/editorial/content-artifacts/creator-platform-draft-preview-audience-boundary-review.json"
   ],
   "guideFiles": [
-    "src/data/guides/dating-platform-cross-channel-notification-choice.js",
-    "src/data/guides/creator-platform-upload-metadata-preflight-workflow.js",
-    "src/data/guides/webmaster-affiliate-payment-identity-change-continuity.js",
-    "src/data/guides/live-cam-mobile-audio-output-privacy-check.js",
-    "src/data/guides/adult-anime-app-update-channel-verification.js"
+    "src/data/guides/free-video-platform-community-layer-value-test.js",
+    "src/data/guides/adult-games-storefront-community-dependency-decision.js",
+    "src/data/guides/adult-shop-repeat-order-product-identity-check.js",
+    "src/data/guides/vr-adult-platform-session-recovery-evidence-comparison.js",
+    "src/data/guides/creator-platform-draft-preview-audience-boundary-review.js"
   ],
   "categories": [
-    "dating-hookups",
-    "creator-platforms",
-    "webmaster-affiliate",
-    "live-cams",
-    "hentai-anime"
+    "free-videos",
+    "adult-games",
+    "adult-shops",
+    "vr-ar",
+    "creator-platforms"
   ],
   "backlogIds": [
-    "dating-platform-cross-channel-notification-choice",
-    "creator-platform-upload-metadata-preflight-workflow",
-    "webmaster-affiliate-payment-identity-change-continuity",
-    "live-cam-mobile-audio-output-privacy-check",
-    "adult-anime-app-update-channel-verification"
+    "free-video-platform-community-layer-value-test",
+    "adult-games-storefront-community-dependency-decision",
+    "adult-shop-repeat-order-product-identity-check",
+    "vr-adult-platform-session-recovery-evidence-comparison",
+    "creator-platform-draft-preview-audience-boundary-review"
   ],
   "skippedCarryover": [],
   "growthIntelligence": {
@@ -43,8 +43,5 @@
     "ctaSignalCount": 0,
     "behaviorSignalCount": 0
   },
-  "r1CycleId": "53181243997",
-  "mode": "recovery",
-  "recoveryCount": 5,
-  "phase": "closed"
+  "r1CycleId": "53193030658"
 }
