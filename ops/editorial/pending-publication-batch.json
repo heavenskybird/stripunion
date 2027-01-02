@@ -1,37 +1,37 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-02T07:12:35.376Z",
+  "generatedAt": "2027-01-02T08:38:01.040Z",
   "targetCount": 5,
   "count": 5,
   "carryoverCount": 0,
   "generatedCount": 5,
   "artifactFiles": [
-    "ops/editorial/content-artifacts/creator-platform-temporary-pause-access-planner.json",
-    "ops/editorial/content-artifacts/adult-platform-renewal-spending-boundary-workbook.json",
-    "ops/editorial/content-artifacts/adult-anime-app-device-permission-purpose-review.json",
-    "ops/editorial/content-artifacts/free-video-platform-report-transparency-evidence-review.json",
-    "ops/editorial/content-artifacts/adult-game-storefront-update-alert-control-fit.json"
+    "ops/editorial/content-artifacts/vr-platform-controller-light-navigation-workflow.json",
+    "ops/editorial/content-artifacts/adult-shop-address-temporary-order-plan.json",
+    "ops/editorial/content-artifacts/webmaster-affiliate-coupon-credit-override-check.json",
+    "ops/editorial/content-artifacts/creator-platform-delivered-benefit-refund-response.json",
+    "ops/editorial/content-artifacts/premium-video-series-completion-access-fit.json"
   ],
   "guideFiles": [
-    "src/data/guides/creator-platform-temporary-pause-access-planner.js",
-    "src/data/guides/adult-platform-renewal-spending-boundary-workbook.js",
-    "src/data/guides/adult-anime-app-device-permission-purpose-review.js",
-    "src/data/guides/free-video-platform-report-transparency-evidence-review.js",
-    "src/data/guides/adult-game-storefront-update-alert-control-fit.js"
+    "src/data/guides/vr-platform-controller-light-navigation-workflow.js",
+    "src/data/guides/adult-shop-address-temporary-order-plan.js",
+    "src/data/guides/webmaster-affiliate-coupon-credit-override-check.js",
+    "src/data/guides/creator-platform-delivered-benefit-refund-response.js",
+    "src/data/guides/premium-video-series-completion-access-fit.js"
   ],
   "categories": [
+    "vr-ar",
+    "adult-shops",
+    "webmaster-affiliate",
     "creator-platforms",
-    "privacy-safety-payment",
-    "hentai-anime",
-    "free-videos",
-    "adult-games"
+    "premium-videos"
   ],
   "backlogIds": [
-    "creator-platform-temporary-pause-access-planner",
-    "adult-platform-renewal-spending-boundary-workbook",
-    "adult-anime-app-device-permission-purpose-review",
-    "free-video-platform-report-transparency-evidence-review",
-    "adult-game-storefront-update-alert-control-fit"
+    "vr-platform-controller-light-navigation-workflow",
+    "adult-shop-address-temporary-order-plan",
+    "webmaster-affiliate-coupon-credit-override-check",
+    "creator-platform-delivered-benefit-refund-response",
+    "premium-video-series-completion-access-fit"
   ],
   "skippedCarryover": [],
   "growthIntelligence": {
@@ -43,6 +43,5 @@
     "ctaSignalCount": 0,
     "behaviorSignalCount": 0
   },
-  "r1CycleId": "53264453871",
-  "phase": "closed"
+  "r1CycleId": "53273089267"
 }
